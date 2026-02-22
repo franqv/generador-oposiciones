@@ -171,19 +171,35 @@ def create_orchestrator():
     # 2. Definimos por dónde empieza
     workflow.set_entry_point("init_orchestrator")
 
-    # 3. Definimos las aristas y el enrutado (Edges)
+    # 3. Definimos las aristas y el enrutado CON MAPAS PARA EL DIAGRAMA
 
     # Del init vamos a preparar bloque o terminamos
-    workflow.add_conditional_edges("init_orchestrator", router_init)
+    workflow.add_conditional_edges(
+        "init_orchestrator",
+        router_init,
+        {"prepare_next_block": "prepare_next_block", END: END},  # <--- MAPA
+    )
 
     # De preparar bloque vamos directos a procesar tema
     workflow.add_edge("prepare_next_block", "process_topic")
 
-    # Después de un tema, el router decide (otro tema, resumen o fin)
-    workflow.add_conditional_edges("process_topic", router_topics)
+    # Después de un tema, el router decide (otro tema, resumen, fin o siguiente bloque)
+    workflow.add_conditional_edges(
+        "process_topic",
+        router_topics,
+        {
+            "process_topic": "process_topic",
+            "process_block_summary": "process_block_summary",
+            "prepare_next_block": "prepare_next_block",
+            END: END,
+        },  # <--- MAPA
+    )
 
-    # === CORRECCIÓN AQUÍ ===
     # Después del resumen, evaluamos si quedan más bloques
-    workflow.add_conditional_edges("process_block_summary", router_after_summary)
+    workflow.add_conditional_edges(
+        "process_block_summary",
+        router_after_summary,
+        {"prepare_next_block": "prepare_next_block", END: END},  # <--- MAPA
+    )
 
     return workflow.compile()
