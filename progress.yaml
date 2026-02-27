@@ -1,35 +1,51 @@
 'Bloque I: Fundamentos y Programación':
   1. Panorama actual de la Ciencia de Datos y sus aplicaciones en la investigación.:
+    audio:
+      audio_file: output_audios\Bloque01\Tema01_Audio_1. Panorama actual de la Ciencia
+        de Datos y sus aplicaciones en la investigación.wav
+      script_file: output_audios\Bloque01\Tema01_Guion_1. Panorama actual de la Ciencia
+        de Datos y sus aplicaciones en la investigación.txt
+      status: done
     images:
     - file: output\Bloque01\img\T01_1.png
-      prompt: 'Infografía evolutiva horizontal dividida en cuatro paneles claros.
-        Estilo plano (flat design), profesional y académico. Panel 1: "Ciencia Empírica"
-        (dibujo de un ojo observando la naturaleza o pirámides). Panel 2: "Ciencia
-        Teórica" (fórmulas matemáticas, leyes de Newton). Panel 3: "Ciencia Computacional"
-        (un ordenador antiguo simulando una molécula). Panel 4: "Ciencia de Datos"
-        (redes neuronales conectadas, servidores, iconos de bases de datos). Fondo
-        blanco, colores corporativos azul oscuro y gris. Texto mínimo.'
+      prompt: 'Infografía técnica y limpia que muestre la evolución de los 4 Paradigmas
+        de la Ciencia según Jim Gray. 1: Ciencia Empírica (dibujo de un telescopio
+        antiguo o notas de campo). 2: Ciencia Teórica (fórmulas matemáticas, leyes
+        de Newton). 3: Ciencia Computacional (ordenadores clásicos, simulaciones simples).
+        4: Ciencia de Datos (redes neuronales, servidores, big data). Estilo vectorial
+        plano, colores corporativos azul y gris, fondo blanco. Texto mínimo.'
       status: done
+      title: 'Referencia 1.1: Evolución de los Paradigmas Científicos'
     - file: output\Bloque01\img\T01_2.png
-      prompt: 'Diagrama de Venn de tres círculos interceptados, estilo moderno y limpio.
-        Círculo 1 (Rojo suave): "Hacking Skills / Informática". Círculo 2 (Azul suave):
-        "Matemáticas y Estadística". Círculo 3 (Verde suave): "Experiencia de Dominio
-        / Ciencia". La intersección central resaltada en dorado brillante con la etiqueta
-        "DATA SCIENCE". Las otras intersecciones etiquetadas en texto pequeño gris
-        (Machine Learning, Investigación Tradicional, Procesamiento de Datos). Fondo
-        blanco.'
+      prompt: 'Diagrama de Venn clásico de la Ciencia de Datos de Drew Conway. Tres
+        círculos interceptados. Círculo 1: Hacking Skills (Programación). Círculo
+        2: Math & Statistics Knowledge. Círculo 3: Substantive Expertise (Dominio
+        científico). La intersección central marcada como ''Data Science''. La intersección
+        de Hacking + Math marcada como ''Machine Learning''. La intersección de Hacking
+        + Dominio marcada como ''Danger Zone''. Estilo profesional, limpio, tipografía
+        sans-serif.'
       status: done
+      title: 'Referencia 1.2: Diagrama de Venn de la Ciencia de Datos'
     - file: output\Bloque01\img\T01_3.png
-      prompt: 'Ilustración isométrica de una arquitectura tecnológica moderna en un
-        centro de investigación. A la izquierda, fuentes de datos (microscopios, secuenciadores
-        de ADN, servidores). En el centro, un "Data Lake" representado como un cilindro
-        translúcido azul con flujos de datos entrando. A la derecha, tres pantallas
-        flotantes mostrando resultados: una estructura de proteína 3D, un gráfico
-        de predicción lineal y un mapa de calor epidemiológico. Estilo tecnológico,
-        limpio, colores cian y blanco.'
+      prompt: 'Ilustración compuesta dividida en 3 sectores verticales representando
+        aplicaciones científicas. Sector 1 (Biomedicina): Cadena de ADN estilizada
+        y escáner médico. Sector 2 (Física): Colisionador de partículas y gráficas
+        de energía. Sector 3 (Clima/Social): Globo terráqueo con redes de datos y
+        satélite. Estilo moderno, isométrico suave, paleta de colores coherente (azules,
+        verdes, cian).'
       status: done
-    md_file: output\Bloque01\Tema 1. Panorama actual de la Ciencia de Datos y sus
-      aplicaciones en la investigación..md
+      title: 'Referencia 1.3: Infografía de Aplicaciones Sectoriales'
+    - file: output\Bloque01\img\T01_4.png
+      prompt: 'Diagrama de arquitectura de software técnica (blueprint) para una plataforma
+        de vigilancia genómica. De izquierda a derecha: 1. Fuentes (Hospitales/Secuenciadores).
+        2. Ingesta (Icono de Kafka/Colas). 3. Almacenamiento (Icono de Data Lake/S3
+        bucket). 4. Procesamiento (Icono de engranajes/Nextflow/Spark). 5. Consumo
+        (Dashboard con gráficas). Flechas de flujo de datos conectando los componentes.
+        Estilo ''AWS Architecture diagram'', fondo blanco, iconos técnicos estándar.'
+      status: done
+      title: 'Referencia 1.4: Arquitectura de la Plataforma de Vigilancia Genómica'
+    md_file: output\Bloque01\Tema 01. Panorama actual de la Ciencia de Datos y sus
+      aplicaciones en la investigación.md
     status_text: done
   2. Modelado de problemas científicos.:
     images:
@@ -61,31 +77,7 @@
         todo. Estilo "flat design" moderno, técnico, colores corporativos científicos
         (azules, verdes azulados).'
       status: done
-    md_file: output\Bloque01\Tema 2. Modelado de problemas científicos..md
-    status_text: done
-  3. Programación estructurada y programa ción orientada a objetos.:
-    images:
-    - file: output\Bloque01\img\T03_1.png
-      prompt: 'Diagrama técnico limpio y minimalista sobre fondo blanco que ilustre
-        el Teorema de Böhm-Jacopini. Debe mostrar tres bloques claramente diferenciados
-        alineados horizontalmente: 1) Secuencia (rectángulos A y B conectados por
-        flecha), 2) Selección (rombo de decisión bifurcando a dos rectángulos y reuniéndose),
-        3) Iteración (rombo de decisión con una flecha que retorna al inicio creando
-        un bucle). Estilo de diagrama de flujo de ingeniería, líneas negras finas,
-        interior de formas en azul pálido corporativo. Texto en fuente sans-serif
-        técnica.'
-      status: done
-    - file: output\Bloque01\img\T03_2.png
-      prompt: Infografía técnica explicativa sobre el Polimorfismo y la V-Table (Virtual
-        Table). A la izquierda, una jerarquía de clases simple (Clase Base 'Forma'
-        arriba, Clases Derivadas 'Círculo' y 'Cuadrado' abajo). A la derecha, una
-        representación abstracta de la memoria mostrando punteros que dirigen a diferentes
-        implementaciones de la función 'dibujar()'. Estilo arquitectónico de software,
-        colores gris, azul oscuro y acentos en naranja para los punteros activos.
-        Aspecto profesional y académico.
-      status: done
-    md_file: output\Bloque01\Tema 3. Programación estructurada y programación orientada
-      a objetos..md
+    md_file: output\Bloque01\Tema 02. Modelado de problemas científicos.md
     status_text: done
   3. Programación estructurada y programación orientada a objetos.:
     images:
@@ -118,7 +110,7 @@
       status: done
       title: Referencia 3.2
     md_file: output\Bloque01\Tema 03. Programación estructurada y programación orientada
-      a objetos..md
+      a objetos.md
     status_text: done
   4. Programación en Python para ciencia de datos.:
     images:
@@ -146,7 +138,7 @@
         (Visualización/Reporte). Conectados por flechas de flujo. Estilo isométrico
         o flat design, colores tecnológicos (cian, azul oscuro, blanco).'
       status: done
-    md_file: output\Bloque01\Tema 04. Programación en Python para ciencia de datos..md
+    md_file: output\Bloque01\Tema 04. Programación en Python para ciencia de datos.md
     status_text: done
   5. Desarrollo de software abierto y metodologías ágiles.:
     images:
@@ -166,7 +158,7 @@
         Retrospective. Estilo diagrama de flujo moderno, colores azul y gris.'
       status: done
     md_file: output\Bloque01\Tema 05. Desarrollo de software abierto y metodologías
-      ágiles..md
+      ágiles.md
     status_text: done
   6. Programación en entornos HPC (high performance computing, paralelización).:
     images:

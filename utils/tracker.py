@@ -149,6 +149,32 @@ class ProgressTracker:
         except Exception as e:
             print(f"⚠️ Error actualizando tracker imagen: {e}")
 
+    def is_audio_complete(self, block: str, topic: str) -> bool:
+        """Comprueba si el tema ya tiene su audio generado."""
+        topic_data = self.get_topic_data(block, topic)
+        audio_data = topic_data.get("audio", {})
+
+        # Consideramos completo si tiene tanto el guion como el fichero de audio
+        return bool(audio_data.get("script_file") and audio_data.get("audio_file"))
+
+    def update_audio_status(
+        self, block: str, topic: str, script_path: str, audio_path: str
+    ):
+        """Registra las rutas del guion y del audio generado en el YAML."""
+        real_key = self.find_topic_key(block, topic) or topic
+
+        if block not in self.data:
+            self.data[block] = {}
+        if real_key not in self.data[block]:
+            self.data[block][real_key] = {}
+
+        self.data[block][real_key]["audio"] = {
+            "status": "done",
+            "script_file": str(script_path) if script_path else None,
+            "audio_file": str(audio_path) if audio_path else None,
+        }
+        self._save()
+
 
 # Instancia global
 tracker = ProgressTracker()

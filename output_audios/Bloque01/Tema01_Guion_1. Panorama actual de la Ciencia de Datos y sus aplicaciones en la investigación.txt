@@ -1,0 +1,87 @@
+Hola. Bienvenido a esta clase magistral. Soy tu profesor y hoy vamos a sumergirnos en uno de los temas más apasionantes, actuales y decisivos para tu futuro como Tecnólogo en un Organismo Público de Investigación. Vamos a desgranar el Tema uno: "Panorama actual de la Ciencia de Datos y sus aplicaciones en la investigación".
+
+Quiero que te pongas cómodo, porque no vamos a recitar una lista de conceptos vacíos. Vamos a entender por qué la ciencia ha cambiado para siempre y cuál será tu papel en esta transformación. Este tema es la base sobre la que se sustenta gran parte de la innovación tecnológica actual, así que préstale mucha atención.
+
+Empecemos por el principio. Para entender dónde estamos, debemos mirar de dónde venimos.
+
+Estamos en la introducción, hablando de lo que se conoce como "La Emergencia del Cuarto Paradigma". La historia de la ciencia ha pasado por tres grandes etapas antes de llegar a hoy. Primero, tuvimos una ciencia **empírica**. Imagina a los primeros científicos, libreta en mano, describiendo fenómenos naturales basándose únicamente en la observación directa. Después, con figuras como Newton o Maxwell, entramos en la etapa **teórica**. Aquí, los modelos matemáticos y las ecuaciones generalizaban esas observaciones; la ciencia se volvió abstracta y predictiva.
+
+A mediados del siglo veinte, llegó el tercer cambio: la ciencia **computacional**. La capacidad de cálculo nos permitió simular fenómenos complejos que eran imposibles de resolver con lápiz y papel. Pero hoy, y esto es lo crucial, estamos en una nueva era. Jim Gray, un legendario investigador de Microsoft y premio Turing, lo bautizó como el **Cuarto Paradigma**: la ciencia intensiva en datos.
+
+Para que visualices esto con claridad, imagina una línea de tiempo evolutiva. A la izquierda, vemos un telescopio antiguo representando esa ciencia empírica. A su lado, pizarras llenas de fórmulas matemáticas simbolizando la teoría. Luego, aparecen los ordenadores clásicos de los años setenta u ochenta para la ciencia computacional. Y finalmente, a la derecha, dominando el panorama actual, visualiza servidores masivos, redes neuronales complejas y flujos de "Big Data". Ese es el Cuarto Paradigma.
+
+En este contexto, la Ciencia de Datos no es solo estadística con esteroides ni una rama más de la informática. Es un campo interdisciplinar que une estadística, análisis de datos y aprendizaje automático —o *Machine Learning*— para extraer conocimiento, lo que llamamos *insight*, y valor a partir de los datos.
+
+El cambio fundamental es que hemos pasado de la escasez a la abundancia. Antes, la inferencia estadística clásica estaba diseñada para muestras pequeñas y controladas. Hoy, desde la secuenciación genómica hasta los sensores de las ciudades inteligentes, el volumen, la velocidad y la variedad de los datos han superado nuestra capacidad humana. Ya no buscamos confirmar una hipótesis en una tabla pequeña; utilizamos algoritmos para encontrar patrones en espacios de alta dimensionalidad que nuestro cerebro no puede ni imaginar.
+
+Como futuro tecnólogo de un OPI, esto es vital: ya no basta con almacenar datos. Hay que operacionalizarlos. Los datos son activos primarios y deben tener una gobernanza y un ciclo de vida rigurosos.
+
+Pasemos ahora al segundo bloque: Fundamentos y Estado del Arte.
+
+Aquí es imprescindible definir qué hace a un científico de datos. Drew Conway popularizó una definición visual muy potente. Quiero que visualices en tu mente un Diagrama de Venn, esos círculos que se superponen.
+
+Imagina tres círculos. El primero representa las **Habilidades de Hacking**. Y ojo, no me refiero a ciberseguridad ofensiva, sino a la ingeniería: saber programar en Python o R, manejar la línea de comandos, gestionar bases de datos y controlar versiones. El segundo círculo es el **Conocimiento Matemático y Estadístico**. Sin esto, no sabrías diferenciar una correlación casual de una causalidad real. Y el tercer círculo, a menudo olvidado pero crítico en un OPI, es la **Experiencia Sustantiva o Dominio del Problema**. En nuestro caso, saber de biología, física o sociología.
+
+La magia ocurre en el centro, donde se cruzan los tres: eso es la Ciencia de Datos. Pero cuidado, visualiza la intersección solo entre "Hacking" y "Conocimiento del Dominio", sin matemáticas. A esa zona se la llama la "Zona de Peligro", porque sin rigor estadístico, un programador puede llegar a conclusiones totalmente erróneas aunque el código funcione.
+
+Hablemos ahora de la tecnología, del "hierro" y el software. El ecosistema ha evolucionado rapidísimo. Hace una década hablábamos de *Hadoop* y *MapReduce*, que procesaban en disco. Hoy, el estándar para investigación es **Apache Spark**, que procesa en memoria, siendo muchísimo más rápido para algoritmos iterativos.
+
+Además, la tendencia actual es la **desagregación del cómputo y el almacenamiento**. Ya no tenemos servidores monolíticos. Usamos contenedores, tecnologías como **Docker** y **Kubernetes**, que nos permiten crear entornos de análisis que nacen y mueren según se necesiten. Y en cuanto a dónde guardamos los datos, hemos pasado del *Data Warehouse* —rígido y estructurado— al *Data Lake* —donde guardamos todo en crudo— y ahora al **Data Lakehouse**. Quédate con este término: *Lakehouse*. Combina la fiabilidad de las bases de datos tradicionales con la flexibilidad de los lagos de datos, permitiendo transacciones fiables sobre formatos abiertos como Parquet o Avro.
+
+Y, por supuesto, no podemos hablar de estado del arte sin mencionar la revolución de la **Inteligencia Artificial**.
+
+El motor actual es el Aprendizaje Profundo o *Deep Learning*. Matemáticamente, quiero que entiendas lo que hacemos: buscamos aproximar una función desconocida que transforma una entrada X en una salida Y. Para ello, usamos una red neuronal con unos parámetros que llamaremos "theta". El objetivo es encontrar el valor óptimo de esos parámetros "theta" que minimice una función de coste o pérdida.
+
+En términos formales, buscamos el argumento que minimiza la suma de las diferencias entre nuestra predicción y la realidad, más un término de regularización. Este término de regularización es clave en investigación porque evita el "sobreajuste" o *overfitting*; es decir, evita que el modelo memorice los datos en lugar de aprender a generalizar.
+
+Recientemente, la irrupción de los Modelos de Lenguaje Grande, los LLMs, y las arquitecturas **Transformer** ha cambiado las reglas del juego. Hemos pasado de "entrenar desde cero" a "pre-entrenar y ajustar" (*fine-tune*). Esto es una gran noticia para la ciencia: podemos coger un modelo como AlphaFold, que ya sabe cómo se pliegan las proteínas en general, y ajustarlo con pocos datos para un problema específico de tu laboratorio. Democratiza el acceso a la IA de vanguardia.
+
+Avancemos al tercer punto: Aplicaciones en la Investigación Científica. ¿Para qué sirve todo esto en la práctica?
+
+Visualicemos tres grandes pilares de aplicación. Imagina una ilustración dividida en tres sectores verticales.
+
+En el primer sector, tenemos **Biomedicina y Salud**, representado quizás por una cadena de ADN y un escáner médico. Aquí, instituciones como el ISCIII o el CNIO son líderes. La bioinformática se ha transformado en ciencia de datos biomédicos. En genómica, manejamos ficheros de texto masivos para encontrar variantes genéticas asociadas a enfermedades. En imagen médica, usamos Redes Neuronales Convolucionales, o CNNs, para detectar tumores en resonancias con una precisión que a veces supera a la del ojo humano.
+
+En el segundo sector, visualiza un colisionador de partículas: es la **Física y Energía**, el terreno del CIEMAT o el CERN. Aquí el reto es la velocidad. Los experimentos generan petabytes por segundo. No podemos guardarlo todo. Usamos algoritmos de Machine Learning integrados directamente en el hardware, en chips llamados FPGAs, para decidir en nanosegundos qué colisión es interesante y cuál es ruido. También usamos "gemelos digitales" para simular reactores y predecir fallos antes de que ocurran.
+
+El tercer sector sería **Ciencias Ambientales y Sociales**, representado por un globo terráqueo rodeado de satélites. En el CSIC, por ejemplo, se integran datos de satélites con modelos físicos para mejorar la predicción climática. Y en humanidades, el Procesamiento del Lenguaje Natural permite leer millones de documentos históricos digitalizados para rastrear cómo ha cambiado el lenguaje o el sentimiento social a lo largo de los siglos.
+
+Pero no todo es color de rosa. Llegamos al cuarto punto: Desafíos Metodológicos y Éticos.
+
+El gran problema de la ciencia moderna es la **Crisis de Reproducibilidad**. En ciencia de datos es aún peor por la complejidad del software. Para combatir esto, debes grabar a fuego en tu memoria los principios **FAIR**. Son cuatro siglas en inglés:
+F de *Findable* (Encontrable): Los datos deben tener identificadores únicos, como DOIs.
+A de *Accessible* (Accesible): Protocolos abiertos para llegar a ellos.
+I de *Interoperable* (Interoperable): Que las máquinas puedan entenderse, usando vocabularios comunes.
+R de *Reusable* (Reutilizable): Licencias claras y documentación de origen.
+
+Y luego está la ética. Los algoritmos aprenden de datos históricos. Si esos datos tienen sesgos raciales o de género, el modelo será racista o sexista. En un organismo público, esto es inadmisible. Por eso la **Explicabilidad** o XAI es un requisito. No basta con que la IA diga "alto riesgo de enfermedad"; el médico necesita saber *por qué*. Además, la legislación europea, la *AI Act*, clasifica muchos de estos usos como de "alto riesgo", exigiendo auditorías muy estrictas.
+
+Ahora, vamos a aterrizar todo esto. Vamos al punto cinco: Un Enfoque Práctico para Tecnólogos. Esto es nivel de examen de caso práctico.
+
+Imagina este escenario: Eres el responsable de datos en el Centro Nacional de Epidemiología. Te piden diseñar un sistema de **Vigilancia Genómica de Patógenos en Tiempo Real**. Tienes que recibir datos de secuenciación de virus de hospitales de toda España. ¿Cómo lo montas?
+
+Visualicemos la arquitectura técnica como un diagrama de flujo que va de izquierda a derecha.
+
+A la izquierda del todo están las fuentes: los hospitales y sus secuenciadores.
+El primer paso es la **Ingesta**. No puedes conectar los hospitales directamente a la base de datos central o se colapsará. Usas un sistema de colas de mensajería, como **Apache Kafka**. Imagínalo como una sala de espera muy eficiente donde los datos llegan y esperan su turno ordenadamente.
+
+El segundo paso es el **Almacenamiento**. Los datos genéticos son archivos enormes y desestructurados (FASTQ). No caben en una tabla de Excel. Los guardamos en un "Data Lake", un almacenamiento de objetos tipo S3 o MinIO. Es barato y escalable.
+
+El tercer paso es el **Procesamiento**. Aquí entra la bioinformática. Usamos herramientas como **Nextflow** o **Snakemake**. Estas herramientas crean tuberías o *pipelines* que orquestan el análisis: alineamiento, llamada de variantes, etc. Lo hacen usando contenedores para asegurar que el análisis sea idéntico hoy y dentro de diez años.
+
+Finalmente, a la derecha del todo, el **Consumo**. Los resultados procesados, que ya son tablas manejables, se cargan en una base de datos rápida como **ClickHouse** y se muestran en un cuadro de mandos o *dashboard* para que los epidemiólogos vean los brotes en tiempo real.
+
+Para gestionar este proyecto, recuerda: el coste principal será el cómputo (CPU), no el almacenamiento. Propondrías un modelo híbrido: servidores propios para el día a día y nube pública para cuando haya picos epidémicos. Y, por supuesto, cumplimiento estricto del RGPD y el Esquema Nacional de Seguridad, con cifrado y auditoría, porque son datos de salud.
+
+Para concluir, en el punto seis.
+
+La Ciencia de Datos ya no es una ventaja competitiva, es un requisito estructural. Para un OPI, adoptar estas tecnologías es una cuestión de soberanía científica. El futuro inmediato nos trae la **Computación Cuántica** para simulaciones moleculares y el **Edge AI**, donde el análisis se hace en el propio sensor para ganar privacidad. Tu misión como tecnólogo será construir los puentes para que estos datos se conviertan en descubrimientos.
+
+Terminamos repasando las referencias bibliográficas clave que dan soporte a todo esto.
+Primero, el libro "The Fourth Paradigm" editado por Hey, Tansley y Tolle, que define nuestra era.
+Segundo, "Data Science for Business" de Provost y Fawcett, fundamental para entender la minería de datos.
+Tercero, el artículo de Wilkinson de dos mil dieciséis sobre los principios **FAIR**.
+Cuarto, el libro "Deep Learning" de Goodfellow, la biblia técnica de las redes neuronales.
+Y quinto, el marco legal: el RGPD y la Ley de Inteligencia Artificial de la UE.
+
+Espero que esta clase te haya dado una visión clara, estructurada y profunda del tema. Ahora tienes las herramientas para entender no solo la teoría, sino cómo aplicarla en la realidad de nuestros centros de investigación. Mucho ánimo con el estudio, visualiza esos conceptos y a por la plaza.

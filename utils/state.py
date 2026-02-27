@@ -30,13 +30,30 @@ class GraphState(TypedDict):
 class OrchestratorState(TypedDict):
     """Estado para el Grafo Padre que orquesta toda la aplicación."""
 
-    blocks_queue: List[str]  # Bloques pendientes
-    current_block: str  # Bloque actual
+    blocks_queue: List[str]
+    current_block: str
 
-    topics_queue: List[str]  # Temas pendientes del bloque actual
-    current_topic_index: int  # Número del tema actual
+    topics_queue: List[str]
+    current_topic_index: int
+    current_topic_name: str
 
-    block_text_history: List[str]  # Textos acumulados del bloque
-    block_image_history: List[str]  # Referencias de imágenes acumuladas
+    block_text_history: List[str]
+    block_image_history: List[str]
 
-    generate_summary: bool  # Leer del .env
+    generate_summary: bool
+
+
+class AudioGraphState(TypedDict):
+    """Estado para el subgrafo generador de audiolibros/clases magistrales."""
+
+    current_block: str
+    current_topic: str
+    topic_index: int
+
+    # Entradas
+    source_text: str  # El texto Markdown del tema ya generado
+    image_descriptions: str  # Cadena con los prompts de las imágenes (ej: Ref 5.1...)
+
+    # Salidas
+    masterclass_script: str  # El guion generado por el LLM adaptado para ser hablado
+    audio_file_path: str  # Ruta donde se guardará el archivo de audio

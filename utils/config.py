@@ -116,3 +116,18 @@ def get_google_image_model():
         raise ValueError("❌ CRÍTICO: GOOGLE_API_KEY no encontrada.")
 
     return GoogleImageModel(api_key, model_name)
+
+
+def get_gemini_audio_client():
+    """
+    Devuelve el cliente nativo del nuevo SDK de Google para generación de audio.
+    Utiliza una clave de API secundaria (gratuita) para separar las cuotas.
+    """
+    api_key_free = os.getenv("GOOGLE_API_KEY_FREE")
+    if not api_key_free:
+        raise ValueError("❌ Falta la variable GOOGLE_API_KEY_FREE en el archivo .env")
+
+    # En el nuevo SDK instanciamos un Cliente directamente
+    client = genai.Client(api_key=api_key_free)
+
+    return client
