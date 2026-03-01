@@ -158,9 +158,9 @@ class ProgressTracker:
         return bool(audio_data.get("script_file") and audio_data.get("audio_file"))
 
     def update_audio_status(
-        self, block: str, topic: str, script_path: str, audio_path: str
+        self, block: str, topic: str, script_path: str = None, audio_path: str = None
     ):
-        """Registra las rutas del guion y del audio generado en el YAML."""
+        """Registra las rutas del guion y del audio generado en el YAML, permitiendo progreso parcial."""
         real_key = self.find_topic_key(block, topic) or topic
 
         if block not in self.data:
@@ -168,10 +168,22 @@ class ProgressTracker:
         if real_key not in self.data[block]:
             self.data[block][real_key] = {}
 
+        # Recuperamos los datos actuales por si ya había algo guardado
+        current_audio_data = self.data[block][real_key].get("audio", {})
+
+        # Mantenemos lo que ya existía si no nos pasan un valor nuevo
+        final_script = (
+            script_path if script_path else current_audio_data.get("script_file")
+        )
+        final_audio = audio_path if audio_path else current_audio_data.get("audio_file")
+
+        # El estado solo será 'done' si tenemos ambos archivos
+        status = "done" if (final_script and final_audio) else "partial"
+
         self.data[block][real_key]["audio"] = {
-            "status": "done",
-            "script_file": str(script_path) if script_path else None,
-            "audio_file": str(audio_path) if audio_path else None,
+            "status": status,
+            "script_file": str(final_script) if final_script else None,
+            "audio_file": str(final_audio) if final_audio else None,
         }
         self._save()
 

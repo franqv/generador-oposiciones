@@ -169,6 +169,29 @@ def process_audio(state: OrchestratorState):
     print(f"   ▶️  Iniciando Subgrafo de Audio para Tema {topic_idx}...")
     audio_result = audio_app.invoke(audio_input)
 
+    # --- CORRECCIÓN DEFINITIVA: GUARDADO CONSCIENTE ---
+    script_path, audio_path = get_audio_paths(block, topic_idx, topic)
+
+    script_exists = script_path.exists() and script_path.stat().st_size > 0
+    audio_exists = audio_path.exists() and audio_path.stat().st_size > 0
+
+    if script_exists or audio_exists:
+        tracker.update_audio_status(
+            block,
+            topic,
+            script_path=str(script_path) if script_exists else None,
+            audio_path=str(audio_path) if audio_exists else None,
+        )
+        if audio_exists:
+            print(f"   💾 Progreso del audio y guion registrado en el tracker.")
+        else:
+            print(f"   💾 Progreso del guion registrado (Audio pendiente o fallido).")
+    else:
+        print(f"   ⚠️ Hubo un problema general, ni guion ni audio se generaron.")
+    # --------------------------------------------------
+
+    return {}
+
     # --- CORRECCIÓN 2: ACTUALIZACIÓN SEGURA DEL TRACKER ---
     final_audio_path = audio_result.get("audio_file_path", "")
 

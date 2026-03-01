@@ -7,6 +7,7 @@ from utils.state import AudioGraphState
 from utils.file_manager import get_audio_paths
 from utils.prompt_loader import load_prompt
 from langchain_core.output_parsers import StrOutputParser
+from utils.tracker import tracker
 
 # ¡NUEVO! Importación necesaria para el config de audio nativo
 from google.genai import types
@@ -67,6 +68,12 @@ DESCRIPCIONES VISUALES DISPONIBLES (Úsalas para enriquecer tus explicaciones):
         f.write(script_content)
 
     print(f"   ✅ Guion guardado en: {script_path.name}")
+
+    # --- GUARDADO PARCIAL INMEDIATO ---
+    tracker.update_audio_status(
+        state["current_block"], state["current_topic"], script_path=str(script_path)
+    )
+    # -----------------------------------------
 
     return {"masterclass_script": script_content}
 

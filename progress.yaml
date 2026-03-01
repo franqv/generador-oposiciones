@@ -48,6 +48,10 @@
       aplicaciones en la investigación.md
     status_text: done
   2. Modelado de problemas científicos.:
+    audio:
+      audio_file: output_audios\Bloque01\Tema02_Audio_2. Modelado de problemas científicos.wav
+      script_file: output_audios\Bloque01\Tema02_Guion_2. Modelado de problemas científicos.txt
+      status: done
     images:
     - file: output\Bloque01\img\T02_1.png
       prompt: 'Un diagrama de flujo profesional y limpio sobre fondo blanco que ilustre
@@ -80,6 +84,12 @@
     md_file: output\Bloque01\Tema 02. Modelado de problemas científicos.md
     status_text: done
   3. Programación estructurada y programación orientada a objetos.:
+    audio:
+      audio_file: output_audios\Bloque01\Tema03_Audio_3. Programación estructurada
+        y programación orientada a objetos.wav
+      script_file: output_audios\Bloque01\Tema03_Guion_3. Programación estructurada
+        y programación orientada a objetos.txt
+      status: done
     images:
     - file: output\Bloque01\img\T03_1.png
       prompt: 'Diagrama técnico limpio y minimalista sobre fondo blanco. Comparación
@@ -113,6 +123,12 @@
       a objetos.md
     status_text: done
   4. Programación en Python para ciencia de datos.:
+    audio:
+      audio_file: output_audios\Bloque01\Tema04_Audio_4. Programación en Python para
+        ciencia de datos.wav
+      script_file: output_audios\Bloque01\Tema04_Guion_4. Programación en Python para
+        ciencia de datos.txt
+      status: done
     images:
     - file: output\Bloque01\img\T04_1.png
       prompt: Una infografía técnica tipo "capas de cebolla" o pirámide invertida
@@ -141,6 +157,12 @@
     md_file: output\Bloque01\Tema 04. Programación en Python para ciencia de datos.md
     status_text: done
   5. Desarrollo de software abierto y metodologías ágiles.:
+    audio:
+      audio_file: output_audios\Bloque01\Tema05_Audio_5. Desarrollo de software abierto
+        y metodologías ágiles.wav
+      script_file: output_audios\Bloque01\Tema05_Guion_5. Desarrollo de software abierto
+        y metodologías ágiles.txt
+      status: done
     images:
     - file: output\Bloque01\img\T05_1.png
       prompt: 'Infografía técnica plana y limpia sobre el espectro de licencias de
@@ -161,6 +183,12 @@
       ágiles.md
     status_text: done
   6. Programación en entornos HPC (high performance computing, paralelización).:
+    audio:
+      audio_file: output_audios\Bloque01\Tema06_Audio_6. Programación en entornos
+        HPC (high performance computing, paralelización).wav
+      script_file: output_audios\Bloque01\Tema06_Guion_6. Programación en entornos
+        HPC (high performance computing, paralelización).txt
+      status: done
     images:
     - file: output\Bloque01\img\T06_1.png
       prompt: 'Diagrama técnico limpio y académico de la Taxonomía de Flynn. Dividido
@@ -193,6 +221,12 @@
     status_text: done
 'Bloque II: Matemáticas y Estadística Numérica':
   '10. Medidas descriptivas: media, mediana, varianza, percentiles.':
+    audio:
+      audio_file: output_audios\Bloque02\Tema10_Audio_10. Medidas descriptivas- media,
+        mediana, varianza, percentiles.wav
+      script_file: output_audios\Bloque02\Tema10_Guion_10. Medidas descriptivas- media,
+        mediana, varianza, percentiles.txt
+      status: done
     images:
     - file: output\Bloque02\img\T10_1.png
       prompt: 'Technical statistical diagram comparing Mean, Median, and Mode distributions.
@@ -227,6 +261,12 @@
       percentiles.md'
     status_text: done
   11. Estimación puntual y por intervalos de confianza.:
+    audio:
+      audio_file: output_audios\Bloque02\Tema11_Audio_11. Estimación puntual y por
+        intervalos de confianza.wav
+      script_file: output_audios\Bloque02\Tema11_Guion_11. Estimación puntual y por
+        intervalos de confianza.txt
+      status: done
     images:
     - file: output\Bloque02\img\T11_1.png
       prompt: 'A technical diagram illustrating the concepts of Bias and Variance
@@ -485,6 +525,12 @@
       y propagación.md'
     status_text: done
   8. Definición y propiedades de variables aleatorias.:
+    audio:
+      audio_file: output_audios\Bloque02\Tema08_Audio_8. Definición y propiedades
+        de variables aleatorias.wav
+      script_file: output_audios\Bloque02\Tema08_Guion_8. Definición y propiedades
+        de variables aleatorias.txt
+      status: done
     images:
     - file: output\Bloque02\img\T08_1.png
       prompt: Diagrama conceptual técnico y limpio sobre fondo blanco. A la izquierda,
@@ -518,6 +564,12 @@
     md_file: output\Bloque02\Tema 08. Definición y propiedades de variables aleatorias.md
     status_text: done
   9. Funciones de densidad y de distribución de probabilidad.:
+    audio:
+      audio_file: output_audios\Bloque02\Tema09_Audio_9. Funciones de densidad y de
+        distribución de probabilidad.wav
+      script_file: output_audios\Bloque02\Tema09_Guion_9. Funciones de densidad y
+        de distribución de probabilidad.txt
+      status: done
     images:
     - file: output\Bloque02\img\T09_1.png
       prompt: A didactic diagram comparing Probability Density Function (PDF) and
