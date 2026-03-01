@@ -4,22 +4,23 @@ from langgraph.graph import StateGraph, END
 from utils.state import OrchestratorState
 from utils.topics_index import OPOSICIONES_INDEX
 from utils.tracker import tracker
+from utils.file_manager import get_audio_paths
 
 from graphs.generator_graph import create_app
+from graphs.audio_graph import create_audio_app  # <--- NUEVO IMPORT
 
-# Instanciamos el grafo hijo (el que hace el trabajo duro)
+# Instanciamos los grafos hijos
 child_app = create_app()
+audio_app = create_audio_app()  # <--- NUEVA INSTANCIA
 
 
 def init_orchestrator(state: OrchestratorState):
-    """Carga los bloques iniciales y lee la configuración."""
+    """Solo carga los bloques, respeta la configuración que viene del main."""
     blocks = list(OPOSICIONES_INDEX.keys())
-    summary_flag = os.getenv("GENERATE_BLOCK_SUMMARY", "true").lower() == "true"
-    return {"blocks_queue": blocks, "generate_summary": summary_flag}
+    return {"blocks_queue": blocks}
 
 
 def prepare_next_block(state: OrchestratorState):
-    """Saca un bloque de la cola y prepara su lista de temas."""
     blocks = state["blocks_queue"].copy()
     next_block = blocks.pop(0)
     topics = OPOSICIONES_INDEX[next_block].copy()
@@ -30,19 +31,18 @@ def prepare_next_block(state: OrchestratorState):
         "blocks_queue": blocks,
         "current_block": next_block,
         "topics_queue": topics,
-        "block_text_history": [],  # Reseteamos historial para el nuevo bloque
+        "block_text_history": [],
         "block_image_history": [],
-        "current_topic_index": 0,
+        "current_topic_name": "",
+        # ELIMINADO: "current_topic_index": 0 (Para que no rompa la continuidad)
     }
 
 
 def process_topic(state: OrchestratorState):
-    """Procesa un tema: recupera del tracker o invoca al grafo hijo."""
     topics = state["topics_queue"].copy()
     topic = topics.pop(0)
     block = state["current_block"]
 
-    # Extraer número del tema
     match = re.search(r"\d+", topic)
     topic_idx = int(match.group()) if match else state["current_topic_index"] + 1
 
@@ -51,7 +51,9 @@ def process_topic(state: OrchestratorState):
 
     # --- RECUPERACIÓN ---
     if tracker.is_topic_fully_complete(block, topic):
-        print(f"   ✅ Tema {topic_idx} (Oficial) ya completado. Recuperando datos...")
+        print(
+            f"   ✅ Tema {topic_idx} completado. Recuperando datos de texto e imágenes..."
+        )
         topic_data = tracker.get_topic_data(block, topic)
 
         md_path = topic_data.get("md_file")
@@ -70,7 +72,7 @@ def process_topic(state: OrchestratorState):
                 entry = f"ID Referencia: {ref_id} | Título: {titulo} | Contenido visual: {img_entry['prompt']}"
                 history_images.append(entry)
 
-    # --- EJECUCIÓN (Llamada al subgrafo) ---
+    # --- EJECUCIÓN ---
     else:
         print(f"   ▶️  Procesando Tema {topic_idx}: {topic[:40]}...")
         initial_input = {
@@ -83,10 +85,8 @@ def process_topic(state: OrchestratorState):
             "block_history": [],
         }
 
-        # Invocamos el subgrafo entero. .invoke() devuelve el estado dict final.
         child_result = child_app.invoke(initial_input)
 
-        # Extraemos los resultados del hijo y los pasamos al historial del padre
         if child_result.get("generated_content"):
             history_text.append(child_result["generated_content"])
 
@@ -100,13 +100,117 @@ def process_topic(state: OrchestratorState):
     return {
         "topics_queue": topics,
         "current_topic_index": topic_idx,
+        "current_topic_name": topic,  # <--- Guardamos el nombre para pasarlo al audio
         "block_text_history": history_text,
         "block_image_history": history_images,
     }
 
 
+# --- NODO: PROCESAR AUDIO ---
+def process_audio(state: OrchestratorState):
+    block = state["current_block"]
+    topic = state["current_topic_name"]
+    topic_idx = state["current_topic_index"]
+
+    if not state.get("generate_audio", True):
+        print(
+            f"   ⏭️  Saltando generación de audio para el Tema {topic_idx} (Desactivado en main/.env)"
+        )
+        return {}
+
+    # 1. Comprobar si ya existe
+    if tracker.is_audio_complete(block, topic):
+        print(f"   ✅ Audio del Tema {topic_idx} ya completado. Saltando...")
+        return {}
+
+    # --- CORRECCIÓN 1: OBTENCIÓN ROBUSTA DEL TEXTO ---
+    source_text = ""
+    topic_data = tracker.get_topic_data(block, topic)
+    md_path = topic_data.get("md_file")
+
+    # Intentamos leerlo directamente del archivo Markdown ya generado en el disco
+    if md_path and os.path.exists(md_path):
+        try:
+            with open(md_path, "r", encoding="utf-8") as f:
+                source_text = f.read()
+        except Exception as e:
+            print(f"   ❌ Error leyendo fichero MD: {e}")
+
+    # Si falló (ej. no se había guardado en el tracker), usamos el buffer del historial
+    if not source_text and state.get("block_text_history"):
+        source_text = state["block_text_history"][-1]
+
+    # Si definitivamente está vacío, abortamos para no gastar tokens llamando a Gemini a lo tonto
+    if not source_text or not source_text.strip():
+        print(
+            f"   ❌ Error CRÍTICO: El texto del tema está vacío. Imposible generar audio."
+        )
+        return {}
+    # ------------------------------------------------
+
+    # 2. Preparar descripciones visuales
+    prefix = f"ID Referencia: {topic_idx}."
+    topic_images = [
+        img for img in state["block_image_history"] if img.startswith(prefix)
+    ]
+    image_descriptions = "\n".join(topic_images)
+
+    audio_input = {
+        "current_block": block,
+        "current_topic": topic,
+        "topic_index": topic_idx,
+        "source_text": source_text,
+        "image_descriptions": image_descriptions,
+        "masterclass_script": "",
+        "audio_file_path": "",
+    }
+
+    # 3. Invocar al subgrafo (Y nos guardamos el resultado)
+    print(f"   ▶️  Iniciando Subgrafo de Audio para Tema {topic_idx}...")
+    audio_result = audio_app.invoke(audio_input)
+
+    # --- CORRECCIÓN DEFINITIVA: GUARDADO CONSCIENTE ---
+    script_path, audio_path = get_audio_paths(block, topic_idx, topic)
+
+    script_exists = script_path.exists() and script_path.stat().st_size > 0
+    audio_exists = audio_path.exists() and audio_path.stat().st_size > 0
+
+    if script_exists or audio_exists:
+        tracker.update_audio_status(
+            block,
+            topic,
+            script_path=str(script_path) if script_exists else None,
+            audio_path=str(audio_path) if audio_exists else None,
+        )
+        if audio_exists:
+            print(f"   💾 Progreso del audio y guion registrado en el tracker.")
+        else:
+            print(f"   💾 Progreso del guion registrado (Audio pendiente o fallido).")
+    else:
+        print(f"   ⚠️ Hubo un problema general, ni guion ni audio se generaron.")
+    # --------------------------------------------------
+
+    return {}
+
+    # --- CORRECCIÓN 2: ACTUALIZACIÓN SEGURA DEL TRACKER ---
+    final_audio_path = audio_result.get("audio_file_path", "")
+
+    # Solo marcamos como completado si el subgrafo nos devuelve una ruta de audio válida
+    # y además confirmamos que ese archivo se ha creado físicamente en el disco.
+    if final_audio_path and os.path.exists(final_audio_path):
+        script_path, audio_path = get_audio_paths(block, topic_idx, topic)
+        tracker.update_audio_status(block, topic, str(script_path), str(audio_path))
+        print(f"   💾 Progreso del audio registrado en el tracker.")
+    else:
+        print(
+            f"   ⚠️ Hubo un problema, el audio no se generó. No se actualizará el tracker."
+        )
+    # ------------------------------------------------------
+
+    return {}
+
+
 def process_block_summary(state: OrchestratorState):
-    """Llama al subgrafo en modo resumen."""
     block = state["current_block"]
     print(f"   🧠 Generando Resumen Global para {block}...")
 
@@ -123,83 +227,70 @@ def process_block_summary(state: OrchestratorState):
         "block_image_history": state["block_image_history"],
     }
 
-    # Invocamos el subgrafo en modo resumen
     child_app.invoke(summary_input)
     return {}
 
 
-# --- ROUTERS (Deciden qué nodo va después) ---
-
-
+# --- ROUTERS ACTUALIZADOS ---
 def router_init(state: OrchestratorState):
-    """Después de iniciar, ¿hay bloques por procesar?"""
     return "prepare_next_block" if state["blocks_queue"] else END
 
 
 def router_topics(state: OrchestratorState):
-    """Después de un tema, ¿qué hacemos?"""
-    # 1. Si quedan temas en este bloque, procesamos el siguiente
     if state["topics_queue"]:
         return "process_topic"
 
-    # 2. Si no quedan temas, ¿hacemos resumen?
     if state.get("generate_summary", True):
         return "process_block_summary"
     else:
         print(
             f"   ⏭️  Saltando Resumen Global para {state['current_block']} (Configuración)"
         )
-        # 3. Si no hacemos resumen, pasamos directamente a evaluar si quedan bloques
         return "prepare_next_block" if state["blocks_queue"] else END
 
 
 def router_after_summary(state: OrchestratorState):
-    """Después del resumen, ¿quedan bloques?"""
     return "prepare_next_block" if state["blocks_queue"] else END
 
 
-# --- CONSTRUCCIÓN DEL GRAFO PADRE ---
+# --- CONSTRUCCIÓN DEL GRAFO ---
 def create_orchestrator():
     workflow = StateGraph(OrchestratorState)
 
-    # 1. Añadimos los NODOS reales
     workflow.add_node("init_orchestrator", init_orchestrator)
     workflow.add_node("prepare_next_block", prepare_next_block)
     workflow.add_node("process_topic", process_topic)
+    workflow.add_node("process_audio", process_audio)  # <--- NODO AÑADIDO
     workflow.add_node("process_block_summary", process_block_summary)
 
-    # 2. Definimos por dónde empieza
     workflow.set_entry_point("init_orchestrator")
 
-    # 3. Definimos las aristas y el enrutado CON MAPAS PARA EL DIAGRAMA
-
-    # Del init vamos a preparar bloque o terminamos
     workflow.add_conditional_edges(
         "init_orchestrator",
         router_init,
-        {"prepare_next_block": "prepare_next_block", END: END},  # <--- MAPA
+        {"prepare_next_block": "prepare_next_block", END: END},
     )
-
-    # De preparar bloque vamos directos a procesar tema
     workflow.add_edge("prepare_next_block", "process_topic")
 
-    # Después de un tema, el router decide (otro tema, resumen, fin o siguiente bloque)
+    # Después de procesar el tema crudo, SIEMPRE vamos a procesar su audio
+    workflow.add_edge("process_topic", "process_audio")  # <--- NUEVA RUTA LINEAL
+
+    # Después del audio, el router decide a dónde ir (otro tema o resumen)
     workflow.add_conditional_edges(
-        "process_topic",
+        "process_audio",
         router_topics,
         {
             "process_topic": "process_topic",
             "process_block_summary": "process_block_summary",
             "prepare_next_block": "prepare_next_block",
             END: END,
-        },  # <--- MAPA
+        },
     )
 
-    # Después del resumen, evaluamos si quedan más bloques
     workflow.add_conditional_edges(
         "process_block_summary",
         router_after_summary,
-        {"prepare_next_block": "prepare_next_block", END: END},  # <--- MAPA
+        {"prepare_next_block": "prepare_next_block", END: END},
     )
 
     return workflow.compile()

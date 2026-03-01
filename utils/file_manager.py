@@ -130,3 +130,30 @@ def save_markdown(block_name: str, raw_filename: str, content: str):
             return folder / simple_name
         except:
             return None
+
+
+def ensure_audio_folder(block_name: str) -> Path:
+    """Crea la carpeta output_audios/Bloque0X si no existe."""
+    folder_name = get_block_folder_name(block_name)  # Reutilizamos tu lógica de nombres
+    path = Path("output_audios") / folder_name
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
+def get_audio_paths(
+    block_name: str, topic_index: int, clean_topic_name: str
+) -> tuple[Path, Path]:
+    """
+    Devuelve las rutas para el guion (.txt) y el audio final (.wav).
+    """
+    folder = ensure_audio_folder(block_name)
+
+    # Usamos tu sanitize_filename para limpiar el nombre
+    safe_name = sanitize_filename(clean_topic_name)
+
+    script_filename = f"Tema{topic_index:02d}_Guion_{safe_name}.txt"
+
+    # --- CAMBIO AQUÍ: Cambiamos .mp3 por .wav ---
+    audio_filename = f"Tema{topic_index:02d}_Audio_{safe_name}.wav"
+
+    return folder / script_filename, folder / audio_filename
