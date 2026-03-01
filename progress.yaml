@@ -301,6 +301,11 @@
     md_file: output\Bloque02\Tema 11. Estimación puntual y por intervalos de confianza.md
     status_text: done
   '12. Pruebas de hipótesis: t-student, chi-cuadrado, ANOVA.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque02\Tema12_Guion_12. Pruebas de hipótesis- t-student,
+        chi-cuadrado, ANOVA.txt
+      status: partial
     images:
     - file: output\Bloque02\img\T12_1.png
       prompt: Technical statistical diagram illustrating Type I and Type II errors.
@@ -335,7 +340,12 @@
     status_text: done
   ? '13. Integración numérica: métodos básicos (rectángulo, trapecio, Simpson) y avanzados
     (cuadraturas de Gauss, métodos adaptativos).'
-  : images:
+  : audio:
+      audio_file: null
+      script_file: output_audios\Bloque02\Tema13_Guion_13. Integración numérica- métodos
+        básicos (rectángulo, trapecio, Simpson) y avanzados (cuadraturas d.txt
+      status: partial
+    images:
     - file: output\Bloque02\img\T13_1.png
       prompt: 'Diagrama técnico comparativo de integración numérica. Tres paneles
         horizontales. Panel 1: Regla del Rectángulo (barras escalonadas bajo una curva
@@ -366,6 +376,11 @@
       trapecio, Simpson) y avanzados (cuadraturas de Gauss, métodos adaptativos).md'
     status_text: done
   14. Resolución numérica de ecuaciones diferenciales ordinarias (ODE).:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque02\Tema14_Guion_14. Resolución numérica de
+        ecuaciones diferenciales ordinarias (ODE).txt
+      status: partial
     images:
     - file: output\Bloque02\img\T14_1.png
       prompt: 'Technical diagram comparing Euler method vs Exact Solution. A Cartesian
@@ -400,6 +415,11 @@
       ordinarias (ODE).md
     status_text: done
   15. Métodos de Euler, Runge-Kutta y sistemas rígidos.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque02\Tema15_Guion_15. Métodos de Euler, Runge-Kutta
+        y sistemas rígidos.txt
+      status: partial
     images:
     - file: output\Bloque02\img\T15_1.png
       prompt: Diagrama técnico matemático limpio sobre fondo blanco. Comparación visual
@@ -433,6 +453,11 @@
     md_file: output\Bloque02\Tema 15. Métodos de Euler, Runge-Kutta y sistemas rígidos.md
     status_text: done
   16. Ecuaciones en derivadas parciales (PDE) y esquemas de discretización.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque02\Tema16_Guion_16. Ecuaciones en derivadas
+        parciales (PDE) y esquemas de discretización.txt
+      status: partial
     images:
     - file: output\Bloque02\img\T16_1.png
       prompt: 'Technical diagram illustrating the classification of Partial Differential
@@ -467,6 +492,11 @@
       de discretización.md
     status_text: done
   17. Aplicaciones numéricas en simulaciones físicas y químicas.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque02\Tema17_Guion_17. Aplicaciones numéricas
+        en simulaciones físicas y químicas.txt
+      status: partial
     images:
     - file: output\Bloque02\img\T17_1.png
       prompt: 'Technical diagram comparing three discretization methods: Finite Difference
@@ -594,6 +624,11 @@
     status_text: done
 'Bloque III: Inteligencia Artificial y Machine Learning':
   18. Fundamentos del aprendizaje supervisado y no supervisado.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque03\Tema18_Guion_18. Fundamentos del aprendizaje
+        supervisado y no supervisado.txt
+      status: partial
     images:
     - file: output\Bloque03\img\T18_1.png
       prompt: 'Technical diagram of the Bias-Variance Tradeoff. On the left, four
@@ -625,6 +660,11 @@
       supervisado.md
     status_text: done
   19. Regresiones lineales y logísticas para predicción.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque03\Tema19_Guion_19. Regresiones lineales y
+        logísticas para predicción.txt
+      status: partial
     images:
     - file: output\Bloque03\img\T19_1.png
       prompt: Technical diagram of Linear Regression. A scatter plot with blue data
@@ -656,6 +696,11 @@
     md_file: output\Bloque03\Tema 19. Regresiones lineales y logísticas para predicción.md
     status_text: done
   '20. Algoritmos de clasificación: KNN, SVM, árboles de decisión.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque03\Tema20_Guion_20. Algoritmos de clasificación-
+        KNN, SVM, árboles de decisión.txt
+      status: partial
     images:
     - file: output\Bloque03\img\T20_1.png
       prompt: Technical diagram of K-Nearest Neighbors (KNN) classification. A 2D
@@ -687,6 +732,11 @@
       de decisión.md
     status_text: done
   '21. Redes neuronales artificiales: arquitectura, retropropagación y redes convolucionales (CNN).':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque03\Tema21_Guion_21. Redes neuronales artificiales-
+        arquitectura, retropropagación y redes convolucionales (CNN).txt
+      status: partial
     images:
     - file: output\Bloque03\img\T21_1.png
       prompt: 'Diagrama técnico y limpio de una neurona artificial comparada conceptualmente
@@ -722,6 +772,11 @@
       retropropagación y redes convolucionales (CNN).md
     status_text: done
   22. Aprendizaje profundo con frameworks como TensorFlow y PyTorch.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque03\Tema22_Guion_22. Aprendizaje profundo con
+        frameworks como TensorFlow y PyTorch.txt
+      status: partial
     images:
     - file: output\Bloque03\img\T22_1.png
       prompt: Diagrama técnico limpio y minimalista sobre fondo blanco. Comparación
@@ -755,6 +810,11 @@
     status_text: done
 'Bloque IV: Algoritmia Avanzada y Grafos':
   '23. Estructuras y recorridos en grafos: BFS, DFS, caminos mínimos.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque04\Tema23_Guion_23. Estructuras y recorridos
+        en grafos- BFS, DFS, caminos mínimos.txt
+      status: partial
     images:
     - file: output\Bloque04\img\T23_1.png
       prompt: 'Technical diagram comparing Adjacency Matrix vs Adjacency List. Left
@@ -786,6 +846,11 @@
       caminos mínimos.md
     status_text: done
   24. Algoritmos de grafos aplicados a redes y bioinformática.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque04\Tema24_Guion_24. Algoritmos de grafos aplicados
+        a redes y bioinformática.txt
+      status: partial
     images:
     - file: output\Bloque04\img\T24_1.png
       prompt: 'Technical diagram comparing Graph Representations. Left side: A visual
@@ -815,6 +880,11 @@
     md_file: output\Bloque04\Tema 24. Algoritmos de grafos aplicados a redes y bioinformática.md
     status_text: done
   '25. Resolución de problemas combinatorios: backtracking y programación dinámica.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque04\Tema25_Guion_25. Resolución de problemas
+        combinatorios- backtracking y programación dinámica.txt
+      status: partial
     images:
     - file: output\Bloque04\img\T25_1.png
       prompt: Diagrama técnico de un árbol de espacio de estados para el problema
@@ -847,6 +917,11 @@
       y programación dinámica.md
     status_text: done
   26. Aritmética de precisión y cómputo de grandes enteros.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque04\Tema26_Guion_26. Aritmética de precisión
+        y cómputo de grandes enteros.txt
+      status: partial
     images:
     - file: output\Bloque04\img\T26_1.png
       prompt: Technical diagram showing the memory layout of a Multiprecision Integer
@@ -868,6 +943,11 @@
       enteros.md
     status_text: done
   27. Transformada rápida de Fourier y análisis de señales.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque04\Tema27_Guion_27. Transformada rápida de
+        Fourier y análisis de señales.txt
+      status: partial
     images:
     - file: output\Bloque04\img\T27_1.png
       prompt: 'Technical diagram showing the decomposition of a complex signal. On
@@ -901,6 +981,11 @@
       señales.md
     status_text: done
   28. Simulaciones estocásticas con el método de Monte Carlo.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque04\Tema28_Guion_28. Simulaciones estocásticas
+        con el método de Monte Carlo.txt
+      status: partial
     images:
     - file: output\Bloque04\img\T28_1.png
       prompt: 'A comparative technical diagram showing Numerical Integration vs Monte
@@ -932,7 +1017,12 @@
 'Bloque IX: Temario Complementario (Legislación, Gestión y Específicos A1/A2)':
   ? '61. La Constitución Española de 1978: Derechos y deberes fundamentales. Políticas
     de igualdad de género y contra la violencia de género.'
-  : images:
+  : audio:
+      audio_file: null
+      script_file: output_audios\Bloque00\Tema61_Guion_61. La Constitución Española
+        de 1978- Derechos y deberes fundamentales. Políticas de igualdad de gén.txt
+      status: partial
+    images:
     - file: output\Bloque00\img\T61_1.png
       prompt: 'Diagrama piramidal técnico y minimalista sobre fondo blanco. La pirámide
         representa la jerarquía de protección de derechos en la Constitución Española.
@@ -968,7 +1058,12 @@
     status_text: done
   ? '62. Marco Administrativo: Ley 39/2015 (Procedimiento Administrativo Común) y
     Ley 40/2015 (Régimen Jurídico del Sector Público).'
-  : images:
+  : audio:
+      audio_file: null
+      script_file: output_audios\Bloque00\Tema62_Guion_62. Marco Administrativo- Ley
+        39-2015 (Procedimiento Administrativo Común) y Ley 40-2015 (Régimen Ju.txt
+      status: partial
+    images:
     - file: output\Bloque00\img\T62_1.png
       prompt: 'Diagrama conceptual limpio y profesional que muestre la división de
         la antigua Ley 30/1992 en dos bloques. A la izquierda: Ley 39/2015 (LPACAP)
@@ -998,6 +1093,11 @@
       Administrativo Común) y Ley 40-2015 (Régim.md
     status_text: done
   '63. Marco Normativo de la I+D+i: Ley 14/2011 de la Ciencia, la Tecnología y la Innovación (y sus modificaciones).':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque00\Tema63_Guion_63. Marco Normativo de la I+D+i-
+        Ley 14-2011 de la Ciencia, la Tecnología y la Innovación (y sus mod.txt
+      status: partial
     images:
     - file: output\Bloque00\img\T63_1.png
       prompt: 'Infografía lineal de tiempo (timeline) profesional y limpia sobre fondo
@@ -1030,7 +1130,12 @@
     status_text: done
   ? 64. El Sistema Español de Ciencia, Tecnología e Innovación (SECTI) y el Plan Estatal
     de Investigación Científica y Técnica.
-  : images:
+  : audio:
+      audio_file: null
+      script_file: output_audios\Bloque00\Tema64_Guion_64. El Sistema Español de Ciencia,
+        Tecnología e Innovación (SECTI) y el Plan Estatal de Investigació.txt
+      status: partial
+    images:
     - file: output\Bloque00\img\T64_1.png
       prompt: 'Diagrama jerárquico y cíclico de la planificación de I+D en España.
         Nivel superior: Estrategia Española (EECTI, largo plazo). Nivel medio: Plan
@@ -1060,6 +1165,11 @@
       Innovación (SECTI) y el Plan Estatal de Investi.md
     status_text: done
   '65. Programas Europeos: El Programa Marco de la Unión Europea (Horizonte Europa) y gestión de proyectos internacionales.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque00\Tema65_Guion_65. Programas Europeos- El
+        Programa Marco de la Unión Europea (Horizonte Europa) y gestión de proyec.txt
+      status: partial
     images:
     - file: output\Bloque00\img\T65_1.png
       prompt: 'Infografía técnica y limpia sobre la estructura de Horizonte Europa.
@@ -1093,7 +1203,12 @@
     status_text: done
   ? '66. Organización Institucional: Los Organismos Públicos de Investigación (OPIs).
     Estructura, naturaleza y funciones del CSIC.'
-  : images:
+  : audio:
+      audio_file: null
+      script_file: output_audios\Bloque00\Tema66_Guion_66. Organización Institucional-
+        Los Organismos Públicos de Investigación (OPIs). Estructura, natural.txt
+      status: partial
+    images:
     - file: output\Bloque00\img\T66_1.png
       prompt: 'Infografía técnica y limpia estilo diagrama de flujo corporativo sobre
         fondo blanco. Muestra el ''Ecosistema de los OPIs en España''. En la parte
@@ -1126,7 +1241,12 @@
     status_text: done
   ? '67. Diseño Asistido por Ordenador (CAD): Fundamentos y aplicaciones en el ámbito
     de la investigación (Tema específico de Técnicos Superiores).'
-  : images:
+  : audio:
+      audio_file: null
+      script_file: output_audios\Bloque00\Tema67_Guion_67. Diseño Asistido por Ordenador
+        (CAD)- Fundamentos y aplicaciones en el ámbito de la investigación.txt
+      status: partial
+    images:
     - file: output\Bloque00\img\T67_1.png
       prompt: Technical diagram comparing Bezier curves of degree 2 and 3. Show clearly
         the control points P0, P1, P2 (and P3), the control polygon (dashed lines
@@ -1161,6 +1281,11 @@
       y aplicaciones en el ámbito de la investig.md
     status_text: done
   68. Prevención de Riesgos Laborales aplicable a entornos de investigación, centros de cálculo y laboratorios.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque00\Tema68_Guion_68. Prevención de Riesgos Laborales
+        aplicable a entornos de investigación, centros de cálculo y labo.txt
+      status: partial
     images:
     - file: output\Bloque00\img\T68_1.png
       prompt: Technical diagram of a Risk Assessment Matrix. X-axis labeled 'Severidad'
@@ -1199,6 +1324,11 @@
     status_text: done
 'Bloque V: Agentes y Sistemas Complejos':
   '29. Sistemas multiagente: fundamentos, arquitecturas y tipos de agentes (reactivos, deliberativos e híbridos).':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque05\Tema29_Guion_29. Sistemas multiagente- fundamentos,
+        arquitecturas y tipos de agentes (reactivos, deliberativos e.txt
+      status: partial
     images:
     - file: output\Bloque05\img\T29_1.png
       prompt: Diagrama técnico minimalista y limpio sobre fondo blanco. Muestra el
@@ -1238,6 +1368,11 @@
       y tipos de agentes (reactivos, deliberativ.md
     status_text: done
   30. Protocolos de comunicación y negociación entre agentes.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque05\Tema30_Guion_30. Protocolos de comunicación
+        y negociación entre agentes.txt
+      status: partial
     images:
     - file: output\Bloque05\img\T30_1.png
       prompt: 'Diagrama técnico limpio y profesional de la estructura de un mensaje
@@ -1272,6 +1407,11 @@
       agentes.md
     status_text: done
   31. Aplicaciones en simulación social, robótica y logística.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque05\Tema31_Guion_31. Aplicaciones en simulación
+        social, robótica y logística.txt
+      status: partial
     images:
     - file: output\Bloque05\img\T31_1.png
       prompt: 'Diagrama de Venn profesional y minimalista con tres círculos grandes
@@ -1310,6 +1450,11 @@
       y logística.md
     status_text: done
   '32. Plataformas de desarrollo de agentes: JADE, MASON.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque05\Tema32_Guion_32. Plataformas de desarrollo
+        de agentes- JADE, MASON.txt
+      status: partial
     images:
     - file: output\Bloque05\img\T32_1.png
       prompt: 'Technical diagram of JADE Architecture. Central block labeled ''Main
@@ -1349,6 +1494,11 @@
       MASON.md
     status_text: done
   33. Modelado basado en agentes para sistemas complejos.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque05\Tema33_Guion_33. Modelado basado en agentes
+        para sistemas complejos.txt
+      status: partial
     images:
     - file: output\Bloque05\img\T33_1.png
       prompt: 'A split-screen educational diagram comparing ''Top-Down'' Equation
@@ -1385,6 +1535,11 @@
     status_text: done
 'Bloque VI: Tipología de Datos (Temporal, Espacial, Texto, Imagen)':
   '34. Modelado y predicción con series temporales: ARIMA, SARIMA.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque06\Tema34_Guion_34. Modelado y predicción con
+        series temporales- ARIMA, SARIMA.txt
+      status: partial
     images:
     - file: output\Bloque06\img\T34_1.png
       prompt: 'Technical diagram showing the decomposition of a time series into four
@@ -1412,6 +1567,11 @@
       ARIMA, SARIMA.md
     status_text: done
   35. Tratamiento de datos espaciales con GIS y análisis de patrones.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque06\Tema35_Guion_35. Tratamiento de datos espaciales
+        con GIS y análisis de patrones.txt
+      status: partial
     images:
     - file: output\Bloque06\img\T35_1.png
       prompt: 'Technical diagram comparing Vector vs Raster data models. Left side
@@ -1442,6 +1602,11 @@
       de patrones.md
     status_text: done
   '36. Procesamiento de imágenes: filtros, detección de bordes, segmentación.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque06\Tema36_Guion_36. Procesamiento de imágenes-
+        filtros, detección de bordes, segmentación.txt
+      status: partial
     images:
     - file: output\Bloque06\img\T36_1.png
       prompt: Technical diagram explaining 2D convolution. A 5x5 grid representing
@@ -1470,6 +1635,11 @@
       de bordes, segmentación.md
     status_text: done
   '37. Análisis de texto: tokenización, extracción de tópicos, NLP.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque06\Tema37_Guion_37. Análisis de texto- tokenización,
+        extracción de tópicos, NLP.txt
+      status: partial
     images:
     - file: output\Bloque06\img\T37_1.png
       prompt: 'Infografía de línea de tiempo horizontal estilo flat design, fondo
@@ -1507,6 +1677,11 @@
       de tópicos, NLP.md
     status_text: done
   38. Clasificación de documentos y sentimiento con aprendizaje automático.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque06\Tema38_Guion_38. Clasificación de documentos
+        y sentimiento con aprendizaje automático.txt
+      status: partial
     images:
     - file: output\Bloque06\img\T38_1.png
       prompt: 'Diagrama técnico horizontal de un flujo de trabajo de Procesamiento
@@ -1545,6 +1720,11 @@
       aprendizaje automático.md
     status_text: done
   39. Fusión de datos heterogéneos y multidimensionales.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque06\Tema39_Guion_39. Fusión de datos heterogéneos
+        y multidimensionales.txt
+      status: partial
     images:
     - file: output\Bloque06\img\T39_1.png
       prompt: 'Diagrama técnico y limpio del Modelo JDL de Fusión de Datos. Estructura
@@ -1578,6 +1758,11 @@
     status_text: done
 'Bloque VII: Gestión del Dato, Semántica y Open Science':
   40. Fundamentos de la Web Semántica y datos enlazados (Linked Data).:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema40_Guion_40. Fundamentos de la Web Semántica
+        y datos enlazados (Linked Data).txt
+      status: partial
     images:
     - file: output\Bloque07\img\T40_1.png
       prompt: 'Diagrama técnico de la ''Semantic Web Stack'' o ''Layer Cake'' del
@@ -1617,6 +1802,11 @@
       (Linked Data).md
     status_text: done
   41. Ontologías y esquemas RDF para modelado de conocimiento.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema41_Guion_41. Ontologías y esquemas RDF
+        para modelado de conocimiento.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T41_1.png
       prompt: 'Diagrama técnico de la ''Semantic Web Layer Cake'' o Pila de la Web
@@ -1647,6 +1837,11 @@
     md_file: output\Bloque07\Tema 41. Ontologías y esquemas RDF para modelado de conocimiento.md
     status_text: done
   42. Vocabularios, estándares abiertos y metadatos estructurados en repositorios científicos.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema42_Guion_42. Vocabularios, estándares
+        abiertos y metadatos estructurados en repositorios científicos.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T42_1.png
       prompt: 'A technical diagram illustrating the ''Interoperability Pyramid'' or
@@ -1679,6 +1874,11 @@
       estructurados en repositorios científicos.md
     status_text: done
   '43. Herramientas para datos conectados: SPARQL, Protégé.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema43_Guion_43. Herramientas para datos
+        conectados- SPARQL, Protégé.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T43_1.png
       prompt: 'A technical diagram of the Semantic Web Stack (Layer Cake). Layers
@@ -1707,6 +1907,11 @@
       Protégé.md
     status_text: done
   44. Interoperabilidad semántica en contextos científicos.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema44_Guion_44. Interoperabilidad semántica
+        en contextos científicos.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T44_1.png
       prompt: 'Diagrama técnico de la ''Pirámide de Interoperabilidad'' (EIF - European
@@ -1740,6 +1945,11 @@
     md_file: output\Bloque07\Tema 44. Interoperabilidad semántica en contextos científicos.md
     status_text: done
   45. Principios del acceso abierto (Open Access, Open Data).:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema45_Guion_45. Principios del acceso abierto
+        (Open Access, Open Data).txt
+      status: partial
     images:
     - file: output\Bloque07\img\T45_1.png
       prompt: 'Infografía moderna y limpia estilo ''flat design'' sobre la Taxonomía
@@ -1780,6 +1990,11 @@
       Open Data).md
     status_text: done
   '46. Licencias de datos: CC BY, CC0 y uso legal de datasets.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema46_Guion_46. Licencias de datos- CC
+        BY, CC0 y uso legal de datasets.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T46_1.png
       prompt: 'Diagrama de Venn técnico y limpio con tres conjuntos superpuestos.
@@ -1811,6 +2026,11 @@
       datasets.md
     status_text: done
   '47. Protocolos de acceso a datos abiertos: OAI-PMH, REST.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema47_Guion_47. Protocolos de acceso a
+        datos abiertos- OAI-PMH, REST.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T47_1.png
       prompt: Technical diagram of OAI-PMH architecture. On the left, a 'Data Provider'
@@ -1841,6 +2061,11 @@
       REST.md
     status_text: done
   48. Plataformas y portales de datos abiertos científicos.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema48_Guion_48. Plataformas y portales
+        de datos abiertos científicos.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T48_1.png
       prompt: 'Infografía técnica y limpia sobre la evolución de la ciencia. Izquierda:
@@ -1872,6 +2097,11 @@
     md_file: output\Bloque07\Tema 48. Plataformas y portales de datos abiertos científicos.md
     status_text: done
   49. Servicios web para visualización e interacción con datos.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema49_Guion_49. Servicios web para visualización
+        e interacción con datos.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T49_1.png
       prompt: Technical diagram comparing REST vs GraphQL architecture. On the left
@@ -1904,6 +2134,11 @@
       con datos.md
     status_text: done
   50. Integración de APIs abiertas en aplicaciones científicas.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema50_Guion_50. Integración de APIs abiertas
+        en aplicaciones científicas.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T50_1.png
       prompt: Diagrama técnico limpio y profesional de arquitectura RESTful. Debe
@@ -1935,6 +2170,11 @@
       científicas.md
     status_text: done
   51. Procesos de ingestión y normalización de datos crudos.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema51_Guion_51. Procesos de ingestión y
+        normalización de datos crudos.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T51_1.png
       prompt: 'Technical diagram of Lambda Architecture for Big Data. The image should
@@ -1964,6 +2204,11 @@
       crudos.md
     status_text: done
   52. Formatos abiertos y estructurados para preservación a largo plazo.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema52_Guion_52. Formatos abiertos y estructurados
+        para preservación a largo plazo.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T52_1.png
       prompt: 'Technical diagram of the OAIS (Open Archival Information System) Reference
@@ -1994,6 +2239,11 @@
       a largo plazo.md
     status_text: done
   '53. Repositorios digitales: institucionales y temáticos, estrategias de versionado y documentación de datasets.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema53_Guion_53. Repositorios digitales-
+        institucionales y temáticos, estrategias de versionado y documentación d.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T53_1.png
       prompt: 'Diagrama técnico detallado del Modelo de Referencia OAIS (ISO 14721).
@@ -2022,6 +2272,11 @@
       estrategias de versionado y documentac.md
     status_text: done
   54. Planes de gestión de datos (DMP) en proyectos de investigación.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema54_Guion_54. Planes de gestión de datos
+        (DMP) en proyectos de investigación.txt
+      status: partial
     images:
     - file: output\Bloque07\img\T54_1.png
       prompt: 'Infografía técnica plana y moderna sobre el ciclo de vida de los datos
@@ -2054,6 +2309,11 @@
       de investigación.md
     status_text: done
   55. Certificación y estándares para preservación digital (OAIS, ISO 16363).:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque07\Tema55_Guion_55. Certificación y estándares
+        para preservación digital (OAIS, ISO 16363).txt
+      status: partial
     images:
     - file: output\Bloque07\img\T55_1.png
       prompt: 'Diagrama técnico detallado del Modelo de Información OAIS. Fondo blanco.
@@ -2091,6 +2351,11 @@
     status_text: done
 'Bloque VIII: Aplicaciones Sectoriales':
   '56. Aplicaciones en bioinformática: análisis genómico y proteómico.':
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque08\Tema56_Guion_56. Aplicaciones en bioinformática-
+        análisis genómico y proteómico.txt
+      status: partial
     images:
     - file: output\Bloque08\img\T56_1.png
       prompt: 'Technical diagram of a Next Generation Sequencing (NGS) bioinformatics
@@ -2126,6 +2391,11 @@
       y proteómico.md
     status_text: done
   57. Modelado climático y simulación ambiental.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque08\Tema57_Guion_57. Modelado climático y simulación
+        ambiental.txt
+      status: partial
     images:
     - file: output\Bloque08\img\T57_1.png
       prompt: Technical diagram showing the primitive equations of atmospheric dynamics
@@ -2160,6 +2430,11 @@
     md_file: output\Bloque08\Tema 57. Modelado climático y simulación ambiental.md
     status_text: done
   58. Predicción de fallos y mantenimiento predictivo en ingeniería.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque08\Tema58_Guion_58. Predicción de fallos y
+        mantenimiento predictivo en ingeniería.txt
+      status: partial
     images:
     - file: output\Bloque08\img\T58_1.png
       prompt: 'Technical diagram of the P-F Curve (Potential Failure vs Functional
@@ -2191,6 +2466,11 @@
       en ingeniería.md
     status_text: done
   59. Modelado estadístico de datos económicos y sociales.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque08\Tema59_Guion_59. Modelado estadístico de
+        datos económicos y sociales.txt
+      status: partial
     images:
     - file: output\Bloque08\img\T59_1.png
       prompt: 'Infographic illustrating the taxonomy of statistical data types. Three
@@ -2231,6 +2511,11 @@
     md_file: output\Bloque08\Tema 59. Modelado estadístico de datos económicos y sociales.md
     status_text: done
   60. Análisis de datos en astrofísica y ciencias espaciales.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque08\Tema60_Guion_60. Análisis de datos en astrofísica
+        y ciencias espaciales.txt
+      status: partial
     images:
     - file: output\Bloque08\img\T60_1.png
       prompt: 'Technical diagram of the FITS file structure. Visual representation
