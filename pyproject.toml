@@ -1,9 +1,9 @@
 [project]
 name = "generador-oposiciones"
 version = "0.1.0"
-description = ""
+description = "Generador de temarios y audiolibros para oposiciones con IA"
 authors = [
-    {name = "Francisco Quintana Velasco",email = "f.quintana.velasco@gmail.com"}
+    {name = "Francisco Quintana Velasco", email = "f.quintana.velasco@gmail.com"}
 ]
 readme = "README.md"
 requires-python = ">=3.10,<4.0"
@@ -17,13 +17,17 @@ dependencies = [
     "jsonpatch (>=1.33,<2.0)",
     "fuzzywuzzy (>=0.18.0,<0.19.0)",
     "gtts (>=2.5.4,<3.0.0)",
-    "edge-tts (>=7.2.7,<8.0.0)",
-    "asyncio (>=4.0.0,<5.0.0)"
+    "edge-tts (>=7.2.7,<8.0.0)"
 ]
 
+[tool.poetry]
+# Esto mapea tus carpetas dentro de 'src' para que sean importables directamente
+packages = [
+    { include = "utils", from = "src" },
+    { include = "nodes", from = "src" },
+    { include = "graphs", from = "src" }
+]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
-
-package-mode = false

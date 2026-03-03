@@ -1,5 +1,7 @@
 import os
-import wave  # <--- NUEVO IMPORT: Para construir el archivo WAV
+import wave  # Para construir el archivo WAV (Opción Gemini)
+import asyncio  # <--- NUEVO IMPORT: Para Edge TTS
+import edge_tts  # <--- NUEVO IMPORT: Para Edge TTS
 from gtts import gTTS
 from langchain_core.prompts import ChatPromptTemplate
 from utils.config import get_gemini_text_model, get_gemini_audio_client
@@ -9,7 +11,7 @@ from utils.prompt_loader import load_prompt
 from langchain_core.output_parsers import StrOutputParser
 from utils.tracker import tracker
 
-# ¡NUEVO! Importación necesaria para el config de audio nativo
+# Importación necesaria para el config de audio nativo (Opción Gemini)
 from google.genai import types
 
 
@@ -79,7 +81,7 @@ DESCRIPCIONES VISUALES DISPONIBLES (Úsalas para enriquecer tus explicaciones):
 
 
 def generate_audio_node(state: AudioGraphState):
-    """Nodo 2: Toma el guion y genera el archivo de audio con Gemini Native Audio."""
+    """Nodo 2: Toma el guion y genera el archivo de audio con el motor seleccionado."""
     print(f"--- 🎧 Grabando audio para: {state['current_topic']} ---")
 
     script_path, audio_path = get_audio_paths(
@@ -96,11 +98,37 @@ def generate_audio_node(state: AudioGraphState):
         print("   ❌ Error: No hay guion para generar el audio.")
         return {"audio_file_path": ""}
 
-    print("   -> Sintetizando voz con Gemini 2.5 Flash Native Audio...")
+    # ==========================================
+    # OPCIÓN 1: Edge TTS (ACTIVA - Gratis, voz española, sin límites)
+    # ==========================================
+    print("   -> Sintetizando voz con Edge TTS (Voz: Álvaro - es-ES)...")
+    try:
+        VOICE = "es-ES-AlvaroNeural"  # Voz de catedrático español
+
+        async def _generate_audio():
+            communicate = edge_tts.Communicate(script_text, VOICE)
+            await communicate.save(str(audio_path))
+
+        asyncio.run(_generate_audio())
+
+        if audio_path.exists() and audio_path.stat().st_size > 0:
+            print(f"   ✅ Audio PRO guardado en: {audio_path.name}")
+            return {"audio_file_path": str(audio_path)}
+        else:
+            print(
+                "   ❌ Error: El proceso terminó pero el archivo de audio está vacío."
+            )
+            return {"audio_file_path": ""}
+
+    except Exception as e:
+        print(f"   ❌ Error generando audio con Edge TTS: {e}")
+        return {"audio_file_path": ""}
 
     # ==========================================
-    # OPCIÓN 1: Gemini Native Audio (Profesional)
+    # OPCIÓN 2: Gemini Native Audio (COMENTADA)
     # ==========================================
+    """
+    print("   -> Sintetizando voz con Gemini 2.5 Flash Native Audio...")
     try:
         # Obtenemos el cliente con la API KEY gratuita
         client = get_gemini_audio_client()
@@ -115,7 +143,7 @@ def generate_audio_node(state: AudioGraphState):
             "INSTRUCCIONES DE LOCUCIÓN: Actúa como un locutor profesional. "
             "Lee el siguiente guion estrictamente con acento de España (castellano peninsular puro). "
             "Tu tono debe ser el de un catedrático de universidad: solemne, grave, pausado, didáctico y con autoridad. "
-            "No leas estas instrucciones en voz alta, comienza directamente con el guion:\n\n"
+            "No leas estas instrucciones en voz alta, comienza directamente con el guion:\\n\\n"
         )
 
         audio_prompt = director_notes + script_text
@@ -126,7 +154,6 @@ def generate_audio_node(state: AudioGraphState):
             contents=audio_prompt,
             config=types.GenerateContentConfig(
                 response_modalities=["AUDIO"],
-                # Si en el futuro quieres cambiar la voz (Aoede, Puck, Charon, Kore, Fenrir):
                 # --- APLICAMOS LA VOZ DE CHARON ---
                 speech_config=types.SpeechConfig(
                     voice_config=types.VoiceConfig(
@@ -146,14 +173,13 @@ def generate_audio_node(state: AudioGraphState):
                 break
 
         if audio_bytes:
-            # --- CAMBIO CRÍTICO: Construimos la cabecera del WAV en lugar de escribir en crudo ---
+            # --- Construimos la cabecera del WAV ---
             with wave.open(str(audio_path), "wb") as wav_file:
                 wav_file.setnchannels(1)  # 1 Canal (Mono)
                 wav_file.setsampwidth(2)  # 16 bits (2 bytes por muestra)
                 wav_file.setframerate(24000)  # Tasa de muestreo de Gemini: 24kHz
                 wav_file.writeframes(audio_bytes)
-            # ------------------------------------------------------------------------------------
-
+            
             print(f"   ✅ Audio PRO guardado en: {audio_path.name}")
             return {"audio_file_path": str(audio_path)}
         else:
@@ -163,9 +189,10 @@ def generate_audio_node(state: AudioGraphState):
     except Exception as e:
         print(f"   ❌ Error generando audio con Gemini: {e}")
         return {"audio_file_path": ""}
+    """
 
     # ==========================================
-    # OPCIÓN 2: gTTS (Local y básica) - COMENTADA
+    # OPCIÓN 3: gTTS (Local y básica) - COMENTADA
     # ==========================================
     """
     from gtts import gTTS

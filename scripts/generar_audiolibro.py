@@ -1,24 +1,35 @@
 import os
-import wave
+import json
 import subprocess
 from pathlib import Path
 
 
-def get_wav_duration_ms(file_path: Path) -> int:
-    """Lee la duración de un archivo WAV en milisegundos sin cargarlo entero en RAM."""
+def get_mp3_duration_ms(file_path: Path) -> int:
+    """Lee la duración de un archivo MP3 usando ffprobe (incluido con FFmpeg)."""
+    cmd = [
+        "ffprobe",
+        "-v",
+        "quiet",
+        "-print_format",
+        "json",
+        "-show_format",
+        str(file_path),
+    ]
     try:
-        with wave.open(str(file_path), "rb") as w:
-            frames = w.getnframes()
-            rate = w.getframerate()
-            duration_ms = int((frames / float(rate)) * 1000)
-            return duration_ms
+        # Ejecutamos ffprobe y capturamos su salida en formato JSON
+        result = subprocess.run(
+            cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, check=True
+        )
+        info = json.loads(result.stdout)
+        duration_sec = float(info["format"]["duration"])
+        return int(duration_sec * 1000)
     except Exception as e:
-        print(f"⚠️ Error leyendo {file_path.name}: {e}")
+        print(f"⚠️ Error leyendo duración de {file_path.name}: {e}")
         return 0
 
 
 def build_audiobook():
-    print("📚 Iniciando construcción del Audiolibro...")
+    print("📚 Iniciando construcción del Audiolibro a partir de los MP3...")
     base_dir = Path("output_audios")
 
     if not base_dir.exists():
@@ -34,7 +45,7 @@ def build_audiobook():
     metadata_lines = [
         ";FFMETADATA1",
         "title=Temario Completo de Oposiciones",
-        "artist=Profesor IA (Gemini)",
+        "artist=Profesor Álvaro (IA)",
         "album=Oposiciones 2026",
         "",
     ]
@@ -43,12 +54,12 @@ def build_audiobook():
     total_files = 0
 
     for bloque in bloques:
-        # Encontrar y ordenar los audios del bloque
-        audios = sorted(bloque.glob("Tema*_Audio_*.wav"))
+        # --- CAMBIO AQUÍ: Ahora buscamos archivos .mp3 ---
+        audios = sorted(bloque.glob("Tema*_Audio_*.mp3"))
 
         for audio in audios:
             total_files += 1
-            duration_ms = get_wav_duration_ms(audio)
+            duration_ms = get_mp3_duration_ms(audio)
 
             if duration_ms == 0:
                 continue
@@ -59,7 +70,7 @@ def build_audiobook():
             )  # as_posix asegura barras normales '/'
             concat_lines.append(f"file '{abs_path}'")
 
-            # 2. Extraer nombre limpio para el capítulo (Ej: "Tema01_Audio_1. Panorama.wav" -> "1. Panorama")
+            # 2. Extraer nombre limpio para el capítulo (Ej: "Tema01_Audio_1. Panorama.mp3" -> "1. Panorama")
             clean_title = audio.stem.split("_Audio_")[-1]
             chapter_title = f"{bloque.name} - {clean_title}"
 
@@ -77,7 +88,7 @@ def build_audiobook():
             )
 
     if total_files == 0:
-        print("❌ No se encontraron archivos .wav válidos.")
+        print("❌ No se encontraron archivos .mp3 válidos.")
         return
 
     # Guardar archivos temporales para FFmpeg
@@ -92,10 +103,10 @@ def build_audiobook():
         f.write("\n".join(metadata_lines))
 
     print(
-        f"\n🚀 Compilando y comprimiendo {total_files} audios... (Esto puede tardar unos minutos)"
+        f"\n🚀 Compilando y empaquetando {total_files} audios... (Esto puede tardar unos minutos)"
     )
 
-    # Comando FFmpeg: concatena, inyecta metadatos, y comprime a AAC (calidad voz 64k)
+    # Comando FFmpeg: concatena MP3s, inyecta metadatos, y comprime a AAC (formato M4B)
     ffmpeg_cmd = [
         "ffmpeg",
         "-y",  # Sobrescribir si existe
@@ -110,7 +121,7 @@ def build_audiobook():
         "-map_metadata",
         "1",  # Usar metadatos del archivo 2 (índice 1)
         "-c:a",
-        "aac",  # Compresión moderna estándar
+        "aac",  # Compresión moderna estándar (necesaria para m4b)
         "-b:a",
         "64k",  # Bitrate perfecto para voz
         str(output_file),
@@ -124,9 +135,8 @@ def build_audiobook():
             f"\n🎉 ¡Audiolibro completado con éxito! Guardado como: {output_file.name}"
         )
     except FileNotFoundError:
-        print("\n❌ Error CRÍTICO: No se ha encontrado 'ffmpeg' en tu sistema.")
         print(
-            "Por favor, instala FFmpeg (ej: winget install ffmpeg) y reinicia la terminal."
+            "\n❌ Error CRÍTICO: No se ha encontrado 'ffmpeg' o 'ffprobe' en tu sistema."
         )
     except subprocess.CalledProcessError as e:
         print(f"\n❌ Error de FFmpeg al compilar el audio. Código: {e.returncode}")
