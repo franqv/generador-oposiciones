@@ -1,77 +1,105 @@
-# 📚 Generador Automático de Temarios (Oposiciones)
+# 📚 Generador de Temarios y Audiolibros de Oposiciones con IA
 
-Este proyecto es una herramienta avanzada basada en Inteligencia Artificial diseñada para generar de forma autónoma, estructurada y visual temarios completos para oposiciones. 
+> **Transforma un índice de temas en una Academia Digital completa.**
+> Genera temarios detallados en Markdown con diagramas, guiones de podcast adaptados pedagógicamente y **audiolibros completos** narrados por voces neuronales de alta calidad (Castellano), todo de forma automática.
 
-Utiliza la potencia de los modelos de Gemini (texto e imagen) orquestados mediante **LangGraph**, permitiendo generar el contenido en texto Markdown, inyectar conceptos clave, crear diagramas explicativos y generar resúmenes globales por bloques.
+## 🚀 Características
 
----
+- **Redacción Académica:** Utiliza **Google Gemini** para investigar y redactar temas completos, rigurosos y estructurados (Markdown).
+- **Ilustraciones Técnicas:** Genera descripciones visuales y diagramas para enriquecer los apuntes.
+- **Profesor Virtual:** Convierte el temario técnico en una "Masterclass" hablada, con tono solemne, didáctico y cercano.
+- **Narración Neuronal (Edge TTS):** Genera audio ilimitado y gratuito usando la voz `es-ES-AlvaroNeural` (Microsoft Azure), con acento de España y calidad de estudio.
+- **Resiliencia Total:** Sistema de guardado parcial mediante `progress.yaml`. Si la generación se corta, puedes retomarla exactamente donde se quedó.
+- **Audiolibro Final (.m4b):** Script automático que une todos los temas, añade metadatos y crea un archivo de audiolibro con capítulos navegables.
 
-## 🏗️ Arquitectura del Sistema
+## 🛠️ Requisitos Previos
 
-El sistema utiliza una **Arquitectura de Grafos Padre-Hijo (Subgrafos)** para mantener el código limpio, escalable y tolerante a fallos.
+1. **Python 3.10+**
+2. **Poetry** (Gestor de dependencias):
+   ```bash
+   pip install poetry
+   ```
+3. **FFmpeg** (Necesario para compilar el audiolibro):
+   - **Windows:** `winget install --id Gyan.FFmpeg -e` (Reiniciar terminal tras instalar).
+   - **Mac:** `brew install ffmpeg`
+   - **Linux:** `sudo apt install ffmpeg`
 
-### 1. Grafo Orquestador (Padre)
-Es el "cerebro" general de la aplicación. Se encarga de leer el índice del temario, gestionar las colas de bloques y temas, recuperar el historial si el programa se pausó, y decidir cuándo llamar al generador de temas o al generador de resúmenes.
+## 📦 Instalación
 
-![Diagrama del Orquestador](documentation/diagrama_orquestador.png)
+1. Clona el repositorio y entra en la carpeta:
+   ```bash
+   git clone [https://github.com/tu-usuario/generador-oposiciones.git](https://github.com/tu-usuario/generador-oposiciones.git)
+   cd generador-oposiciones
+   ```
 
-* **`init_orchestrator`**: Carga el índice y la configuración.
-* **`prepare_next_block`**: Prepara la cola de temas para un bloque específico.
-* **`process_topic`**: Delega la generación de un tema concreto al *Grafo Generador* (Hijo) o recupera los datos de `progress.yaml` si ya estaba hecho.
-* **`process_block_summary`**: Al terminar un bloque, compila el historial de texto e imágenes y genera un resumen global y un mapa mental.
+2. Instala las dependencias con Poetry:
+   ```bash
+   poetry install
+   ```
 
-### 2. Grafo Generador (Hijo)
-Es el "obrero" especializado. Recibe un único tema, lo procesa y devuelve los resultados al orquestador.
+3. Configura tus credenciales:
+   - Crea un archivo `.env` en la raíz (puedes usar `example.env` como base).
+   - Pega tu `GOOGLE_API_KEY`.
 
-![Diagrama del Generador](documentation/diagrama_generador.png)
+## ▶️ Uso
 
-* **`topic_node`**: Genera el contenido Markdown del tema, extrae conceptos clave y propone prompts para generar imágenes explicativas.
-* **`image_node`**: Toma los prompts visuales y genera las imágenes (PNG) guardándolas en disco y registrando las referencias (Ej: *Ref 5.1: Ciclo de Vida*).
+El proyecto está estructurado en scripts ejecutables situados en la carpeta `scripts/`. Debes ejecutarlos desde la raíz del proyecto usando `poetry run`.
 
----
-
-## ✨ Características Principales
-
-* **Persistencia Inteligente (`progress.yaml`)**: El sistema guarda el progreso en tiempo real. Si la ejecución se detiene por un error de red o límite de cuota, al volver a arrancar leerá el tracker y **saltará los temas ya generados**, ahorrando tiempo y costes de API.
-* **Manejo Seguro de Archivos**: Sanitización automática de títulos para evitar errores del sistema operativo (caracteres ilegales, rutas largas).
-* **Referencias Cruzadas**: Las imágenes generadas se catalogan y se pasan al nodo de resumen, permitiendo al LLM hacer referencias cruzadas perfectas en el texto final (ej. *"Como se observa en la Referencia 3.2..."*).
-* **Resúmenes Opcionales**: Controlable mediante variables de entorno.
-
----
-
-## 🚀 Configuración y Uso
-
-### 1. Variables de Entorno (`.env`)
-Asegúrate de configurar tus preferencias en un archivo `.env` en la raíz del proyecto:
-
-```env
-# Configuración del flujo
-# true = Genera el resumen y el mapa mental al acabar el bloque
-# false = Se salta el resumen (ideal para pruebas rápidas)
-GENERATE_BLOCK_SUMMARY=true
-```
-
-### 2. Definición del Temario
-El índice de temas debe definirse en `utils/topics_index.py` bajo el diccionario `OPOSICIONES_INDEX`.
-
-### 3. Ejecución
-Para lanzar la generación del temario, simplemente ejecuta el orquestador principal:
+### 1. Generar Temarios y Audios (El Orquestador)
+Este es el script principal. Lee el índice de temas, comprueba qué falta en `progress.yaml` y genera el contenido pendiente.
 
 ```bash
-python main.py
+poetry run python scripts/main.py
+```
+* **Salida Texto:** `output/BloqueX/` (Archivos `.md` e imágenes).
+* **Salida Audio:** `output_audios/BloqueX/` (Archivos `.txt` guion y `.mp3` audio).
+
+### 2. Sincronizar Estado (Mantenimiento)
+Si has borrado archivos manualmente o el `progress.yaml` se ha desincronizado, ejecuta este script. Escaneará tu disco duro y actualizará la base de datos de progreso automáticamente.
+
+```bash
+poetry run python scripts/sync_tracker.py
 ```
 
-## 📁 Estructura de Salida
-Los archivos generados se organizan automáticamente de forma limpia:
+### 3. Crear el Audiolibro Final 🎧
+Cuando tengas varios temas generados (o el temario completo), este script unirá todos los MP3 en un único archivo `.m4b` con capítulos.
+
+```bash
+poetry run python scripts/generar_audiolibro.py
+```
+* **Salida:** Un archivo `Temario_Audiolibro.m4b` en la raíz del proyecto, listo para escuchar en tu móvil.
+
+## 📂 Estructura del Proyecto
 
 ```text
-output/
-├── Bloque01/
-│   ├── Tema 01. Panorama actual.md
-│   ├── Tema 02. Modelado de problemas.md
-│   ├── Resumen_BloqueI.md
-│   └── img/
-│       ├── T01_1.png
-│       ├── T01_2.png
-│       └── B01_Map_1.png
+.
+├── src/                    # Código fuente (Librería interna)
+│   ├── graphs/             # Lógica de LangGraph (Orquestador)
+│   ├── nodes/              # Nodos de generación (Texto, Audio, Imágenes)
+│   └── utils/              # Herramientas (Config, Archivos, Tracker)
+│
+├── scripts/                # Scripts ejecutables
+│   ├── main.py             # Punto de entrada principal
+│   ├── sync_tracker.py     # Reparador de estado
+│   └── generar_audiolibro.py # Compilador FFmpeg (.mp3 a .m4b)
+│
+├── output/                 # 📄 SALIDA DE TEXTO (Temarios .md e Imágenes)
+├── output_audios/          # 🎧 SALIDA DE AUDIO (Guiones .txt y Audios .mp3)
+├── progress.yaml           # 💾 BASE DE DATOS DE ESTADO (No borrar)
+├── masterclass_prompt.txt  # Prompt del sistema (Personalidad del profesor)
+├── pyproject.toml          # Configuración de dependencias
+├── .env                    # Variables de entorno (API Keys)
+└── README.md               # Documentación
 ```
+
+## 🤖 Tecnologías
+
+- **LangChain & LangGraph:** Orquestación de flujos de IA.
+- **Google Gemini API:** Generación de contenido multimodal (Texto e Imágenes).
+- **Edge TTS:** Síntesis de voz neuronal gratuita.
+- **FFmpeg:** Procesamiento de audio digital.
+
+## 📝 Licencia
+
+Este proyecto es de uso personal y educativo.
+Autor: Francisco Quintana Velasco
