@@ -154,6 +154,7 @@ def get_audio_paths(
     script_filename = f"Tema{topic_index:02d}_Guion_{safe_name}.txt"
 
     # --- CAMBIO AQUÍ: Cambiamos .mp3 por .wav ---
-    audio_filename = f"Tema{topic_index:02d}_Audio_{safe_name}.wav"
+    audio_filename = f"Tema{topic_index:02d}_Audio_{safe_name}.mp3"
+    # audio_filename = f"Tema{topic_index:02d}_Audio_{safe_name}.wav"
 
     return folder / script_filename, folder / audio_filename
