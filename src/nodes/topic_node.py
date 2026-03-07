@@ -17,6 +17,7 @@ def generate_topic_node(state: GraphState):
     original_topic_str = state["original_topic"]
     block = state["current_block"]
     topic_idx = state["current_topic_index"]
+    subtopics = state.get("subtopics", [])  # <--- RECUPERAMOS SUBTEMAS
 
     # 1. Construcción del Nombre de Archivo "Canónico"
     # Quitamos el número que venga en el string original para poner el nuestro formateado
@@ -64,18 +65,29 @@ def generate_topic_node(state: GraphState):
     llm = get_gemini_text_model()
     structured_llm = llm.with_structured_output(TopicOutput)
 
+    # --- LÓGICA DE SUBTEMAS EN EL PROMPT ---
+    human_msg = f"Desarrolla el tema oficial nº {topic_idx}: '{original_topic_str}'. \nContexto del bloque: {block}"
+
+    if subtopics and len(subtopics) > 0:
+        subtopics_formatted = "\n".join([f"- {st}" for st in subtopics])
+        human_msg += f"\n\n📋 PUNTOS OBLIGATORIOS A TRATAR (ÍNDICE OFICIAL):\n{subtopics_formatted}\n\nAsegúrate de cubrir cada uno de estos epígrafes con detalle."
+    # ---------------------------------------
+
     prompt = ChatPromptTemplate.from_messages(
         [
             ("system", system_prompt_text),
-            # Le pasamos el string original para que sepa qué tema es
+            # Le pasamos el string original (y los subtemas si existen)
             (
                 "human",
-                f"Desarrolla el tema oficial nº {topic_idx}: '{original_topic_str}'. \nContexto del bloque: {block}",
+                human_msg,
             ),
         ]
     )
 
     chain = prompt | structured_llm
+
+    # Pasamos las variables aunque en este caso van inyectadas en el string human_msg
+    # pero mantenemos el dict por si usas variables {var} en el prompt
     result: TopicOutput = chain.invoke(
         {"topic": original_topic_str, "current_block": block}
     )

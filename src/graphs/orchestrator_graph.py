@@ -23,7 +23,18 @@ def init_orchestrator(state: OrchestratorState):
 def prepare_next_block(state: OrchestratorState):
     blocks = state["blocks_queue"].copy()
     next_block = blocks.pop(0)
-    topics = OPOSICIONES_INDEX[next_block].copy()
+
+    # --- CAMBIO PARA SOPORTAR SUBTEMAS ---
+    # El índice puede devolver una lista de strings (viejo) o un diccionario (nuevo)
+    raw_topics = OPOSICIONES_INDEX[next_block]
+
+    if isinstance(raw_topics, dict):
+        # Si es diccionario, sacamos las claves (los títulos de los temas)
+        topics = list(raw_topics.keys())
+    else:
+        # Si es lista, la copiamos tal cual
+        topics = raw_topics.copy()
+    # -------------------------------------
 
     print(f"\n🚀 === BLOQUE: {next_block} === 🚀")
 
@@ -42,6 +53,15 @@ def process_topic(state: OrchestratorState):
     topics = state["topics_queue"].copy()
     topic = topics.pop(0)
     block = state["current_block"]
+
+    # --- EXTRACCIÓN DE SUBTEMAS ---
+    # Buscamos en el índice original si este tema tiene subapartados
+    block_data = OPOSICIONES_INDEX[block]
+    subtopics_list = []
+
+    if isinstance(block_data, dict) and topic in block_data:
+        subtopics_list = block_data[topic]
+    # ------------------------------
 
     match = re.search(r"\d+", topic)
     topic_idx = int(match.group()) if match else state["current_topic_index"] + 1
@@ -80,6 +100,7 @@ def process_topic(state: OrchestratorState):
             "current_block": block,
             "current_topic_index": topic_idx,
             "original_topic": topic,
+            "subtopics": subtopics_list,  # <--- PASAMOS LOS SUBTEMAS AL HIJO
             "image_prompts": [],
             "block_image_history": [],
             "block_history": [],
@@ -101,6 +122,7 @@ def process_topic(state: OrchestratorState):
         "topics_queue": topics,
         "current_topic_index": topic_idx,
         "current_topic_name": topic,  # <--- Guardamos el nombre para pasarlo al audio
+        "current_subtopics": subtopics_list,  # <--- Guardamos en estado por si acaso
         "block_text_history": history_text,
         "block_image_history": history_images,
     }

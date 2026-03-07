@@ -10,7 +10,8 @@ class GraphState(TypedDict):
     # DATOS DE CONTROL
     current_block: str
     current_topic_index: int  # Ej: 1
-    original_topic: str  # NUEVO: "1. Panorama actual..." (Inmutable)
+    original_topic: str  # "1. Panorama actual..." (Inmutable)
+    subtopics: List[str]  # Lista de epígrafes del tema
 
     # RESULTADOS DEL LLM
     current_topic: str  # El título generado/refinado por el LLM
@@ -33,14 +34,21 @@ class OrchestratorState(TypedDict):
     blocks_queue: List[str]
     current_block: str
 
-    topics_queue: List[str]
+    topics_queue: List[
+        str
+    ]  # Ahora almacenará tuplas o diccionarios, o lo gestionamos en el nodo
+    # NOTA: Para no romper la cola simple de strings, mantendremos topics_queue como str
+    # y buscaremos los subtemas en el índice cuando procesemos el tema.
+
     current_topic_index: int
     current_topic_name: str
+    current_subtopics: List[str]
 
     block_text_history: List[str]
     block_image_history: List[str]
 
     generate_summary: bool
+    generate_audio: bool
 
 
 class AudioGraphState(TypedDict):
