@@ -1,0 +1,1659 @@
+'Bloque I: Matemáticas - Álgebra Lineal y Geometría':
+  Tema 1. Espacios vectoriales.:
+    audio:
+      audio_file: null
+      script_file: output_audios\Bloque01\Tema01_Guion_Tema 1. Espacios vectoriales.txt
+      status: partial
+    images:
+    - file: output\Bloque01\img\T01_1.png
+      prompt: Diagrama técnico en 3D sobre fondo blanco. Representación geométrica
+        de la dependencia e independencia lineal en R3. Mostrar tres vectores (flechas)
+        partiendo del origen. En un lado, tres vectores coplanarios (dependientes)
+        en color rojo corporativo. En el otro lado, tres vectores que no están en
+        el mismo plano, abarcando volumen (independientes) en color azul marino. Estilo
+        académico, limpio, líneas vectoriales finas, texto mínimo o icónico.
+      status: done
+      title: 'Referencia 1.1: Representación geométrica de la dependencia lineal en
+        R3'
+    - file: output\Bloque01\img\T01_2.png
+      prompt: Infografía geométrica estilo flat sobre fondo blanco. Representación
+        de la intersección y suma directa de subespacios en R3. Mostrar dos planos
+        semitransparentes (uno azul claro, otro gris claro) que se intersecan en una
+        línea recta (marcada en rojo oscuro). Etiquetas matemáticas mínimas. Estilo
+        de libro de texto universitario, preciso y claro.
+      status: done
+      title: 'Referencia 1.2: Intersección y suma directa de subespacios en R3'
+    - file: output\Bloque01\img\T01_3.png
+      prompt: Diagrama conceptual matricial sobre fondo blanco. Representación visual
+        de la estructura de bloques de una Matriz de Jordan. Una gran matriz cuadrada
+        con corchetes. En la diagonal principal, cuadrados resaltados en azul corporativo
+        representando los 'Bloques de Jordan'. Dentro de un bloque ampliado, mostrar
+        la diagonal principal con el símbolo lambda y la superdiagonal con números
+        '1'. El resto de la matriz lleno de ceros atenuados. Estilo infográfico técnico
+        y elegante.
+      status: done
+      title: 'Referencia 1.3: Estructura de bloques de la Matriz de Jordan'
+    md_file: output\Bloque01\Tema 01. . Espacios vectoriales.md
+    status_text: done
+  Tema 16. Álgebra vectorial.:
+    images:
+    - file: output\Bloque01\img\T16_1.png
+      prompt: Diagrama técnico en fondo blanco que muestre dos sistemas de coordenadas
+        cartesianas 3D (X, Y, Z). Uno debe ser claramente dextrógiro (etiquetado 'Right-handed')
+        mostrando una mano derecha con pulgar, índice y medio alineados con los ejes.
+        El otro debe ser levógiro (etiquetado 'Left-handed') con una mano izquierda.
+        Estilo académico, líneas vectoriales limpias, colores neutros (azul y gris)
+        para los ejes.
+      status: done
+      title: 'Referencia 16.1: Sistemas de referencia dextrógiro y levógiro'
+    - file: output\Bloque01\img\T16_2.png
+      prompt: Infografía matemática que ilustre la interpretación geométrica de dos
+        operaciones vectoriales. A la izquierda, dos vectores u y v formando un paralelogramo
+        sombreado, indicando que el área es el módulo del producto vectorial. A la
+        derecha, tres vectores u, v, w formando un paralelepípedo tridimensional sombreado,
+        indicando que el volumen es el producto mixto. Estilo flat, colores corporativos
+        sobrios, fondo blanco.
+      status: done
+      title: 'Referencia 16.2: Interpretación geométrica de los productos vectorial
+        y mixto'
+    - file: output\Bloque01\img\T16_3.png
+      prompt: Diagrama de ingeniería mecánica mostrando un sólido rígido amorfo (gris
+        claro). Sobre él, un sistema de múltiples vectores de fuerza aplicados en
+        distintos puntos. Una flecha de transición lleva a un segundo sólido idéntico
+        donde todas las fuerzas se han reducido a un único punto O, mostrando un vector
+        Resultante (R, rojo) y un vector Momento Resultante (M, azul). Se debe trazar
+        una línea punteada que represente el 'Eje Central'. Estilo técnico, limpio,
+        fondo blanco.
+      status: done
+      title: 'Referencia 16.3: Reducción de un sistema de vectores y Eje Central'
+    - file: output\Bloque01\img\T16_4.png
+      prompt: 'Ilustración de dinámica de fluidos dividida en dos paneles. Panel izquierdo:
+        ''Divergencia'', mostrando líneas de corriente de un fluido expandiéndose
+        desde un punto central (fuente) con vectores de velocidad radiales. Panel
+        derecho: ''Rotacional / Vorticidad'', mostrando un campo de vectores formando
+        un vórtice o remolino alrededor de un eje central. Colores que representen
+        intensidad (azul a rojo), estilo simulación CFD, fondo blanco.'
+      status: done
+      title: 'Referencia 16.4: Divergencia y Rotacional en campos de fluidos'
+    md_file: output\Bloque01\Tema 16. . Álgebra vectorial.md
+    status_text: done
+  Tema 2. Resolución de sistemas de ecuaciones lineales. Operaciones con matrices.:
+    images:
+    - file: output\Bloque01\img\T02_1.png
+      prompt: Diagrama técnico que ilustre el proceso de eliminación de Gauss. Debe
+        mostrar una matriz genérica transformándose paso a paso en una matriz triangular
+        superior. Usar flechas para indicar las operaciones elementales de fila. Estilo
+        académico, colores neutros (azules y grises corporativos), fondo blanco. Texto
+        mínimo, enfocado en la estructura visual de los ceros escalonados bajo la
+        diagonal principal.
+      status: done
+      title: 'Referencia 2.1: Proceso de eliminación de Gauss'
+    - file: output\Bloque01\img\T02_2.png
+      prompt: Mapa conceptual o diagrama de flujo que explique el Teorema de Rouché-Capelli.
+        Debe mostrar la bifurcación basada en la comparación del rango de la matriz
+        de coeficientes (rg A) y la matriz ampliada (rg A*). Ramas hacia 'Sistema
+        Incompatible', 'Sistema Compatible Determinado' y 'Sistema Compatible Indeterminado',
+        con sus respectivas condiciones matemáticas. Estilo infografía flat, claro,
+        fondo blanco, colores distintivos para cada rama (rojo, verde, amarillo).
+      status: done
+      title: 'Referencia 2.2: Teorema de Rouché-Capelli y tipos de sistemas'
+    - file: output\Bloque01\img\T02_3.png
+      prompt: Ilustración abstracta que represente el isomorfismo entre una aplicación
+        lineal biyectiva y su matriz inversa. Mostrar dos conjuntos (espacios vectoriales
+        V y W) con flechas de ida (Aplicación f / Matriz A) y de vuelta (Aplicación
+        f^-1 / Matriz A^-1). En el centro, una representación simbólica de la matriz
+        identidad (I). Estilo limpio, matemático, colores sobrios, fondo blanco.
+      status: done
+      title: 'Referencia 2.3: Relación entre aplicación lineal biyectiva y matriz
+        inversa'
+    md_file: output\Bloque01\Tema 02. . Resolución de sistemas de ecuaciones lineales.
+      Operaciones con matrices.md
+    status_text: done
+  Tema 3. Determinantes y sus aplicaciones.:
+    images:
+    - file: output\Bloque01\img\T03_1.png
+      prompt: 'Diagrama técnico vectorial, estilo infografía flat con colores corporativos
+        neutros (azules, grises, blanco de fondo). Representación geométrica del determinante
+        en 3D: un paralelepípedo formado por tres vectores (v1, v2, v3) partiendo
+        del origen en un sistema de coordenadas cartesianas. El volumen del paralelepípedo
+        debe estar resaltado con un sombreado azul translúcido, indicando que el volumen
+        es igual al valor absoluto del determinante de la matriz formada por esos
+        vectores. Textos matemáticos mínimos e icónicos.'
+      status: done
+      title: 'Referencia 3.1: Interpretación geométrica del determinante'
+    - file: output\Bloque01\img\T03_2.png
+      prompt: Esquema visual matemático, fondo blanco, estilo académico limpio. Muestra
+        una matriz genérica de 3x3. Se ilustra el Desarrollo de Laplace (expansión
+        por cofactores) a lo largo de la primera fila. Se debe ver cómo se selecciona
+        el elemento a_11, y se tachan visualmente (con líneas rojas o grises sutiles)
+        la primera fila y la primera columna, resaltando el menor complementario de
+        2x2 restante. Flechas que indican la suma alternada de signos (+, -, +).
+      status: done
+      title: 'Referencia 3.2: Expansión por cofactores de Laplace'
+    - file: output\Bloque01\img\T03_3.png
+      prompt: 'Mapa conceptual o diagrama de flujo técnico, estilo flat design, colores
+        sobrios. El diagrama debe mostrar la relación lógica entre tres conceptos
+        clave: ''Matriz A'', ''Determinante distinto de cero (|A| ≠ 0)'' y ''Matriz
+        Inversa (A^-1)''. Debe incluir una representación visual de la fórmula de
+        la matriz adjunta transpuesta dividida por el determinante. El diseño debe
+        ser estructurado, similar a un organigrama de ingeniería, transmitiendo rigor
+        y claridad matemática.'
+      status: done
+      title: 'Referencia 3.3: Relación entre rango, menores y matriz inversa'
+    md_file: output\Bloque01\Tema 03. . Determinantes y sus aplicaciones.md
+    status_text: done
+'Bloque II: Matemáticas - Cálculo de Una y Varias Variables':
+  Tema 4. Número real. Número complejo. Sucesiones y series numéricas.:
+    images:
+    - file: output\Bloque02\img\T04_1.png
+      prompt: Diagrama técnico en estilo plano (flat design) con fondo blanco. Representación
+        del plano complejo (Plano de Argand). Ejes coordenados (Real e Imaginario).
+        Un vector apuntando desde el origen a un punto z = a + bi. Mostrar el ángulo
+        theta (argumento) y la longitud r (módulo). Mostrar también el vector reflejado
+        respecto al eje real, representando el conjugado z_bar = a - bi. Colores neutros
+        y azules corporativos, texto matemático mínimo e icónico.
+      status: done
+      title: 'Referencia 4.1: Representación geométrica de un número complejo en el
+        plano de Argand'
+    - file: output\Bloque02\img\T04_2.png
+      prompt: Gráfica matemática estilo infografía técnica, fondo blanco. Representa
+        la convergencia de una sucesión. Eje horizontal 'n' (índice), eje vertical
+        'a_n' (valor). Puntos discretos que oscilan y se van acercando a una línea
+        horizontal punteada central etiquetada como 'L'. Un 'tubo' o franja sombreada
+        alrededor de 'L' delimitada por L+epsilon y L-epsilon. Mostrar una línea vertical
+        en el índice 'N' a partir de la cual todos los puntos caen dentro de la franja
+        sombreada. Colores limpios, azul y gris.
+      status: done
+      title: 'Referencia 4.3: Gráfica de una sucesión convergente mostrando cómo los
+        puntos entran y permanecen dentro de un entorno o tubo épsilon'
+    - file: output\Bloque02\img\T04_3.png
+      prompt: Diagrama geométrico técnico, fondo blanco. Un círculo en el plano complejo
+        centrado en el origen. Inscrito en el círculo, un pentágono regular (polígono
+        de 5 lados) cuyos vértices son puntos marcados en la circunferencia. Estos
+        puntos representan las raíces quintas de un número complejo. Líneas punteadas
+        desde el origen hasta cada vértice. Estilo académico, líneas precisas, colores
+        sobrios (azul marino y gris).
+      status: done
+      title: 'Referencia 4.2: Representación gráfica de las raíces enésimas de la
+        unidad en el plano complejo'
+    md_file: output\Bloque02\Tema 04. . Número real. Número complejo. Sucesiones y
+      series numéricas.md
+    status_text: done
+  Tema 5. Funciones reales de una variable real (I).:
+    images:
+    - file: output\Bloque02\img\T05_1.png
+      prompt: Diagrama técnico matemático en fondo blanco. Gráfica de una función
+        genérica mostrando la interpretación geométrica del límite con la definición
+        épsilon-delta. Ejes X e Y limpios. Un punto 'a' en el eje X con un entorno
+        (a-delta, a+delta) proyectándose hacia la curva, y reflejándose en el eje
+        Y como un entorno (L-epsilon, L+epsilon) alrededor del límite 'L'. Colores
+        corporativos neutros (azul marino, gris, negro). Estilo académico y preciso.
+      status: done
+      title: 'Referencia 5.1: Interpretación geométrica de la definición épsilon-delta
+        de límite'
+    - file: output\Bloque02\img\T05_2.png
+      prompt: 'Infografía matemática flat en fondo blanco. Comparación visual entre
+        el incremento de una función (Delta y) y la diferencial (dy). Una curva suave
+        con una recta tangente en un punto P. Se muestra un incremento en el eje X
+        (dx = Delta x). Se acotan claramente las distancias verticales: ''dy'' hasta
+        la recta tangente y ''Delta y'' hasta la curva real. Estilo claro, líneas
+        finas, colores azul y rojo para diferenciar la tangente de la curva.'
+      status: done
+      title: 'Referencia 5.2: Diferencial frente a incremento de una función'
+    - file: output\Bloque02\img\T05_3.png
+      prompt: Gráfica analítica completa en fondo blanco. Una curva matemática compleja
+        que muestra claramente un máximo relativo, un mínimo relativo, un punto de
+        inflexión (cambio de concavidad a convexidad) y una asíntota oblicua y vertical.
+        Etiquetas icónicas mínimas marcando estos puntos clave. Estilo de ingeniería,
+        limpio, profesional, usando tonos azules y grises.
+      status: done
+      title: 'Referencia 5.3: Análisis completo de una curva con asíntotas, extremos
+        y puntos de inflexión'
+    md_file: output\Bloque02\Tema 05. . Funciones reales de una variable real (I).md
+    status_text: done
+  Tema 6. Funciones reales de una variable real (II).:
+    images:
+    - file: output\Bloque02\img\T06_1.png
+      prompt: Diagrama técnico matemático, estilo académico limpio con fondo blanco
+        y líneas vectoriales. Muestra la interpretación geométrica del Teorema Fundamental
+        del Cálculo. Una curva suave f(t) en un sistema de ejes cartesianos. Un área
+        sombreada bajo la curva desde 'a' hasta 'x', etiquetada como F(x). Un pequeño
+        incremento 'dx' resaltado para mostrar el rectángulo de área f(x)dx que se
+        añade a F(x). Colores neutros (azules y grises), texto mínimo e icónico.
+      status: done
+      title: 'Referencia 6.1: Interpretación geométrica del Teorema Fundamental del
+        Cálculo'
+    - file: output\Bloque02\img\T06_2.png
+      prompt: Gráfico matemático analítico, estilo infografía flat, fondo blanco.
+        Muestra la convergencia de una integral impropia de primera especie. Una curva
+        asintótica que decrece hacia el eje X (como 1/x^2) extendiéndose hacia el
+        infinito a la derecha. El área bajo la curva está sombreada con un gradiente
+        que se desvanece hacia la derecha. Una línea vertical discontinua en 'b' con
+        una flecha indicando el límite cuando 'b' tiende a infinito. Estilo profesional
+        de ingeniería.
+      status: done
+      title: 'Referencia 6.2: Convergencia de integrales impropias'
+    - file: output\Bloque02\img\T06_3.png
+      prompt: 'Ilustración técnica 3D isométrica, estilo CAD simplificado, fondo blanco.
+        Comparación visual de los métodos de cálculo de volúmenes de revolución. A
+        la izquierda, el ''Método de los Discos'': un sólido de revolución cortado
+        mostrando un disco transversal representativo (cilindro plano). A la derecha,
+        el ''Método de las Capas Cilíndricas'': el mismo sólido mostrando una corteza
+        cilíndrica concéntrica hueca extraída parcialmente. Uso de colores corporativos
+        técnicos (azul acero, gris claro, naranja para resaltar los elementos diferenciales).'
+      status: done
+      title: 'Referencia 6.3: Métodos de cálculo de volúmenes de revolución'
+    md_file: output\Bloque02\Tema 06. . Funciones reales de una variable real (II).md
+    status_text: done
+  Tema 7. Funciones reales de varias variables (I).:
+    images:
+    - file: output\Bloque02\img\T07_1.png
+      prompt: Diagrama técnico en estilo infografía flat, fondo blanco. Muestra una
+        superficie tridimensional z=f(x,y) en la parte superior y su proyección en
+        el plano XY inferior formando curvas de nivel concéntricas. Colores corporativos
+        neutros (azules y grises). Texto mínimo o icónico.
+      status: done
+      title: 'Referencia 7.1: Curvas de nivel y superficie tridimensional'
+    - file: output\Bloque02\img\T07_2.png
+      prompt: Gráfico matemático 3D, estilo académico limpio, fondo blanco. Muestra
+        una superficie curva con un punto destacado. Sobre ese punto, se dibuja un
+        plano tangente translúcido y un vector normal (gradiente) apuntando hacia
+        arriba. Ejes X, Y, Z sutiles.
+      status: done
+      title: 'Referencia 7.2: Gradiente y plano tangente'
+    - file: output\Bloque02\img\T07_3.png
+      prompt: Ilustración conceptual de optimización matemática, estilo flat design,
+        fondo blanco. Muestra curvas de nivel de una función objetivo (elipses concéntricas)
+        intersecando con una curva de restricción (una línea parabólica). En el punto
+        de tangencia, dos vectores paralelos (gradientes) apuntan en la misma dirección.
+        Colores contrastantes para diferenciar la función de la restricción.
+      status: done
+      title: 'Referencia 7.3: Puntos críticos y multiplicadores de Lagrange'
+    md_file: output\Bloque02\Tema 07. . Funciones reales de varias variables (I).md
+    status_text: done
+  Tema 8. Funciones reales de varias variables (II).:
+    images:
+    - file: output\Bloque02\img\T08_1.png
+      prompt: Diagrama técnico matemático, estilo académico, fondo blanco. Dos gráficos
+        cartesianos 2D lado a lado. El gráfico izquierdo muestra una 'Región Tipo
+        I' delimitada por x=a, x=b (líneas verticales) y dos curvas y=g1(x), y=g2(x).
+        El gráfico derecho muestra una 'Región Tipo II' delimitada por y=c, y=d (líneas
+        horizontales) y dos curvas x=h1(y), x=h2(y). Áreas sombreadas en azul claro.
+        Ejes X e Y etiquetados. Texto mínimo e icónico.
+      status: done
+      title: 'Referencia 8.1: Regiones de integración Tipo I y Tipo II'
+    - file: output\Bloque02\img\T08_2.png
+      prompt: Infografía técnica 3D, estilo limpio y profesional, fondo blanco. Dos
+        sistemas de coordenadas tridimensionales (ejes X, Y, Z). A la izquierda, Coordenadas
+        Cilíndricas mostrando un punto P con proyecciones r, theta y z. A la derecha,
+        Coordenadas Esféricas mostrando un punto P con proyecciones rho (distancia
+        al origen), phi (ángulo desde Z) y theta (ángulo en el plano XY). Líneas de
+        proyección punteadas, ángulos marcados con arcos. Colores neutros (azul, gris,
+        negro).
+      status: done
+      title: 'Referencia 8.2: Coordenadas cilíndricas y esféricas'
+    - file: output\Bloque02\img\T08_3.png
+      prompt: Diagrama físico-matemático, estilo ingeniería aeronáutica, fondo blanco.
+        Un sólido tridimensional irregular (representando una pieza mecánica o aeronáutica)
+        flotando en un eje de coordenadas 3D (X, Y, Z). Dentro del sólido, un punto
+        rojo brillante marcado como 'CG' (Centro de Gravedad). Alrededor del eje Z,
+        una flecha curva indicando rotación, con la etiqueta 'Iz' (Momento de Inercia).
+        El sólido tiene un gradiente de color sutil para representar densidad variable
+        (rho).
+      status: done
+      title: 'Referencia 8.3: Aplicaciones físicas: Centro de masa y momentos de inercia'
+    md_file: output\Bloque02\Tema 08. . Funciones reales de varias variables (II).md
+    status_text: done
+  Tema 9. Análisis vectorial.:
+    images:
+    - file: output\Bloque02\img\T09_1.png
+      prompt: Diagrama técnico vectorial mostrando un campo escalar con su gradiente
+        (vectores ortogonales a líneas equipotenciales), un campo vectorial con divergencia
+        positiva (vectores saliendo de un punto central como una fuente) y un campo
+        con rotacional (vectores girando alrededor de un eje central). Estilo académico,
+        infografía matemática, líneas precisas, colores neutros (azules y grises),
+        fondo blanco. Sin texto complejo, solo símbolos matemáticos básicos.
+      status: done
+      title: 'Referencia 9.1: Representación geométrica de los operadores diferenciales'
+    - file: output\Bloque02\img\T09_2.png
+      prompt: 'Infografía matemática 3D que ilustre el Teorema de Stokes y el Teorema
+        de la Divergencia. A la izquierda: una superficie tridimensional abierta con
+        una curva frontera cerrada, mostrando vectores normales a la superficie y
+        vectores tangentes a la curva. A la derecha: un volumen cerrado (como una
+        esfera deformada) con vectores de flujo atravesando la superficie exterior
+        hacia afuera. Estilo técnico de ingeniería, líneas claras, sombreado suave,
+        fondo blanco.'
+      status: done
+      title: 'Referencia 9.2: Teoremas integrales del análisis vectorial'
+    - file: output\Bloque02\img\T09_3.png
+      prompt: Esquema técnico de ingeniería aeroespacial mostrando el perfil alar
+        de una aeronave (UAV) en un túnel de viento virtual. Muestra líneas de corriente
+        de aire fluyendo alrededor del ala, un contorno de integración cerrado (línea
+        punteada) alrededor del ala para calcular la circulación aerodinámica, y un
+        vector grande apuntando hacia arriba representando la fuerza de sustentación.
+        Colores corporativos azules y grises, estilo blueprint moderno, fondo blanco.
+      status: done
+      title: 'Referencia 9.3: Aplicación aerodinámica y circulación'
+    md_file: output\Bloque02\Tema 09. . Análisis vectorial.md
+    status_text: done
+'Bloque III: Matemáticas - Ecuaciones Diferenciales y Métodos Numéricos':
+  Tema 10. Ecuaciones diferenciales ordinarias de primer orden.:
+    images:
+    - file: output\Bloque03\img\T10_1.png
+      prompt: Diagrama técnico matemático que muestre un campo de direcciones (direction
+        field) compuesto por pequeñas flechas o segmentos de recta en un plano cartesiano
+        XY. Sobre este campo, debe destacar una curva suave y continua de color azul
+        oscuro que representa la curva integral única que pasa por un punto específico
+        resaltado en rojo, etiquetado como (x0, y0). Estilo académico, fondo blanco,
+        líneas limpias y precisas, sin texto excesivo más allá de los ejes y el punto
+        inicial.
+      status: done
+      title: 'Referencia 10.1: Campo de direcciones y curva integral de un PVI'
+    - file: output\Bloque03\img\T10_2.png
+      prompt: Infografía 3D matemática que muestre una superficie tridimensional suave
+        z = F(x,y) en un espacio XYZ. Debajo de la superficie, proyectadas en el plano
+        base XY, deben aparecer varias curvas de nivel concéntricas o paralelas. Una
+        flecha debe indicar que estas curvas de nivel en el plano XY representan las
+        soluciones F(x,y) = C de una ecuación diferencial exacta. Colores corporativos
+        neutros (azules y grises), estilo de software de cálculo matemático (tipo
+        MATLAB o Mathematica), fondo blanco.
+      status: done
+      title: 'Referencia 10.2: Superficie tridimensional de la función potencial y
+        sus curvas de nivel'
+    - file: output\Bloque03\img\T10_3.png
+      prompt: Gráfico geométrico bidimensional que muestre dos familias de curvas
+        superpuestas. La primera familia (ej. líneas de campo eléctrico, curvas sólidas
+        azules) y la segunda familia (ej. curvas equipotenciales, líneas discontinuas
+        rojas). En los puntos de intersección entre las curvas azules y rojas, debe
+        haber un pequeño símbolo de ángulo recto (cuadrado) indicando que se cruzan
+        a 90 grados, ilustrando el concepto de trayectorias ortogonales. Estilo vectorial,
+        limpio, fondo blanco.
+      status: done
+      title: 'Referencia 10.3: Familias de curvas equipotenciales y sus trayectorias
+        ortogonales'
+    md_file: output\Bloque03\Tema 10. . Ecuaciones diferenciales ordinarias de primer
+      orden.md
+    status_text: done
+  Tema 11. Ecuaciones diferenciales ordinarias lineales de orden n.:
+    images:
+    - file: output\Bloque03\img\T11_1.png
+      prompt: Diagrama técnico en estilo académico, fondo blanco. Un plano complejo
+        (ejes Real e Imaginario) mostrando la distribución de las raíces de un polinomio
+        característico. Incluir puntos marcados en el eje real (raíces reales) y pares
+        de puntos simétricos respecto al eje real (raíces complejas conjugadas). Usar
+        colores corporativos neutros (azul marino, gris, negro). Texto mínimo, solo
+        etiquetas matemáticas como 'Re', 'Im', 'r1', 'α+iβ'.
+      status: done
+      title: 'Referencia 11.1: Plano complejo y distribución de raíces del polinomio
+        característico'
+    - file: output\Bloque03\img\T11_2.png
+      prompt: 'Infografía tipo diagrama de flujo (flowchart) con diseño flat y profesional.
+        Fondo blanco. El diagrama debe mostrar el proceso de decisión para resolver
+        una EDO lineal no homogénea. Nodo inicial: ''¿Forma de g(x)?''. Dos ramas:
+        una hacia ''Polinomios, Exponenciales, Senos/Cosenos'' que lleva a ''Método
+        de Coeficientes Indeterminados''; otra rama hacia ''Cualquier función'' que
+        lleva a ''Variación de Parámetros''. Colores sobrios (azules, grises).'
+      status: done
+      title: 'Referencia 11.2: Diagrama de flujo para la selección del método de resolución
+        de EDOs no homogéneas'
+    - file: output\Bloque03\img\T11_3.png
+      prompt: Esquema mecánico de ingeniería de un sistema de dos grados de libertad
+        que representa un tren de aterrizaje. Fondo blanco. Mostrar dos masas rectangulares
+        (m1 arriba, m2 abajo). Entre m1 y m2, dibujar un resorte (k1) y un amortiguador
+        (c1) en paralelo. Debajo de m2, dibujar otro resorte (k2) y amortiguador (c2)
+        conectados al suelo. Flechas indicando desplazamientos x(t) e y(t). Estilo
+        de dibujo técnico vectorial, líneas limpias, colores neutros.
+      status: done
+      title: 'Referencia 11.3: Diagrama mecánico de masas, resortes y amortiguadores
+        de un tren de aterrizaje de dos grados de libertad'
+    md_file: output\Bloque03\Tema 11. . Ecuaciones diferenciales ordinarias lineales
+      de orden n.md
+    status_text: done
+  Tema 12. Sistemas de ecuaciones diferenciales lineales de coeficientes constantes.:
+    images:
+    - file: output\Bloque03\img\T12_1.png
+      prompt: 'Diagrama técnico matemático que muestre el plano de fases de sistemas
+        de ecuaciones diferenciales de 2x2. Debe incluir cuatro subgráficos pequeños
+        mostrando: un nodo estable (flechas apuntando hacia el centro), un nodo inestable
+        (flechas hacia afuera), un punto de silla (hipérbolas) y un foco espiral estable.
+        Estilo académico, líneas limpias, fondo blanco, colores neutros (azul y gris),
+        sin texto excesivo, solo notación matemática básica como lambda_1 y lambda_2.'
+      status: done
+      title: 'Referencia 12.1: Diagrama de trayectorias en el plano de fases según
+        autovalores'
+    - file: output\Bloque03\img\T12_2.png
+      prompt: Diagrama de bloques de un sistema de control en el espacio de estados.
+        Debe mostrar bloques rectangulares para las matrices A, B, C y D. Un bloque
+        integrador central con el símbolo de la integral. Flechas de flujo de señales
+        conectando las entradas u(t), el estado x(t), la derivada del estado x_dot(t)
+        y la salida y(t). Estilo infografía de ingeniería, colores corporativos sobrios
+        (azul marino, gris, blanco), diseño vectorial flat, muy limpio y profesional.
+      status: done
+      title: 'Referencia 12.2: Diagrama de bloques de un sistema en espacio de estados'
+    - file: output\Bloque03\img\T12_3.png
+      prompt: Gráfico conceptual que represente la integral de convolución en el tiempo.
+        Un eje horizontal de tiempo (t). Una curva suave que representa la entrada
+        b(tau). Varias curvas de respuesta al impulso superpuestas y desplazadas en
+        el tiempo, sumándose para formar una curva de respuesta total x(t). Estilo
+        visual analítico, universitario, colores que destaquen la superposición (tonos
+        de azul y naranja translúcido), fondo blanco.
+      status: done
+      title: 'Referencia 12.3: Representación gráfica de la integral de convolución
+        como suma de respuestas impulsionales'
+    md_file: output\Bloque03\Tema 12. . Sistemas de ecuaciones diferenciales lineales
+      de coeficientes constantes.md
+    status_text: done
+  Tema 13. Métodos numéricos.:
+    images:
+    - file: output\Bloque03\img\T13_1.png
+      prompt: Diagrama técnico matemático en fondo blanco. Muestra una curva suave
+        f(x) cruzando el eje horizontal X. Un punto inicial x_n en el eje X se proyecta
+        hacia la curva. Desde ese punto en la curva, se traza una línea tangente recta
+        que desciende hasta cortar el eje X en un nuevo punto x_{n+1}, más cercano
+        a la raíz real. Estilo académico, líneas precisas, colores corporativos neutros
+        (azul marino, gris, negro). Texto mínimo con notación matemática estándar.
+      status: done
+      title: 'Referencia 13.1: Interpretación geométrica del Método de Newton-Raphson
+        mostrando la función, la tangente y la convergencia hacia la raíz'
+    - file: output\Bloque03\img\T13_2.png
+      prompt: Gráfico técnico 2D ilustrando el Fenómeno de Runge. Fondo blanco. Muestra
+        una curva en forma de campana (función de Runge) en color gris suave. Sobre
+        ella, una curva de interpolación polinómica de alto grado en color rojo o
+        azul que pasa exactamente por puntos equiespaciados en el centro, pero que
+        oscila violentamente y se desvía drásticamente de la curva original en los
+        extremos izquierdo y derecho. Estilo infografía científica, limpio y claro.
+      status: done
+      title: 'Referencia 13.2: Gráfica mostrando la interpolación de Lagrange para
+        un conjunto de puntos y la aparición del fenómeno de Runge en los extremos'
+    - file: output\Bloque03\img\T13_3.png
+      prompt: Esquema conceptual de integración numérica. Fondo blanco. Muestra un
+        paso de integración desde t_n hasta t_{n+1}. Ilustra visualmente cuatro vectores
+        de pendiente (flechas) etiquetados como k1, k2, k3, k4 con diferentes inclinaciones
+        partiendo de puntos intermedios. Una flecha final más gruesa representa la
+        pendiente promedio ponderada que define el nuevo punto y_{n+1}. Estilo vectorial,
+        colores distintivos para cada pendiente (ej. tonos de azul y naranja), diseño
+        limpio de ingeniería.
+      status: done
+      title: 'Referencia 13.3: Diagrama conceptual del método de Runge-Kutta de 4º
+        orden mostrando las cuatro pendientes k1, k2, k3, k4 y la pendiente promedio
+        resultante'
+    md_file: output\Bloque03\Tema 13. . Métodos numéricos.md
+    status_text: done
+  Tema 14. Aplicaciones a la ingeniería de los sistemas de ecuaciones diferenciales lineales.:
+    images:
+    - file: output\Bloque03\img\T14_1.png
+      prompt: 'Diagrama t#E9cnico de un sistema mec#E1nico de m#FAltiples grados de
+        libertad (MDOF). Mostrar tres masas rectangulares (M1, M2, M3) conectadas
+        en serie por resortes (K1, K2, K3) y amortiguadores (C1, C2, C3) sobre una
+        superficie horizontal sin fricci#F3n. Incluir flechas indicando los desplazamientos
+        x1, x2, x3 y una fuerza externa F(t) aplicada a la #FAltima masa. Estilo acad#E9mico,
+        l#EDneas limpias, fondo blanco, colores neutros (gris, azul t#E9cnico).'
+      status: done
+      title: 'Referencia 14.1: Sistema mec#E1nico de m#FAltiples grados de libertad'
+    - file: output\Bloque03\img\T14_2.png
+      prompt: Esquema de un circuito el#E9ctrico RLC de m#FAltiples mallas. El circuito
+        debe tener tres mallas cerradas interconectadas. Incluir s#EDmbolos est#E1ndar
+        para resistencias (zig-zag), inductores (espiras) y condensadores (l#EDneas
+        paralelas), adem#E1s de una fuente de voltaje de CA. Dibujar flechas circulares
+        indicando las corrientes de malla i1, i2, i3. Estilo de diagrama de ingenier#EDa
+        el#E9ctrica, minimalista, fondo blanco, trazos negros y azules.
+      status: done
+      title: 'Referencia 14.2: Circuito el#E9ctrico RLC de m#FAltiples mallas'
+    - file: output\Bloque03\img\T14_3.png
+      prompt: Infograf#EDa t#E9cnica de un sistema de tres tanques acoplados para
+        mezcla de fluidos. Mostrar tres cilindros verticales conectados por tuber#EDas
+        con v#E1lvulas. Flechas indicando el flujo de entrada al tanque 1, flujos
+        cruzados entre los tanques 1, 2 y 3, y un flujo de salida del tanque 3. Etiquetar
+        con variables V1, V2, V3 y caudales Q. Estilo esquem#E1tico industrial, colores
+        corporativos suaves (azul agua, gris acero), fondo blanco.
+      status: done
+      title: 'Referencia 14.3: Sistema de tanques acoplados para mezcla de fluidos'
+    md_file: output\Bloque03\Tema 14. . Aplicaciones a la ingeniería de los sistemas
+      de ecuaciones diferenciales lineales.md
+    status_text: done
+  Tema 15. Introducción a las ecuaciones diferenciales en derivadas parciales.:
+    images:
+    - file: output\Bloque03\img\T15_1.png
+      prompt: 'Diagrama técnico que muestre la clasificación geométrica y física de
+        las Ecuaciones Diferenciales en Derivadas Parciales (EDP) de segundo orden.
+        Debe incluir tres secciones claras: Elíptica (símbolo de una elipse, texto
+        ''Equilibrio / Estacionario'', ecuación de Laplace), Parabólica (símbolo de
+        una parábola, texto ''Difusión / Disipación'', ecuación del calor) e Hiperbólica
+        (símbolo de una hipérbola, texto ''Propagación / Ondas'', ecuación de onda).
+        Estilo infografía flat, colores corporativos neutros (azules y grises), fondo
+        blanco. Texto mínimo e icónico.'
+      status: done
+      title: 'Referencia 15.1: Clasificación geométrica y física de las EDPs de segundo
+        orden'
+    - file: output\Bloque03\img\T15_2.png
+      prompt: Gráfico matemático que ilustre la síntesis de una onda cuadrada mediante
+        Series de Fourier. Mostrar en un mismo eje de coordenadas cartesianas la onda
+        cuadrada ideal (línea discontinua) y tres curvas superpuestas que representen
+        la aproximación con 1 armónico, 3 armónicos y 10 armónicos. Estilo académico,
+        líneas claras, colores distintivos para cada curva (ej. rojo, azul, verde),
+        fondo blanco, sin texto excesivo, solo etiquetas matemáticas básicas.
+      status: done
+      title: 'Referencia 15.2: Síntesis de una onda cuadrada mediante Series de Fourier'
+    - file: output\Bloque03\img\T15_3.png
+      prompt: Ilustración técnica de los modos normales de vibración en una cuerda
+        sujeta por sus extremos (Ecuación de onda). Mostrar tres cuerdas horizontales
+        apiladas verticalmente. La primera mostrando el modo fundamental (n=1, un
+        solo vientre), la segunda el primer sobretono (n=2, dos vientres y un nodo
+        central), y la tercera el segundo sobretono (n=3, tres vientres y dos nodos).
+        Nodos marcados claramente. Estilo diagrama de física, limpio, fondo blanco,
+        líneas de tensión en azul oscuro.
+      status: done
+      title: 'Referencia 15.3: Modos normales de vibración en una cuerda sujeta por
+        sus extremos'
+    md_file: output\Bloque03\Tema 15. . Introducción a las ecuaciones diferenciales
+      en derivadas parciales.md
+    status_text: done
+'Bloque IV: Física - Cinemática, Estática y Dinámica':
+  Tema 17. Cinemática.:
+    images:
+    - file: output\Bloque04\img\T17_1.png
+      prompt: 'A clean, technical 3D diagram showing a curved trajectory line in space.
+        At a specific point on the curve, display the intrinsic trihedron (Frenet-Serret
+        frame) with three mutually orthogonal unit vectors: tangent (t) pointing along
+        the path, normal (n) pointing towards the center of curvature, and binormal
+        (b) perpendicular to both. Highlight the osculating plane. Use a white background,
+        corporate blue and red colors for the vectors, and minimal iconic text labels.'
+      status: done
+      title: 'Referencia 17.1: Triedro intrínseco y trayectoria'
+    - file: output\Bloque04\img\T17_2.png
+      prompt: A 2D engineering line plot showing resonance curves for a forced harmonic
+        oscillator. The x-axis represents the frequency ratio (omega/omega_0) and
+        the y-axis represents the amplitude. Show multiple bell-shaped curves peaking
+        near x=1, with different peak heights representing different damping ratios
+        (zeta). The curve with the lowest damping should have the highest peak (resonance).
+        Clean technical style, white background, distinct line colors.
+      status: done
+      title: 'Referencia 17.2: Amplitud en vibraciones forzadas y resonancia'
+    - file: output\Bloque04\img\T17_3.png
+      prompt: A technical illustration of a generic 3D rigid body (like a potato shape
+        or a cylinder) undergoing tangent helicoidal motion. Show a straight dashed
+        line passing through the body representing the Instantaneous Axis of Rotation
+        and Sliding (EIRD). Along this axis, draw a straight translation velocity
+        vector (v) and a curved rotation vector (omega) wrapping around the same axis.
+        White background, clear vector arrows, academic textbook style.
+      status: done
+      title: 'Referencia 17.3: Eje Instantáneo de Rotación y Deslizamiento'
+    md_file: output\Bloque04\Tema 17. . Cinemática.md
+    status_text: done
+  Tema 18. Movimiento relativo.:
+    images:
+    - file: output\Bloque04\img\T18_1.png
+      prompt: 'Diagrama técnico vectorial con fondo blanco. Muestra dos sistemas de
+        coordenadas tridimensionales: uno fijo S1 (ejes X, Y, Z en color negro) y
+        uno móvil S2 (ejes x'', y'', z'' en color azul corporativo). El origen del
+        sistema móvil O'' está desplazado respecto al origen fijo O. Un vector de
+        posición r (rojo) va desde O hasta un punto P. Un vector r'' (verde) va desde
+        O'' hasta el mismo punto P. Un vector r_O'' (gris) va desde O hasta O''. Incluir
+        etiquetas matemáticas mínimas e icónicas.'
+      status: done
+      title: 'Referencia 18.1: Triedros fijo y móvil'
+    - file: output\Bloque04\img\T18_2.png
+      prompt: 'Infografía técnica estilo flat design, fondo blanco. Muestra la descomposición
+        vectorial de la aceleración en un sistema móvil. Un punto material P con un
+        vector principal de aceleración absoluta (negro). Este vector se descompone
+        visualmente en tres vectores sumados: aceleración relativa (azul), aceleración
+        de arrastre (verde) y aceleración de Coriolis (naranja, perpendicular a un
+        vector velocidad relativa fantasma). Estilo limpio, académico, propio de un
+        manual de ingeniería.'
+      status: done
+      title: 'Referencia 18.2: Componentes de la aceleración relativa'
+    - file: output\Bloque04\img\T18_3.png
+      prompt: Esquema geométrico 2D sobre fondo blanco. Muestra un sólido rígido de
+        forma irregular (gris claro) en movimiento plano. Destacar un punto CIR (Centro
+        Instantáneo de Rotación) en rojo. Mostrar la curva 'Base' (centroda espacial,
+        línea continua azul) y la curva 'Ruleta' (centroda material, línea discontinua
+        verde) tangentes en el punto CIR. Dibujar un par de vectores de velocidad
+        (negros) en otros puntos del sólido, perpendiculares a las líneas que los
+        unen con el CIR. Estilo riguroso de dibujo técnico.
+      status: done
+      title: 'Referencia 18.3: Centro Instantáneo de Rotación y Ruletas'
+    md_file: output\Bloque04\Tema 18. . Movimiento relativo.md
+    status_text: done
+  Tema 19. Estática.:
+    images:
+    - file: output\Bloque04\img\T19_1.png
+      prompt: Technical diagram, white background, free body diagram of a particle
+        on an inclined plane with a string. Showing vectors for gravity, normal force,
+        and tension. Minimalist, clean lines, engineering style.
+      status: done
+      title: 'Referencia 19.1: Diagrama de cuerpo libre de un punto material vinculado'
+    - file: output\Bloque04\img\T19_2.png
+      prompt: 3D technical illustration, white background. A friction cone (cono de
+        rozamiento) showing the normal force vector, the tangential friction vector,
+        and the resultant contact force vector inside a semi-transparent cone. Academic
+        engineering style, blue and grey tones.
+      status: done
+      title: 'Referencia 19.2: Cono de rozamiento y fuerzas de contacto'
+    - file: output\Bloque04\img\T19_3.png
+      prompt: Engineering diagram, white background. A rigid rectangular block on
+        a horizontal surface subjected to a lateral force at height h. Showing the
+        shift of the normal force towards the edge of the block to prevent tipping.
+        Clean vector graphics, red and black arrows.
+      status: done
+      title: 'Referencia 19.3: Análisis de deslizamiento y vuelco inminente en un
+        bloque'
+    md_file: output\Bloque04\Tema 19. . Estática.md
+    status_text: done
+  Tema 20. Dinámica de la partícula.:
+    images:
+    - file: output\Bloque04\img\T20_1.png
+      prompt: Diagrama técnico vectorial, estilo académico universitario. Muestra
+        dos sistemas de referencia tridimensionales (ejes X, Y, Z). Un sistema está
+        fijo (inercial) y el otro está trasladándose y rotando (no inercial). Un punto
+        material P está conectado a ambos orígenes mediante vectores de posición r
+        y r'. Incluir vectores de velocidad angular omega. Fondo blanco, líneas limpias,
+        colores neutros (azul y negro), texto matemático mínimo e icónico.
+      status: done
+      title: 'Referencia 20.1: Diagrama de sistemas de referencia inercial y no inercial'
+    - file: output\Bloque04\img\T20_2.png
+      prompt: 'Infografía técnica 3D. Una partícula esférica apoyada sobre una superficie
+        curva tridimensional (como un paraboloide). Mostrar el plano tangente en el
+        punto de contacto, el vector normal unitario perpendicular a la superficie,
+        y los vectores de fuerza: gravedad hacia abajo y fuerza de reacción normal
+        empujando hacia arriba. Estilo limpio, colores corporativos (azul oscuro,
+        gris, rojo para vectores), fondo blanco.'
+      status: done
+      title: 'Referencia 20.2: Partícula vinculada a una superficie 3D mostrando vectores
+        normal, tangente y fuerzas de reacción'
+    - file: output\Bloque04\img\T20_3.png
+      prompt: 'Ilustración técnica esquemática. Un avión de transporte militar volando
+        a gran altitud soltando una caja de suministros con paracaídas cerrado. Mostrar
+        dos trayectorias de caída: una línea recta vertical punteada (trayectoria
+        teórica sin Coriolis) y una curva sólida desviándose hacia la derecha/Este
+        (trayectoria real con efecto Coriolis). Flechas indicando la rotación de la
+        Tierra. Estilo flat design, colores claros, fondo blanco.'
+      status: done
+      title: 'Referencia 20.3: Aeronave lanzando carga, mostrando la desviación de
+        la trayectoria teórica frente a la real por efecto Coriolis'
+    md_file: output\Bloque04\Tema 20. . Dinámica de la partícula.md
+    status_text: done
+  Tema 21. Trabajo y energía.:
+    images:
+    - file: output\Bloque04\img\T21_1.png
+      prompt: Diagrama técnico vectorial con fondo blanco. Muestra una curva C en
+        un espacio tridimensional (ejes X, Y, Z) que va desde un punto A hasta un
+        punto B. Sobre la curva, en un punto intermedio, dibuja un vector tangente
+        'dr' (desplazamiento infinitesimal) y un vector fuerza 'F' formando un ángulo
+        theta con 'dr'. Usa colores corporativos sobrios (azul marino, gris, negro).
+        Estilo académico universitario, líneas limpias, texto matemático mínimo en
+        formato LaTeX.
+      status: done
+      title: 'Referencia 21.1: Representación geométrica del trabajo como integral
+        de línea'
+    - file: output\Bloque04\img\T21_2.png
+      prompt: Infografía técnica flat con fondo blanco. Muestra dos puntos A y B conectados
+        por tres trayectorias curvas diferentes (C1, C2, C3). Un texto icónico indica
+        'W_C1 = W_C2 = W_C3' resaltando la independencia de la trayectoria. Al lado,
+        muestra una trayectoria cerrada circular con un símbolo de integral de línea
+        igual a cero. Colores neutros y azules. Estilo de libro de texto de física
+        avanzada.
+      status: done
+      title: 'Referencia 21.2: Campo de fuerzas conservativo y trayectorias'
+    - file: output\Bloque04\img\T21_3.png
+      prompt: Gráfico técnico 2D con fondo blanco. Eje X etiquetado como 'Posición
+        (x)', Eje Y etiquetado como 'Energía Potencial (Ep)'. Dibuja una curva suave
+        con forma de pozo de potencial (similar a una parábola o potencial de Lennard-Jones).
+        Marca el punto más bajo de la curva como 'Equilibrio Estable'. Dibuja una
+        línea horizontal superior representando la 'Energía Mecánica Total (Em)' y
+        muestra cómo la distancia entre la curva Ep y la línea Em representa la Energía
+        Cinética (Ek). Estilo minimalista, académico, colores azul y rojo oscuros.
+      status: done
+      title: 'Referencia 21.3: Curva de energía potencial y puntos de equilibrio'
+    md_file: output\Bloque04\Tema 21. . Trabajo y energía.md
+    status_text: done
+  Tema 22. Dinámica de los sistemas de partículas y del sólido rígido.:
+    images:
+    - file: output\Bloque04\img\T22_1.png
+      prompt: Diagrama técnico vectorial sobre fondo blanco. Muestra un sistema de
+        tres partículas (esferas pequeñas) en un sistema de coordenadas cartesianas
+        3D (ejes X, Y, Z). Cada partícula tiene un vector de posición r1, r2, r3 desde
+        el origen. Un punto central más grande representa el Centro de Masas (CM)
+        con su vector de posición R_CM. Estilo académico, líneas limpias, colores
+        neutros (azul, gris, negro), texto mínimo.
+      status: done
+      title: 'Referencia 22.1: Sistema de partículas y Centro de Masas'
+    - file: output\Bloque04\img\T22_2.png
+      prompt: 'Infografía técnica plana sobre fondo blanco que contrasta un choque
+        elástico y uno inelástico. Arriba: Choque elástico mostrando dos esferas rebotando
+        con vectores de velocidad conservados. Abajo: Choque perfectamente inelástico
+        mostrando dos esferas que colisionan y se unen en una sola masa con un vector
+        de velocidad común. Uso de flechas rojas y azules para indicar velocidad y
+        momento. Estilo de libro de texto de física.'
+      status: done
+      title: 'Referencia 22.2: Tipos de Colisiones y Coeficiente de Restitución'
+    - file: output\Bloque04\img\T22_3.png
+      prompt: Ilustración 3D de un sólido rígido de forma arbitraria (como una roca
+        suave o patata) sobre fondo blanco. Un eje de rotación vertical atraviesa
+        su Centro de Masas (CM), etiquetado con I_CM. Un segundo eje de rotación paralelo
+        al primero se encuentra a una distancia 'd'. Flechas curvas indican la rotación
+        alrededor de los ejes. Estilo de diagrama de ingeniería mecánica, colores
+        corporativos sobrios.
+      status: done
+      title: 'Referencia 22.3: Sólido Rígido y Teorema de Steiner'
+    md_file: output\Bloque04\Tema 22. . Dinámica de los sistemas de partículas y del
+      sólido rígido.md
+    status_text: done
+  Tema 23. Sistemas de fuerzas centrales.:
+    images:
+    - file: output\Bloque04\img\T23_1.png
+      prompt: 'Diagrama técnico ilustrando el campo gravitatorio terrestre. Mostrar
+        la Tierra no como una esfera perfecta, sino ligeramente achatada en los polos
+        (esferoide oblato) para representar la perturbación J2. Incluir líneas de
+        campo gravitatorio apuntando hacia el centro, y vectores que muestren la descomposición
+        de la gravedad efectiva: la fuerza gravitatoria pura y la fuerza centrífuga
+        debida a la rotación terrestre (omega). Estilo académico, colores neutros
+        (azules y grises), fondo blanco, etiquetas matemáticas mínimas en LaTeX.'
+      status: done
+      title: 'Referencia 23.1: Campo gravitatorio terrestre y perturbaciones'
+    - file: output\Bloque04\img\T23_2.png
+      prompt: Infografía geométrica que explique la Segunda Ley de Kepler (Ley de
+        las Áreas). Mostrar una órbita elíptica alrededor de un foco central (la Tierra).
+        Resaltar dos sectores circulares barridos por el radio vector en diferentes
+        partes de la órbita (uno cerca del perigeo, ancho y corto; otro cerca del
+        apogeo, estrecho y largo). Ambos sectores deben estar sombreados con el mismo
+        color para indicar que tienen la misma área (dA/dt = constante). Estilo limpio,
+        vectorial, fondo blanco.
+      status: done
+      title: 'Referencia 23.2: Conservación del momento angular y Ley de las Áreas'
+    - file: output\Bloque04\img\T23_3.png
+      prompt: Gráfica técnica 2D de un pozo de potencial efectivo (V_eff) frente a
+        la distancia radial (r). La curva debe mostrar la suma del potencial gravitatorio
+        atractivo (-k/r) y la barrera centrífuga repulsiva (L^2/2mr^2). Dibujar líneas
+        horizontales discontinuas que representen diferentes niveles de energía total
+        (E). Etiquetar los niveles de energía correspondientes a órbitas circulares
+        (E en el mínimo), elípticas (E < 0), parabólicas (E = 0) e hiperbólicas (E
+        > 0). Estilo de libro de texto universitario de física, ejes claros, fondo
+        blanco.
+      status: done
+      title: 'Referencia 23.3: Pozo de potencial efectivo'
+    md_file: output\Bloque04\Tema 23. . Sistemas de fuerzas centrales.md
+    status_text: done
+'Bloque V: Física - Mecánica de Fluidos y Termodinámica':
+  Tema 24. Mecánica de fluidos.:
+    images:
+    - file: output\Bloque05\img\T24_1.png
+      prompt: Diagrama técnico de ingeniería que muestra una superficie plana sumergida
+        inclinada en un fluido. Debe incluir el prisma de presiones con gradiente
+        de color azul indicando el aumento de presión con la profundidad. Marcar claramente
+        el Centro de Gravedad (CG) y el Centro de Presión (CP) por debajo de este,
+        con vectores de fuerza indicando la fuerza hidrostática resultante. Estilo
+        vectorial, fondo blanco, colores corporativos neutros (azules y grises), texto
+        mínimo.
+      status: done
+      title: 'Referencia 24.1: Fuerzas hidrostáticas sobre superficies'
+    - file: output\Bloque05\img\T24_2.png
+      prompt: Infografía técnica que ilustra la estabilidad de un buque flotante.
+        Mostrar la sección transversal del casco inclinada. Identificar el Centro
+        de Gravedad (G) con un vector de peso hacia abajo, el Centro de Carena (B)
+        desplazado con un vector de empuje hacia arriba, y la intersección de la línea
+        de empuje con el eje central marcando el Metacentro (M). Dibujar una flecha
+        curva indicando el momento adrizante (restaurador). Estilo claro, académico,
+        fondo blanco.
+      status: done
+      title: 'Referencia 24.2: Estabilidad y cálculo del metacentro'
+    - file: output\Bloque05\img\T24_3.png
+      prompt: Diagrama 3D de un elemento diferencial de fluido en forma de cubo. Mostrar
+        los vectores de tensión normales (sigma) y tangenciales (tau) actuando sobre
+        las caras visibles del cubo. Representar el tensor de tensiones de Cauchy
+        de forma visual. Estilo de libro de texto universitario de física, líneas
+        precisas, fondo blanco, colores sobrios.
+      status: done
+      title: 'Referencia 24.3: Ecuación de Navier-Stokes y volumen de control'
+    - file: output\Bloque05\img\T24_4.png
+      prompt: 'Mapa conceptual visual o infografía flat design que represente los
+        cuatro números adimensionales principales en aerodinámica: Reynolds (Re),
+        Mach (Ma), Froude (Fr) y Euler (Eu). Usar iconos representativos para cada
+        uno (ej. flujo laminar/turbulento para Re, ondas de choque para Ma, olas de
+        barco para Fr, tubería con caída de presión para Eu). Diseño limpio, moderno,
+        fondo blanco, paleta de colores técnicos.'
+      status: done
+      title: 'Referencia 24.4: Números adimensionales en aerodinámica'
+    md_file: output\Bloque05\Tema 24. . Mecánica de fluidos.md
+    status_text: done
+  Tema 25. Temperatura, calor, transmisión del calor.:
+    images:
+    - file: output\Bloque05\img\T25_1.png
+      prompt: Diagrama técnico limpio y académico que ilustre el Principio Cero de
+        la Termodinámica. Tres bloques etiquetados A, B y C conectados por líneas
+        que indican equilibrio térmico. A un lado, tres termómetros mostrando las
+        escalas Celsius, Kelvin y Fahrenheit alineadas, con los puntos de ebullición
+        y congelación del agua marcados. Estilo infografía flat, colores neutros (azules
+        y grises), fondo blanco.
+      status: done
+      title: 'Referencia 25.1: Escalas de temperatura y Principio Cero'
+    - file: output\Bloque05\img\T25_2.png
+      prompt: 'Infografía técnica que muestre los tres mecanismos de transferencia
+        de calor: conducción, convección y radiación. Una sección transversal de una
+        pared sólida calentada por un fluido en movimiento (convección), el calor
+        atravesando la pared (conducción) y emitiendo ondas electromagnéticas hacia
+        el vacío en el otro lado (radiación). Estilo académico, flechas indicando
+        el flujo de calor, colores corporativos, fondo blanco.'
+      status: done
+      title: 'Referencia 25.2: Mecanismos de transmisión de calor'
+    - file: output\Bloque05\img\T25_3.png
+      prompt: Gráfico técnico tipo plano cartesiano que represente la Ley de Desplazamiento
+        de Wien y el espectro de emisión de un cuerpo negro. Varias curvas de campana
+        asimétricas superpuestas, cada una representando una temperatura diferente
+        (ej. 3000K, 4000K, 5000K). Una línea punteada conectando los picos de las
+        curvas, desplazándose hacia la izquierda (menor longitud de onda) a medida
+        que aumenta la temperatura. Estilo minimalista, fondo blanco.
+      status: done
+      title: 'Referencia 25.3: Espectro de emisión de cuerpo negro y Ley de Wien'
+    md_file: output\Bloque05\Tema 25. . Temperatura, calor, transmisión del calor.md
+    status_text: done
+  Tema 26. Termodinámica.:
+    images:
+    - file: output\Bloque05\img\T26_1.png
+      prompt: Diagrama técnico en 3D mostrando la superficie P-v-T (Presión, volumen
+        específico, Temperatura) para un gas ideal. Estilo académico, fondo blanco,
+        líneas limpias, ejes claramente etiquetados con P, v, T. Colores neutros (azules
+        y grises) para la superficie tridimensional, mostrando las proyecciones de
+        las isotermas, isobaras e isocoras.
+      status: done
+      title: 'Referencia 26.1: Superficie PvT de un gas ideal'
+    - file: output\Bloque05\img\T26_2.png
+      prompt: 'Gráfico bidimensional de un diagrama p-V (Presión vs Volumen). Estilo
+        infografía técnica, fondo blanco. Mostrar un punto de estado inicial en el
+        centro y cuatro curvas divergentes que representan los procesos: isocoro (línea
+        vertical), isobaro (línea horizontal), isotermo (curva hiperbólica suave)
+        y adiabático (curva más pronunciada que la isoterma). Usar colores corporativos
+        distintos (ej. azul, rojo, verde, naranja) para cada curva con etiquetas mínimas.'
+      status: done
+      title: 'Referencia 26.2: Diagrama p-V mostrando los procesos termodinámicos
+        básicos'
+    - file: output\Bloque05\img\T26_3.png
+      prompt: 'Dos gráficos técnicos emparejados lado a lado. Izquierda: Diagrama
+        p-V del Ciclo de Carnot mostrando dos isotermas y dos adiabáticas formando
+        un ciclo cerrado. Derecha: Diagrama T-s (Temperatura vs Entropía) del mismo
+        Ciclo de Carnot, mostrando un rectángulo perfecto. Estilo de libro de texto
+        universitario, fondo blanco, líneas vectoriales precisas, áreas bajo la curva
+        sombreadas ligeramente para indicar trabajo y calor.'
+      status: done
+      title: 'Referencia 26.3: Ciclo de Carnot en diagramas p-V y T-s'
+    md_file: output\Bloque05\Tema 26. . Termodinámica.md
+    status_text: done
+'Bloque VI: Física - Ondas y Electromagnetismo':
+  Tema 27. Ondas.:
+    images:
+    - file: output\Bloque06\img\T27_1.png
+      prompt: Diagrama técnico comparativo de ondas mecánicas y electromagnéticas.
+        A la izquierda, una onda mecánica longitudinal (como un muelle comprimiéndose
+        y expandiéndose) con etiquetas de compresión y rarefacción. A la derecha,
+        una onda electromagnética tridimensional mostrando los campos eléctrico (E)
+        y magnético (B) oscilando perpendicularmente entre sí y a la dirección de
+        propagación. Estilo de infografía técnica, fondo blanco, colores corporativos
+        neutros (azules y grises), texto mínimo.
+      status: done
+      title: 'Referencia 27.1: Clasificación y propagación de ondas mecánicas y electromagnéticas'
+    - file: output\Bloque06\img\T27_2.png
+      prompt: Ilustración técnica de una onda estacionaria en una cuerda fija por
+        ambos extremos. Mostrar tres armónicos diferentes (n=1, n=2, n=3) apilados
+        verticalmente. Marcar claramente con puntos rojos los Nodos (puntos de amplitud
+        cero) y con flechas verdes los Antinodos o vientres (puntos de máxima amplitud).
+        Estilo académico, líneas limpias, fondo blanco.
+      status: done
+      title: 'Referencia 27.2: Formación de ondas estacionarias y nodos de vibración'
+    - file: output\Bloque06\img\T27_3.png
+      prompt: Diagrama óptico de la Ley de Snell mostrando refracción y reflexión.
+        Un rayo de luz incide desde un medio superior (ej. aire, n1) hacia un medio
+        inferior más denso (ej. agua o cristal, n2). Mostrar el rayo incidente, el
+        rayo reflejado y el rayo refractado acercándose a la línea normal punteada.
+        Incluir los ángulos theta_i, theta_r y theta_t. Estilo vectorial, claro y
+        preciso, fondo blanco.
+      status: done
+      title: 'Referencia 27.3: Refracción y reflexión de la luz según la Ley de Snell'
+    - file: output\Bloque06\img\T27_4.png
+      prompt: Infografía del experimento de la doble rendija de Young. A la izquierda,
+        una fuente de luz coherente emitiendo frentes de onda planos que inciden sobre
+        una barrera con dos rendijas estrechas. Desde las rendijas, frentes de onda
+        circulares se superponen creando un patrón de interferencia. A la derecha,
+        una pantalla mostrando el patrón de franjas de interferencia constructiva
+        (brillantes) y destructiva (oscuras). Gráficos limpios, estilo científico,
+        fondo blanco.
+      status: done
+      title: 'Referencia 27.4: Fenómeno de difracción y experimento de la doble rendija
+        de Young'
+    md_file: output\Bloque06\Tema 27. . Ondas.md
+    status_text: done
+  Tema 28. El campo eléctrico.:
+    images:
+    - file: output\Bloque06\img\T28_1.png
+      prompt: Diagrama técnico vectorial que muestre un volumen tridimensional de
+        forma arbitraria representando una distribución continua de carga. Desde un
+        elemento diferencial de volumen (dV) en su interior, debe salir un vector
+        de posición r hacia un punto P externo. En el punto P, se debe dibujar el
+        vector del campo eléctrico diferencial (dE). Estilo académico, fondo blanco,
+        líneas limpias, colores neutros (azul y gris), texto mínimo.
+      status: done
+      title: 'Referencia 28.1: Distribución continua de carga y vector campo eléctrico'
+    - file: output\Bloque06\img\T28_2.png
+      prompt: Infografía técnica que muestre una carga puntual positiva central. Alrededor
+        de ella, círculos concéntricos punteados que representan las superficies equipotenciales.
+        Desde la carga central irradian flechas rectas hacia el exterior representando
+        las líneas de campo eléctrico, cruzando perpendicularmente las superficies
+        equipotenciales. Estilo claro, colores rojo para la carga y azul para las
+        líneas, fondo blanco.
+      status: done
+      title: 'Referencia 28.2: Superficies equipotenciales y líneas de campo'
+    - file: output\Bloque06\img\T28_3.png
+      prompt: Esquema de circuito electrónico profesional. A la izquierda una fuente
+        de alimentación de CC con ruido representado por una onda irregular. En el
+        centro, un condensador en paralelo conectado a tierra actuando como filtro.
+        A la derecha, una caja etiquetada como 'Carga Sensible' rodeada por una línea
+        discontinua que representa una jaula de Faraday (apantallamiento). Estilo
+        esquemático estándar de ingeniería, blanco y negro o monocromo.
+      status: done
+      title: 'Referencia 28.3: Circuito equivalente de apantallamiento y filtrado
+        capacitivo'
+    md_file: output\Bloque06\Tema 28. . El campo eléctrico.md
+    status_text: done
+  Tema 29. El campo magnético.:
+    images:
+    - file: output\Bloque06\img\T29_1.png
+      prompt: Diagrama técnico vectorial con fondo blanco. Muestra una carga puntual
+        positiva (esfera azul) moviéndose con un vector velocidad 'v' (flecha roja).
+        Un campo magnético uniforme 'B' (líneas verdes paralelas). Un vector de Fuerza
+        de Lorentz 'F' (flecha naranja) perpendicular al plano formado por 'v' y 'B'.
+        Estilo académico de libro de física, limpio, minimalista.
+      status: done
+      title: 'Referencia 29.1: Diagrama vectorial de la Fuerza de Lorentz'
+    - file: output\Bloque06\img\T29_2.png
+      prompt: Infografía técnica comparativa. A la izquierda, la Ley de Biot-Savart
+        mostrando un cable curvo con corriente 'I', un elemento diferencial 'dl',
+        y un vector de campo magnético 'dB' en un punto distante 'r'. A la derecha,
+        la Ley de Ampere mostrando un cable recto atravesando una superficie circular,
+        con una trayectoria de integración cerrada 'C' y el campo magnético 'B' circulando
+        alrededor. Estilo esquemático, colores neutros, fondo blanco.
+      status: done
+      title: 'Referencia 29.2: Geometría de la Ley de Ampère y Biot-Savart'
+    - file: output\Bloque06\img\T29_3.png
+      prompt: Ilustración científica de la Ley de Faraday y Lenz. Una bobina de alambre
+        de cobre conectada a un galvanómetro. Un imán de barra (polos Norte y Sur
+        marcados) moviéndose hacia la bobina con una flecha de movimiento. Líneas
+        de campo magnético saliendo del imán. Flechas indicando la dirección de la
+        corriente inducida en la bobina creando un campo magnético opuesto. Fondo
+        blanco, estilo flat design técnico.
+      status: done
+      title: 'Referencia 29.3: Esquema de la Ley de Faraday y Lenz'
+    - file: output\Bloque06\img\T29_4.png
+      prompt: Diagrama matemático del Triángulo de Potencias en Corriente Alterna.
+        Un triángulo rectángulo en un plano bidimensional. El cateto horizontal es
+        'P' (Potencia Activa, color verde). El cateto vertical es 'Q' (Potencia Reactiva,
+        color rojo). La hipotenusa es 'S' (Potencia Aparente, color azul). El ángulo
+        entre P y S está marcado como 'phi'. Estilo vectorial limpio, fondo blanco,
+        tipografía sans-serif.
+      status: done
+      title: 'Referencia 29.4: Triángulo de potencias y fasores en CA'
+    md_file: output\Bloque06\Tema 29. . El campo magnético.md
+    status_text: done
+  Tema 30. Ondas electromagnéticas.:
+    images:
+    - file: output\Bloque06\img\T30_1.png
+      prompt: Diagrama técnico 3D de una onda electromagnética plana propagándose
+        en el eje Z. El campo eléctrico (E) oscila en el plano XZ en color rojo, y
+        el campo magnético (B) oscila en el plano YZ en color azul. Vectores ortogonales
+        claramente marcados. Estilo académico, fondo blanco, líneas limpias, sin texto
+        complejo.
+      status: done
+      title: 'Referencia 30.1: Propagación de la onda electromagnética plana'
+    - file: output\Bloque06\img\T30_2.png
+      prompt: 'Infografía flat design del espectro electromagnético. De izquierda
+        a derecha: ondas de radio, microondas, infrarrojo, luz visible, ultravioleta,
+        rayos X y rayos gamma. Incluir iconos minimalistas de aplicaciones aeroespaciales
+        debajo de las bandas relevantes: un radar, un satélite, un avión caza y un
+        sensor óptico. Colores corporativos institucionales (azules y grises), fondo
+        blanco.'
+      status: done
+      title: 'Referencia 30.2: Espectro electromagnético y aplicaciones aeroespaciales'
+    md_file: output\Bloque06\Tema 30. . Ondas electromagnéticas.md
+    status_text: done
+'Bloque VII: Específicos - Legislación y Administración Pública':
+  Tema E1. La Constitución Española de 1978.:
+    images:
+    - file: output\Bloque07\img\T01_1.png
+      prompt: 'Diagrama técnico y profesional que muestre la estructura de la Constitución
+        Española de 1978. Debe estar dividido en dos grandes bloques: ''Parte Dogmática''
+        (Títulos Preliminar y Título I) y ''Parte Orgánica'' (Títulos II al X). Estilo
+        infografía flat, colores corporativos sobrios (azules y grises), fondo blanco.
+        Texto mínimo e icónico, usando formas geométricas limpias para representar
+        la jerarquía de los títulos.'
+      status: done
+      title: 'Referencia E1.1: Estructura de la Constitución Española'
+    - file: output\Bloque07\img\T01_2.png
+      prompt: Infografía conceptual que represente la clasificación y los niveles
+        de protección de los Derechos Fundamentales en el Título I de la Constitución
+        Española. Debe mostrar una pirámide o sistema de capas concéntricas. La capa
+        central o cúspide debe representar los 'Derechos Fundamentales y Libertades
+        Públicas' (máxima protección, Recurso de Amparo). Colores neutros y profesionales,
+        diseño minimalista, fondo blanco.
+      status: done
+      title: 'Referencia E1.2: Clasificación y Garantías de los Derechos Fundamentales'
+    - file: output\Bloque07\img\T01_3.png
+      prompt: 'Diagrama de flujo (flowchart) técnico que ilustre los dos procedimientos
+        de Reforma Constitucional en España: Procedimiento Ordinario (Art. 167) y
+        Procedimiento Agravado (Art. 168). Debe incluir nodos que representen las
+        mayorías matemáticas (3/5 y 2/3) y pasos como ''Disolución de las Cortes''
+        y ''Referéndum''. Estilo académico, líneas precisas, colores institucionales,
+        fondo blanco.'
+      status: done
+      title: 'Referencia E1.3: Procedimientos de Reforma Constitucional'
+    md_file: output\Bloque07\Tema 01. Tema E1. La Constitución Española de 1978.md
+    status_text: done
+  ? Tema E2. Fuentes del ordenamiento jurídico administrativo. La Constitución. Los
+    tratados internacionales. La ley. El reglamento. Los Memorandum of Understanding
+    (MOU).
+  : images:
+    - file: output\Bloque07\img\T02_1.png
+      prompt: Diagrama técnico y estructurado que represente la Pirámide de Kelsen
+        adaptada al Derecho Administrativo Español. En la cúspide, 'Constitución Española'.
+        En el siguiente nivel, 'Tratados Internacionales'. Debajo, 'Leyes (Orgánicas
+        y Ordinarias) y Normas con Rango de Ley'. En la base más ancha, 'Reglamentos
+        (Reales Decretos, Órdenes Ministeriales)'. Estilo infografía flat, colores
+        corporativos institucionales (azul oscuro, rojo, dorado), fondo blanco, diseño
+        limpio y académico.
+      status: done
+      title: 'Referencia E2.1: Pirámide de Kelsen adaptada al Derecho Administrativo
+        Español'
+    - file: output\Bloque07\img\T02_2.png
+      prompt: Mapa conceptual que ilustre la relación de subordinación entre la Ley
+        y el Reglamento. Mostrar un bloque superior que represente el 'Poder Legislativo
+        (Cortes Generales)' emitiendo una 'Ley'. Una flecha descendente que indique
+        'Reserva de Ley y Jerarquía' hacia un bloque inferior que represente el 'Poder
+        Ejecutivo (Gobierno/Administración)' emitiendo un 'Reglamento'. Incluir un
+        símbolo de prohibición matemático que ilustre la 'Inderogabilidad singular'.
+        Estilo minimalista, líneas precisas, fondo blanco.
+      status: done
+      title: 'Referencia E2.2: Relación entre Ley y Reglamento'
+    - file: output\Bloque07\img\T02_3.png
+      prompt: Organigrama de flujo que muestre la estructura de un programa internacional
+        de Defensa. En la parte superior, banderas de varios países conectadas a un
+        documento central etiquetado como 'MOU (Memorandum of Understanding)'. De
+        este MOU, derivan flechas hacia bloques inferiores que representan 'Contratos
+        Industriales', 'Especificaciones Técnicas' y 'Financiación'. Estilo corporativo
+        militar, colores neutros (grises, azules), iconos vectoriales simples, fondo
+        blanco.
+      status: done
+      title: 'Referencia E2.3: Estructura y encaje de un MOU en programas de Defensa'
+    md_file: output\Bloque07\Tema 02. Tema E2. Fuentes del ordenamiento jurídico administrativo.
+      La Constitución. Los tratados in.md
+    status_text: done
+  ? Tema E3. La Administración General del Estado. Órganos superiores y órganos directivos.
+    La organización central y periférica.
+  : images:
+    - file: output\Bloque07\img\T03_1.png
+      prompt: Technical organigram, flat design, corporate blue and grey colors, white
+        background. Showing a hierarchical structure of a Spanish Ministry. At the
+        top, a node labeled 'Ministro' (Órgano Superior). Branching down to 'Secretaría
+        de Estado' and 'Subsecretaría'. Below them, branching to 'Direcciones Generales'
+        (Órganos Directivos). Clean lines, professional institutional style, minimal
+        text.
+      status: done
+      title: 'Referencia E3.1: Organigrama tipo de un Ministerio de la AGE'
+    - file: output\Bloque07\img\T03_2.png
+      prompt: Conceptual map of Spain, minimalist and institutional style, white background.
+        Showing hierarchical nodes representing the peripheral administration. A central
+        node in Madrid, connecting to regional nodes (Delegaciones del Gobierno) in
+        different autonomous communities, which in turn connect to smaller provincial
+        nodes (Subdelegaciones del Gobierno). Use geometric shapes and clean connecting
+        lines.
+      status: done
+      title: 'Referencia E3.2: Despliegue territorial de la Administración General
+        del Estado'
+    - file: output\Bloque07\img\T03_3.png
+      prompt: Isometric flowchart, clean lines, white background. Showing the interaction
+        between a central Ministry building (labeled 'Organización Central / Ministerio
+        de Defensa') and a peripheral office building (labeled 'Organización Periférica
+        / Subdelegación'). Arrows showing workflow for an engineering project (a radar
+        icon or satellite dish). Include small icons representing documents, approvals,
+        and environmental permits moving between the central and peripheral nodes.
+      status: done
+      title: 'Referencia E3.3: Flujo de interacción entre órganos centrales y periféricos
+        en un proyecto de Defensa'
+    md_file: output\Bloque07\Tema 03. Tema E3. La Administración General del Estado.
+      Órganos superiores y órganos directivos. La.md
+    status_text: done
+  Tema E4. La Unión Europea y sus tratados constitutivos.:
+    images:
+    - file: output\Bloque07\img\T04_1.png
+      prompt: 'Línea de tiempo profesional y técnica que muestre la evolución de los
+        Tratados de la Unión Europea. Estilo infografía flat, colores corporativos
+        europeos (azul oscuro y amarillo/dorado), fondo blanco. Debe incluir los hitos:
+        Tratado de París (1951), Tratados de Roma (1957), Acta Única Europea (1986),
+        Tratado de Maastricht (1992), Tratado de Ámsterdam (1997), Tratado de Niza
+        (2001) y Tratado de Lisboa (2007). Diseño limpio, minimalista, apto para un
+        manual universitario de derecho.'
+      status: done
+      title: 'Referencia E4.1: Cronología de los Tratados de la Unión Europea y evolución
+        de las Comunidades'
+    - file: output\Bloque07\img\T04_2.png
+      prompt: Diagrama conceptual que compare dos estructuras organizativas. A la
+        izquierda, un templo griego con tres pilares etiquetados visualmente (Comunidades
+        Europeas, PESC, JAI) bajo un techo que diga 'Unión Europea' (representando
+        Maastricht). A la derecha, un círculo unificado y sólido que represente el
+        Tratado de Lisboa con una única personalidad jurídica. Estilo técnico, vectorial,
+        colores neutros (azules, grises), fondo blanco, sin texto excesivo, enfocado
+        en la metáfora visual de los pilares frente a la unidad.
+      status: done
+      title: 'Referencia E4.2: Estructura de Pilares de Maastricht frente a la estructura
+        unificada del Tratado de Lisboa'
+    - file: output\Bloque07\img\T04_3.png
+      prompt: 'Infografía técnica que explique el sistema de votación de ''Doble Mayoría''
+        en el Consejo de la Unión Europea. Debe mostrar dos condiciones matemáticas
+        de forma gráfica: un grupo de banderas o siluetas de países con un indicador
+        de ''>= 55%'' (mínimo 15 estados), y un grupo de personas/población con un
+        indicador de ''>= 65%''. Estilo moderno, iconos vectoriales, colores azul
+        y amarillo de la UE, fondo blanco, diseño claro y académico.'
+      status: done
+      title: 'Referencia E4.3: Infografía del sistema de votación por doble mayoría
+        en el Consejo de la UE'
+    md_file: output\Bloque07\Tema 04. Tema E4. La Unión Europea y sus tratados constitutivos.md
+    status_text: done
+  ? Tema E5. El régimen jurídico de las Administraciones Públicas en la Ley 40/2015,
+    de 1 de octubre. El procedimiento administrativo común y sus fases en la Ley 39/2015,
+    de 1 de octubre.
+  : images:
+    - file: output\Bloque07\img\T05_1.png
+      prompt: 'Diagrama técnico y conceptual que muestre la ''Traslación de Competencias''
+        en la Administración Pública. Debe tener un estilo profesional, colores corporativos
+        sobrios (azules, grises), fondo blanco. Elementos a incluir: Cajas rectangulares
+        representando ''Órgano Superior'' y ''Órgano Inferior''. Flechas indicando
+        el flujo de ''Delegación'' (hacia abajo), ''Avocación'' (hacia arriba) y ''Encomienda
+        de Gestión'' (lateral hacia entes técnicos). Texto mínimo, priorizando la
+        iconografía jerárquica.'
+      status: done
+      title: 'Referencia E5.1: Diagrama de Traslación de Competencias'
+    - file: output\Bloque07\img\T05_2.png
+      prompt: 'Infografía tipo línea temporal (timeline) horizontal que ilustre las
+        ''Fases del Procedimiento Administrativo''. Estilo flat design, limpio, fondo
+        blanco. Cuatro hitos principales: 1. Iniciación (icono de documento/solicitud),
+        2. Ordenación e Instrucción (icono de engranajes o lupa, destacando ''Trámite
+        de Audiencia''), 3. Finalización (icono de mazo de juez o check mark de Resolución).
+        Conectores lógicos entre las fases. Colores institucionales.'
+      status: done
+      title: 'Referencia E5.2: Línea Temporal de las Fases del Procedimiento Administrativo'
+    md_file: output\Bloque07\Tema 05. Tema E5. El régimen jurídico de las Administraciones
+      Públicas en la Ley 40-2015, de 1 de oc.md
+    status_text: done
+  ? Tema E6. Los contratos del Sector Público. Concepto y tipos. La revisión de precios
+    y otras alteraciones contractuales. Incumplimiento de los contratos administrativos.
+  : images:
+    - file: output\Bloque07\img\T06_1.png
+      prompt: 'Diagrama técnico tipo mapa conceptual. Fondo blanco, estilo flat design,
+        colores corporativos neutros (azules y grises). Título superior: ''Tipología
+        de Contratos del Sector Público''. Ramificaciones principales: Obras, Concesión
+        de Obras, Concesión de Servicios, Suministros, Servicios y Mixtos. Debajo
+        de las concesiones, un icono de advertencia con el texto ''Transferencia del
+        Riesgo Operacional''. Diseño limpio, académico y estructurado.'
+      status: done
+      title: 'Referencia E6.1: Clasificación de los Contratos del Sector Público'
+    - file: output\Bloque07\img\T06_2.png
+      prompt: 'Infografía matemática y económica. Fondo blanco. En el centro, la fórmula
+        polinómica de revisión de precios en formato matemático claro (Kt = a + b(It/I0)
+        + ...). Alrededor de la fórmula, iconos minimalistas que representen: ''Mano
+        de obra'' (casco), ''Materiales'' (vigas de acero), ''Energía'' (rayo eléctrico).
+        En la parte inferior, una línea de tiempo mostrando los requisitos: ''> 20%
+        ejecutado'' y ''> 1 año transcurrido''. Colores sobrios y profesionales.'
+      status: done
+      title: 'Referencia E6.2: Mecanismo de Revisión de Precios y Ecuación Polinómica'
+    - file: output\Bloque07\img\T06_3.png
+      prompt: 'Flujograma de procesos (Flowchart). Fondo blanco, diseño vectorial
+        limpio. Título: ''Procedimiento ante Incumplimiento Contractual''. Nodo inicial:
+        ''Demora o Incumplimiento''. Dos ramas principales: 1) ''Continuación del
+        Contrato'' -> ''Imposición de Penalidades'' -> ''Deducción de certificaciones''.
+        2) ''Resolución del Contrato'' -> ''Audiencia al contratista'' -> Decisión:
+        ''Acuerdo'' o ''Oposición (Dictamen Consejo de Estado)'' -> ''Incautación
+        de Garantía y Daños''. Uso de cajas rectangulares y rombos de decisión, flechas
+        direccionales claras.'
+      status: done
+      title: 'Referencia E6.3: Flujograma de Incumplimiento y Resolución Contractual'
+    md_file: output\Bloque07\Tema 06. Tema E6. Los contratos del Sector Público. Concepto
+      y tipos. La revisión de precios y otras.md
+    status_text: done
+  ? Tema E7. Real Decreto Legislativo 3-2011, de 14 de noviembre, por el que se aprueba
+    el texto refundido de la Ley de Contratos del Sector Público, en su redacción
+    vigente.
+  : images:
+    - file: output\Bloque07\img\T07_1.png
+      prompt: Diagrama de círculos concéntricos estilo infografía técnica. Fondo blanco,
+        colores corporativos sobrios (azules y grises). El círculo exterior más grande
+        etiquetado como 'Sector Público'. Dentro de este, un círculo mediano etiquetado
+        como 'Poderes Adjudicadores (PANAP)'. En el centro, el círculo más pequeño
+        y oscuro etiquetado como 'Administraciones Públicas (AAPP)'. Texto mínimo,
+        diseño limpio y académico.
+      status: done
+      title: 'Referencia 7.1: Diagrama de círculos concéntricos del ámbito subjetivo
+        de la LCSP'
+    - file: output\Bloque07\img\T07_2.png
+      prompt: 'Flujograma técnico vertical que muestre el árbol de decisión para elegir
+        un procedimiento de adjudicación en la contratación pública. Nodos rectangulares
+        conectados por flechas. Inicio: ''Necesidad de Contratación''. Ramificaciones
+        hacia ''Procedimiento Abierto'', ''Restringido'', ''Negociado'' y ''Contrato
+        Menor''. Estilo flat design, colores neutros, fondo blanco, aspecto de manual
+        de ingeniería de sistemas.'
+      status: done
+      title: 'Referencia 7.2: Flujograma de toma de decisiones para la elección del
+        procedimiento de adjudicación'
+    - file: output\Bloque07\img\T07_3.png
+      prompt: 'Mapa conceptual que integre tres pilares: ''Requisitos Operativos (Ejército
+        del Aire)'', ''Requisitos Técnicos (Ingeniería)'' y ''Requisitos Legales (LCSP
+        / Ley 24/2011)''. Los tres pilares convergen en un nodo central llamado ''Expediente
+        de Contratación MALOG''. Iconografía militar sutil (silueta de un caza esquemático),
+        engranajes para la técnica y un mazo de juez para lo legal. Estilo moderno,
+        vectorial, fondo blanco.'
+      status: done
+      title: 'Referencia 7.3: Esquema de integración de requisitos operativos, técnicos
+        y legales en un expediente de contratación del MALOG'
+    md_file: output\Bloque07\Tema 07. Tema E7. Real Decreto Legislativo 3-2011, de
+      14 de noviembre, por el que se aprueba el text.md
+    status_text: done
+  ? Tema E8. Ley 24/2011, de 1 de agosto, de contratos del sector público en los ámbitos
+    de la defensa y de la seguridad, en su redacción vigente.
+  : images:
+    - file: output\Bloque07\img\T08_1.png
+      prompt: 'Diagrama de flujo técnico y formal que muestre el proceso de Seguridad
+        de la Información en la contratación pública de Defensa. Debe incluir tres
+        bloques principales: ''Órgano de Contratación'', ''Autoridad Nacional de Seguridad
+        (ANS/ONS)'' y ''Empresa Licitadora''. Flechas direccionales mostrando la solicitud
+        de Habilitación de Seguridad de Empresa (HSE), la emisión del certificado
+        y la inclusión de Anexos de Seguridad en el Pliego (PCAP). Estilo infografía
+        corporativa, colores azul marino, gris y blanco, diseño limpio y minimalista,
+        texto icónico o simulado.'
+      status: done
+      title: 'Referencia 8.1: Flujo de Seguridad de la Información en Contratación'
+    - file: output\Bloque07\img\T08_2.png
+      prompt: Esquema jerárquico o mapa conceptual que ilustre las reglas de subcontratación
+        en la Ley 24/2011. Un nodo central superior llamado 'Contratista Principal
+        (Adjudicatario)'. De este nodo descienden flechas hacia varios nodos inferiores
+        llamados 'Subcontratistas (PYMES)'. Una etiqueta visual destacada que indique
+        'Máximo 30% del valor del contrato' impuesta por la Administración. Diseño
+        técnico, estructurado, colores institucionales (azul, dorado, blanco), estilo
+        flat design.
+      status: done
+      title: 'Referencia 8.2: Esquema de Subcontratación en Defensa'
+    md_file: output\Bloque07\Tema 08. Tema E8. Ley 24-2011, de 1 de agosto, de contratos
+      del sector público en los ámbitos de la.md
+    status_text: done
+'Bloque VIII: Específicos - Defensa, Calidad y Logística':
+  ? Tema E10. Organización del MINISDEF para la gestión de la adquisición de armamento
+    y material. Instrucciones del SEDEF 67/2011 y 72/2012, en su redacción vigente.
+  : images:
+    - file: output\Bloque08\img\T10_1.png
+      prompt: Organigrama técnico y jerárquico del Ministerio de Defensa de España
+        enfocado en adquisiciones. Estilo infografía corporativa, fondo blanco, colores
+        institucionales (azul oscuro, rojo, dorado). Debe mostrar en la parte superior
+        al 'SEDEF', ramificándose hacia la 'DGAM'. De la DGAM deben colgar cajas para
+        'SDG PLATIN', 'SDG PROG', 'SDG ADQ' y 'SDG IREID'. Líneas de conexión claras
+        y diseño limpio, sin exceso de texto, solo las siglas.
+      status: done
+      title: 'Referencia E10.1: Organigrama funcional del MINISDEF para adquisiciones'
+    - file: output\Bloque08\img\T10_2.png
+      prompt: 'Diagrama de flujo horizontal que represente las 4 fases del ciclo de
+        vida de un sistema de armas según la Instrucción 67/2011. Estilo flat design,
+        moderno, fondo blanco. Fases: 1. Determinación de Alternativa, 2. Viabilidad,
+        3. Ejecución, 4. Servicio. Entre las fases, incluir iconos de hitos de decisión
+        (rombos). Usar una paleta de colores progresiva (ej. de azul claro a azul
+        oscuro).'
+      status: done
+      title: 'Referencia E10.2: Fases del Ciclo de Vida según Instrucción 67/2011'
+    - file: output\Bloque08\img\T10_3.png
+      prompt: 'Diagrama de estructura matricial de una Oficina de Programa. Estilo
+        esquema técnico de ingeniería, fondo blanco. En el centro un nodo principal
+        ''Jefe de Programa''. Alrededor, nodos conectados que representen las áreas
+        funcionales: ''Ingeniería de Sistemas'', ''Gestión Económica'', ''Aseguramiento
+        de Calidad'', ''Apoyo Logístico (ILS)''. Usar iconos minimalistas para cada
+        área (engranaje, símbolo de euro/dólar, check de calidad, caja logística).'
+      status: done
+      title: 'Referencia E10.3: Estructura matricial de una Oficina de Programa del
+        MINISDEF'
+    md_file: output\Bloque08\Tema 10. Tema E10. Organización del MINISDEF para la
+      gestión de la adquisición de armamento y materi.md
+    status_text: done
+  Tema E11. La Organización del Tratado del Atlántico Norte (OTAN). Seguridad colectiva.:
+    images:
+    - file: output\Bloque08\img\T11_1.png
+      prompt: 'Organigrama técnico y profesional de la Estructura de Mando de la OTAN.
+        Estilo infografía flat, colores corporativos de la OTAN (azul oscuro, blanco,
+        toques de gris). Debe mostrar la jerarquía desde el Consejo del Atlántico
+        Norte (NAC) y el Comité Militar (MC) en la parte superior, dividiéndose en
+        dos ramas principales: Allied Command Operations (ACO / SHAPE) y Allied Command
+        Transformation (ACT). Bajo ACO, mostrar iconos representativos de los mandos
+        terrestres, navales y aéreos (AIRCOM). Fondo blanco, texto mínimo o simulado
+        con líneas limpias.'
+      status: done
+      title: 'Referencia 11.1: Organigrama de la Estructura de Mando de la OTAN'
+    - file: output\Bloque08\img\T11_2.png
+      prompt: 'Diagrama de flujo circular que represente el Ciclo de Estandarización
+        de la OTAN. Estilo académico y de ingeniería. Colores neutros con acentos
+        en azul OTAN. El ciclo debe mostrar fases interconectadas: Identificación
+        de Necesidad, Desarrollo de Borrador, Ratificación por Naciones, Implementación
+        y Revisión. En el centro del círculo, el texto ''STANAG''. Iconografía técnica
+        (engranajes, documentos, apretón de manos). Fondo blanco puro.'
+      status: done
+      title: 'Referencia 11.2: Ciclo de Estandarización OTAN y Desarrollo de STANAGs'
+    - file: output\Bloque08\img\T11_3.png
+      prompt: Esquema técnico de interoperabilidad de un sistema aéreo no tripulado
+        (UAS) en un entorno OTAN. Estilo diagrama de arquitectura de sistemas. Mostrar
+        un dron (UAS) conectado mediante líneas de datos (ondas de radio) a una estación
+        de control en tierra y a un satélite. Etiquetas visuales tipo 'STANAG 4671'
+        cerca del dron, 'STANAG 4586' en la estación de control, y 'Link 16' en las
+        ondas de comunicación. Diseño moderno, vectorial, colores azul, gris y naranja
+        para resaltar las conexiones. Fondo blanco.
+      status: done
+      title: 'Referencia 11.3: Diagrama de Interoperabilidad y Certificación de Sistemas
+        UAS bajo Normativa OTAN'
+    md_file: output\Bloque08\Tema 11. Tema E11. La Organización del Tratado del Atlántico
+      Norte (OTAN). Seguridad colectiva.md
+    status_text: done
+  Tema E12. Política Común de Seguridad y Defensa de la Unión Europea.:
+    images:
+    - file: output\Bloque08\img\T12_1.png
+      prompt: 'Organigrama técnico e institucional de la Política Común de Seguridad
+        y Defensa (PCSD) de la Unión Europea. Estilo infografía flat, profesional,
+        colores corporativos de la UE (azul y amarillo) y neutros. Debe mostrar la
+        jerarquía: Consejo Europeo arriba, Consejo de la UE (CAE) y Alto Representante
+        (AR/VP) debajo. Conectados a estos, el Comité Político y de Seguridad (COPS).
+        Del COPS cuelgan el Comité Militar de la UE (CMUE) y el Estado Mayor de la
+        UE (EMUE). A un lado, conectada al AR/VP, la Agencia Europea de Defensa (EDA).
+        Texto mínimo, iconos representativos para política, diplomacia y defensa.
+        Fondo blanco.'
+      status: done
+      title: 'Referencia 12.1: Organigrama Institucional de la PCSD'
+    - file: output\Bloque08\img\T12_2.png
+      prompt: 'Diagrama conceptual técnico que muestre las sinergias entre la Agencia
+        Europea de Defensa (EDA), la Cooperación Estructurada Permanente (PESCO) y
+        el Fondo Europeo de Defensa (EDF). Estilo diagrama de Venn o flujo cíclico,
+        diseño moderno de ingeniería de sistemas. La EDA identifica capacidades (icono
+        de radar/planificación), PESCO establece el marco legal y compromisos (icono
+        de apretón de manos/escudo), y el EDF proporciona la financiación (icono de
+        presupuesto/engranajes). Flechas conectando los tres elementos hacia un objetivo
+        común: ''Capacidades de Defensa Europeas''. Colores sobrios, fondo blanco.'
+      status: done
+      title: 'Referencia 12.2: Sinergias entre EDA, PESCO y EDF'
+    - file: output\Bloque08\img\T12_3.png
+      prompt: Mapa mundial simplificado, estilo infografía geopolítica, centrado en
+        Europa, África y Oriente Medio. Puntos o marcadores de dos colores distintos
+        (ej. azul para misiones civiles, rojo para operaciones militares) distribuidos
+        en zonas como los Balcanes, el Cuerno de África, el Sahel y Europa del Este
+        (Ucrania). Diseño limpio, sin fronteras políticas detalladas, solo masas de
+        tierra en gris claro sobre fondo blanco. Iconos de escudo o estrella de la
+        UE en los marcadores.
+      status: done
+      title: 'Referencia 12.3: Mapa Global de Misiones y Operaciones PCSD'
+    md_file: output\Bloque08\Tema 12. Tema E12. Política Común de Seguridad y Defensa
+      de la Unión Europea.md
+    status_text: done
+  Tema E13. Publicaciones Españolas de Calidad (PECAL).:
+    images:
+    - file: output\Bloque08\img\T13_1.png
+      prompt: Diagrama técnico jerárquico tipo pirámide o diagrama de Venn que muestre
+        la relación entre normativas de calidad. En la base o núcleo 'ISO 9001' (Norma
+        Civil), en el nivel intermedio 'EN 9100' (Aeroespacial), en el siguiente nivel
+        'AQAP' (OTAN), y en la cúspide o capa exterior 'PECAL' (Ministerio de Defensa
+        España). Estilo infografía flat, colores corporativos institucionales (azules,
+        grises, rojo oscuro), fondo blanco, texto mínimo e icónico.
+      status: done
+      title: 'Referencia 13.1: Relación jerárquica y complementaria entre ISO 9001,
+        EN 9100, AQAP y PECAL'
+    - file: output\Bloque08\img\T13_2.png
+      prompt: 'Flujograma de procesos (Flowchart) horizontal que represente el ciclo
+        de Aseguramiento Oficial de la Calidad (AOC). Fases: 1. Firma del Contrato
+        (Icono de documento), 2. Designación del RAC (Icono de inspector/ingeniero),
+        3. Evaluación de Riesgos (Icono de matriz o lupa), 4. Ejecución del AOC /
+        Auditorías (Icono de engranajes y check), 5. Aceptación del Producto (Icono
+        de avión militar o sello de aprobado). Flechas conectando las fases. Estilo
+        limpio, técnico, colores neutros y azules, fondo blanco.'
+      status: done
+      title: 'Referencia 13.2: Flujograma del proceso de Aseguramiento Oficial de
+        la Calidad, desde la firma del contrato hasta la aceptación del producto'
+    - file: output\Bloque08\img\T13_3.png
+      prompt: Matriz de riesgos 5x5 (Probabilidad vs Impacto) utilizada en gestión
+        de proyectos de ingeniería. Celdas coloreadas en gradiente desde verde (esquina
+        inferior izquierda) pasando por amarillo hasta rojo (esquina superior derecha).
+        En las celdas rojas de alto riesgo, iconos pequeños que representen 'Fallo
+        de Subcontratista' o 'Defecto de Software'. Estilo corporativo, claro, sin
+        texto excesivo, fondo blanco.
+      status: done
+      title: 'Referencia 13.3: Matriz de Riesgos en el Aseguramiento Oficial de la
+        Calidad para la evaluación de subcontratistas críticos'
+    md_file: output\Bloque08\Tema 13. Tema E13. Publicaciones Españolas de Calidad
+      (PECAL).md
+    status_text: done
+  Tema E14. Publicaciones ISO de Calidad.:
+    images:
+    - file: output\Bloque08\img\T14_1.png
+      prompt: Diagrama técnico profesional y limpio. En el centro, un círculo dividido
+        en cuatro cuadrantes representando el ciclo PDCA (Planificar, Hacer, Verificar,
+        Actuar) de Deming. Alrededor del círculo, cajas conectadas con flechas que
+        representan las cláusulas 4 a 10 de la Estructura de Alto Nivel (HLS) de la
+        norma ISO 9001:2015, mostrando cómo las cláusulas alimentan cada fase del
+        ciclo. Estilo infografía flat, colores corporativos neutros (azules y grises),
+        fondo blanco. Texto mínimo o icónico.
+      status: done
+      title: 'Referencia E14.1: Estructura de Alto Nivel y Ciclo PDCA en ISO 9001:2015'
+    - file: output\Bloque08\img\T14_2.png
+      prompt: 'Diagrama de flujo vertical o mapa conceptual que ilustre el proceso
+        de gestión de un programa de auditoría según la norma ISO 19011. Debe mostrar
+        las fases secuenciales: Establecimiento de objetivos, Determinación de riesgos,
+        Planificación, Implementación, Seguimiento y Revisión/Mejora. Estilo corporativo,
+        líneas limpias, iconos minimalistas para cada fase, paleta de colores sobria
+        (tonos azules y verdes), fondo blanco puro.'
+      status: done
+      title: 'Referencia E14.2: Flujo de Gestión de un Programa de Auditoría según
+        ISO 19011'
+    - file: output\Bloque08\img\T14_3.png
+      prompt: Gráfico de capas concéntricas o diagrama de bloques apilados. El bloque
+        central o núcleo debe representar la 'ISO 9001'. Un bloque más grande que
+        lo envuelve completamente debe representar 'PECAL/AQAP 2110', indicando que
+        contiene a la ISO 9001 y añade requisitos militares. Alrededor, iconos que
+        representen conceptos militares como 'Trazabilidad', 'Gestión de Configuración'
+        y 'Aseguramiento Oficial de Calidad (AOC)'. Estilo técnico, colores institucionales
+        (azul marino, gris acero), fondo blanco.
+      status: done
+      title: 'Referencia E14.3: Relación entre ISO 9001 y la familia de normativas
+        PECAL/AQAP en Defensa'
+    md_file: output\Bloque08\Tema 14. Tema E14. Publicaciones ISO de Calidad.md
+    status_text: done
+  'Tema E15. ISO 10012: «Requisitos de aseguramiento de la calidad para equipos de medida».':
+    images:
+    - file: output\Bloque08\img\T15_1.png
+      prompt: Diagrama conceptual que muestre la relación entre las normas ISO 9001,
+        ISO 10012 e ISO/IEC 17025. Estilo infografía técnica, diseño limpio y profesional,
+        colores corporativos (azul marino, gris, blanco). ISO 9001 como el paraguas
+        global (Sistema de Gestión de Calidad), ISO 10012 como un subsistema interno
+        (Sistema de Gestión de Mediciones) e ISO 17025 como una entidad externa (Laboratorio
+        Acreditado) que proporciona trazabilidad. Texto mínimo, uso de iconos representativos
+        (engranajes, reglas de medición, certificados).
+      status: done
+      title: 'Referencia E15.1: Ecosistema Normativo de Calidad y Metrología'
+    - file: output\Bloque08\img\T15_2.png
+      prompt: 'Diagrama de flujo técnico que represente el proceso de Confirmación
+        Metrológica según ISO 10012. Estilo organigrama de ingeniería, fondo blanco,
+        líneas precisas. Bloques secuenciales: ''Equipo de Medida'' -> ''Calibración''
+        -> ''Verificación Metrológica (Comparación con Requisitos del Cliente)'' ->
+        Rombo de decisión ''¿Cumple EMT?'' -> Ramificación a ''Apto (Etiquetado y
+        Uso)'' o ''No Apto (Ajuste/Reparación/Baja)''. Colores funcionales (verde
+        para apto, rojo para no apto, azul para procesos).'
+      status: done
+      title: 'Referencia E15.2: Diagrama de Confirmación Metrológica'
+    - file: output\Bloque08\img\T15_3.png
+      prompt: Infografía matemática que ilustre el Modelo de Propagación de Incertidumbre
+        (GUM). Diseño académico y riguroso. Visualización de múltiples fuentes de
+        entrada (X1, X2, Xn) con pequeñas campanas de Gauss representando sus incertidumbres
+        individuales (u(xi)), convergiendo a través de una función matemática (f)
+        hacia un resultado final (Y) con una campana de Gauss más ancha representando
+        la incertidumbre expandida (U). Estilo minimalista, fondo blanco, tonos azules
+        y grises.
+      status: done
+      title: 'Referencia E15.3: Modelo de Propagación de Incertidumbre'
+    md_file: output\Bloque08\Tema 15. Tema E15. ISO 10012- «Requisitos de aseguramiento
+      de la calidad para equipos de medida».md
+    status_text: done
+  'Tema E16. ISO 17025: «Requisitos generales para la competencia de los laboratorios de ensayo y de calibración».':
+    images:
+    - file: output\Bloque08\img\T16_1.png
+      prompt: Diagrama técnico estilo infografía flat sobre fondo blanco. Muestra
+        la 'Pirámide de Trazabilidad Metrológica'. En la cúspide, el 'Sistema Internacional
+        de Unidades (SI)'. Debajo, 'Institutos Nacionales de Metrología (Patrones
+        Primarios)'. Debajo, 'Laboratorios de Calibración Acreditados (Patrones de
+        Referencia)'. En la base, 'Equipos de Medida de la Industria/Usuario'. Usa
+        colores corporativos neutros (azules y grises). Diseño limpio y profesional,
+        texto mínimo e icónico.
+      status: done
+      title: 'Referencia 16.1: Pirámide de Trazabilidad Metrológica'
+    - file: output\Bloque08\img\T16_2.png
+      prompt: 'Mapa conceptual o diagrama de flujo técnico sobre fondo blanco que
+        ilustre el ''Proceso de Evaluación de la Incertidumbre de Medida''. Debe mostrar
+        cajas conectadas por flechas: ''Definir el mensurando'' -> ''Identificar fuentes
+        de incertidumbre (Tipo A y Tipo B)'' -> ''Cuantificar componentes'' -> ''Calcular
+        Incertidumbre Combinada (uc)'' -> ''Aplicar Factor de Cobertura (k)'' -> ''Obtener
+        Incertidumbre Expandida (U)''. Estilo académico, colores sobrios, diseño vectorial
+        claro.'
+      status: done
+      title: 'Referencia 16.2: Proceso de Evaluación de la Incertidumbre'
+    - file: output\Bloque08\img\T16_3.png
+      prompt: 'Esquema visual comparativo sobre fondo blanco. Muestra dos grandes
+        bloques: ''Opción A (Sistema de Gestión propio ISO 17025)'' y ''Opción B (Integración
+        con ISO 9001)''. Ambos bloques convergen en un objetivo común central: ''Cumplimiento
+        de Requisitos Técnicos y Competencia del Laboratorio''. Estilo corporativo,
+        uso de iconos representativos (documentos, engranajes, checkmarks), colores
+        contrastantes pero profesionales.'
+      status: done
+      title: 'Referencia 16.3: Integración del Sistema de Gestión ISO 17025'
+    md_file: output\Bloque08\Tema 16. Tema E16. ISO 17025- «Requisitos generales para
+      la competencia de los laboratorios de ensay.md
+    status_text: done
+  'Tema E17. Normas técnicas militares: STANAG y MIL-STD.':
+    images:
+    - file: output\Bloque08\img\T17_1.png
+      prompt: 'Diagrama de flujo técnico y profesional que muestre el ciclo de vida
+        de un STANAG en la OTAN. Debe incluir las fases: Identificación de Necesidad,
+        Borrador (Draft), Ratificación por Naciones Miembros e Implementación Nacional.
+        Estilo infografía flat, colores corporativos de la OTAN (azul oscuro y blanco),
+        fondo blanco, diseño limpio y académico con iconos minimalistas representando
+        documentos y banderas abstractas.'
+      status: done
+      title: 'Referencia E17.1: Proceso de Ratificación e Implementación de un STANAG
+        en la OTAN'
+    - file: output\Bloque08\img\T17_2.png
+      prompt: Diagrama técnico de ingeniería que ilustre la arquitectura topológica
+        del bus de datos MIL-STD-1553B. Debe mostrar un bus principal redundante (Bus
+        A y Bus B) conectado a un Controlador de Bus (Bus Controller - BC), varios
+        Terminales Remotos (Remote Terminals - RT) y un Monitor de Bus (Bus Monitor
+        - BM). Estilo esquema electrónico claro, líneas rectas, colores neutros (negro,
+        gris, acentos en azul), fondo blanco, sin texto excesivo, solo etiquetas técnicas
+        breves.
+      status: done
+      title: 'Referencia E17.2: Arquitectura Topológica del Bus de Datos MIL-STD-1553B'
+    - file: output\Bloque08\img\T17_3.png
+      prompt: Infografía conceptual que represente el proceso de 'Tailoring' (Adaptación)
+        en ensayos ambientales según MIL-STD-810. Debe mostrar un ciclo que conecta
+        el 'Perfil de Misión' (icono de un avión de combate), el 'Entorno Operativo'
+        (iconos de sol, lluvia, vibración) y las 'Pruebas de Laboratorio' (icono de
+        cámara climática o shaker). Estilo moderno, colores técnicos (azul acero,
+        naranja de alerta, gris), fondo blanco, diseño estructurado y simétrico.
+      status: done
+      title: 'Referencia E17.3: Matriz de Adaptación (Tailoring) en Ensayos Ambientales
+        según MIL-STD-810'
+    md_file: output\Bloque08\Tema 17. Tema E17. Normas técnicas militares- STANAG
+      y MIL-STD.md
+    status_text: done
+  'Tema E18. Ingeniería logística: Programas. Ciclo de Vida Concepto de Apoyo Logístico. Plan de Mantenimiento.':
+    images:
+    - file: output\Bloque08\img\T18_1.png
+      prompt: Diagrama técnico profesional que muestre las Fases del Ciclo de Vida
+        de un Sistema de Armas según el Ministerio de Defensa (Concepto, Viabilidad,
+        Definición, Ejecución, Uso y Mantenimiento, Baja). Debe incluir una curva
+        superpuesta que muestre el 'Coste del Ciclo de Vida Comprometido' vs 'Coste
+        Real Gastado', ilustrando que en las fases iniciales se compromete el 80%
+        del coste. Estilo corporativo, colores azul marino y gris, fondo blanco, texto
+        mínimo en español.
+      status: done
+      title: 'Referencia E18.1: Fases del Ciclo de Vida de un Sistema de Armas y Curva
+        de Compromiso de Costes'
+    - file: output\Bloque08\img\T18_2.png
+      prompt: 'Infografía flat design que represente los elementos del Soporte Logístico
+        Integrado (ILS). Un engranaje central etiquetado ''ILS'' rodeado de iconos
+        interconectados que representen: Mantenimiento, Suministros, Equipos de Apoyo,
+        Datos Técnicos, Formación, Instalaciones, PHS&T y Recursos Informáticos. Estilo
+        limpio, académico, colores neutros con detalles en azul institucional, fondo
+        blanco.'
+      status: done
+      title: 'Referencia E18.2: Elementos del Soporte Logístico Integrado ILS y su
+        interrelación'
+    - file: output\Bloque08\img\T18_3.png
+      prompt: Diagrama de flujo lógico (flowchart) simplificado que represente la
+        metodología MSG-3 (Mantenimiento Centrado en la Fiabilidad). Debe mostrar
+        un enfoque Top-Down comenzando por 'Análisis del Sistema', dividiéndose en
+        ramas para 'Sistemas/Planta Motriz', 'Estructuras', 'Zonal' y 'L/HIRF', convergiendo
+        en la 'Selección de Tareas de Mantenimiento'. Diseño técnico, cajas rectangulares
+        precisas, flechas direccionales, fondo blanco, estilo de ingeniería aeronáutica.
+      status: done
+      title: 'Referencia E18.3: Diagrama de flujo de decisión de la metodología MSG-3
+        para el desarrollo del Plan de Mantenimiento'
+    md_file: output\Bloque08\Tema 18. Tema E18. Ingeniería logística- Programas. Ciclo
+      de Vida Concepto de Apoyo Logístico. Plan.md
+    status_text: done
+  Tema E19. Prevención de riesgos laborales.:
+    images:
+    - file: output\Bloque08\img\T19_1.png
+      prompt: Infografía técnica y profesional que muestre las cuatro disciplinas
+        preventivas de la Prevención de Riesgos Laborales (Seguridad en el Trabajo,
+        Higiene Industrial, Ergonomía/Psicosociología, Medicina del Trabajo) aplicadas
+        al entorno aeronáutico. Estilo flat design, colores corporativos neutros (azules,
+        grises, blancos). Incluir iconos minimalistas de un avión de combate, un sonómetro,
+        un operario con EPI y un símbolo médico. Fondo blanco, sin texto descriptivo
+        largo, solo títulos breves.
+      status: done
+      title: 'Referencia E19.1: Disciplinas Preventivas en el Ámbito Aeronáutico'
+    - file: output\Bloque08\img\T19_2.png
+      prompt: 'Diagrama de flujo técnico que represente el proceso de Evaluación de
+        Riesgos Laborales. Cajas conectadas por flechas mostrando las fases: Identificación
+        del Peligro -> Estimación del Riesgo (Probabilidad x Consecuencia) -> Valoración
+        del Riesgo -> ¿Riesgo Tolerable? (Rombo de decisión) -> Control y Planificación
+        Preventiva. Estilo corporativo, limpio, colores azul marino y gris sobre fondo
+        blanco. Diseño vectorial.'
+      status: done
+      title: 'Referencia E19.2: Flujograma de Evaluación de Riesgos'
+    md_file: output\Bloque08\Tema 19. Tema E19. Prevención de riesgos laborales.md
+    status_text: done
+  ? Tema E9. El Ministerio de Defensa. Organización básica de las Fuerzas Armadas.
+    Organización de los Ejércitos y de la Armada.
+  : images:
+    - file: output\Bloque08\img\T09_1.png
+      prompt: 'Organigrama técnico y formal del Ministerio de Defensa de España. Estilo
+        infografía flat, colores corporativos institucionales (azul oscuro, rojo,
+        amarillo sutil), fondo blanco. Debe mostrar en la cúspide al ''Ministro de
+        Defensa'', ramificándose en tres bloques principales: ''SEDEF'' (Secretaría
+        de Estado de Defensa), ''SUBDEF'' (Subsecretaría de Defensa) y ''SEGENPOL''
+        (Secretaría General de Política de Defensa). Debajo de SEDEF, destacar ''DGAM''
+        e ''INTA''. Texto mínimo, diseño jerárquico claro y profesional.'
+      status: done
+      title: 'Referencia E9.1: Organigrama General del Ministerio de Defensa'
+    - file: output\Bloque08\img\T09_2.png
+      prompt: Diagrama conceptual que muestre la estructura del Estado Mayor de la
+        Defensa (EMAD) y la dualidad de la cadena de mando militar. Estilo diagrama
+        técnico, limpio, fondo blanco. En la parte superior 'JEMAD'. Ramificaciones
+        hacia 'EMACON', 'MOPS', 'CIFAS', 'MCCE' y 'CESEDEN'. Usar iconos minimalistas
+        para representar operaciones, inteligencia y ciberespacio. Conexiones con
+        líneas sólidas para mando operativo y líneas discontinuas para coordinación.
+      status: done
+      title: 'Referencia E9.2: Estructura del Estado Mayor de la Defensa y Cadena
+        de Mando'
+    - file: output\Bloque08\img\T09_3.png
+      prompt: 'Organigrama detallado del Ejército del Aire y del Espacio. Estilo profesional,
+        tonos azules aeronáuticos, fondo blanco. Cúspide: ''JEMA'' y ''CGEA''. Tres
+        pilares inferiores: ''Fuerza'' (incluyendo MACOM, MACAN, MAGEN), ''Apoyo a
+        la Fuerza'' (destacando en un cuadro más grande y resaltado el ''MALOG'' y
+        ''MAPER''). Incluir un icono sutil de un caza o satélite para contextualizar
+        el entorno aeroespacial.'
+      status: done
+      title: 'Referencia E9.3: Organización del Ejército del Aire y del Espacio, con
+        detalle en el MALOG'
+    md_file: output\Bloque08\Tema 09. Tema E9. El Ministerio de Defensa. Organización
+      básica de las Fuerzas Armadas. Organización.md
+    status_text: done
